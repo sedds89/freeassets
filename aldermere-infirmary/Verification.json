@@ -1,0 +1,222 @@
+{
+  "asset": "Aldermere County Infirmary",
+  "glTF": [
+    {
+      "file": "Aldermere Infirmary.glb",
+      "sha256": "a6662b78ff25ec1e251d36f303d9c976cc35dc57464181888e288341555fd4ad",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Woodland\\Copper beech.glb",
+      "sha256": "d1d313521c06411223abea45760c2e17efb8a768d2b171b62528d2b503962214",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Woodland\\Grey willow.glb",
+      "sha256": "b95dfa514cf7ca40aef3a7813998dfa6cf3a83bb6c3b43946267b111408a5541",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Woodland\\Ostrich fern.glb",
+      "sha256": "9454aa9d77783fc239dab251921a65c08c3ff5d677ae24e71b809aafa2231312",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Woodland\\Scots pine.glb",
+      "sha256": "0b2064d58fa4ce6fecb8e90fd5365c833290044a6cf4027e78af6fb98cf6f519",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Woodland\\Sessile oak.glb",
+      "sha256": "9127330b2f42f23adcdd3325e37009d996ba05b481ffa54316430200db1c1981",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Woodland\\Silver birch.glb",
+      "sha256": "f498210510a66a3f1fcb34bf2c9cb17ba0baf5b667cf870cc81cb0581074a87f",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Woodland\\Standing deadwood.glb",
+      "sha256": "16cae08fba87effa61b5c2a759938d24b244694526a5c17934742e8048baa25a",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Woodland\\Tuft.glb",
+      "sha256": "d2c06d398758ba419dfb4e40d8c905a0664e3b25d8e2129763b820471ca1e8d1",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Bedside locker.glb",
+      "sha256": "b62f90537a8b4d077212ca4560068026ace68b2247837d8cb933c477045cd617",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Infusion stand.glb",
+      "sha256": "40f939224dc7b3008d9ca8a6f9918912f4eca4a3197d4292d69557dde0e7779a",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Instrument trolley.glb",
+      "sha256": "6bad85d8c3b48acc106c4096e98e6e2a6ad2f5577e731452b86d13f94b9b49c6",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Lavatory.glb",
+      "sha256": "4f72c09ab39034856f3affe5c2d6161f86a31a1bb3c9b563fb78449034e60e28",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Medicine shelving.glb",
+      "sha256": "28c3f03a56270767e5850261b6fc9524ee7b6b1015de4f32073dd53e928b242e",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Observation monitor.glb",
+      "sha256": "e3ebdb5f15b5cd26fe444db0bc599f1267f4c1774aa05c4d74ee181c94a530ba",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Operating table.glb",
+      "sha256": "50c6cdf910085afd8f3319e776457d6e9834d6bd042a6c806e751e91d3f593dd",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Privacy screen.glb",
+      "sha256": "a40133142d1bd73d90bc81a5db3ae8c2e77476fd5ddbeafc7354c19540721d74",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Radiography gantry.glb",
+      "sha256": "1504a47746045f1b328bc64adbb90170f9715ccd1e6fccd7e2c110a159ba01d5",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Records cabinet.glb",
+      "sha256": "1a6781be43a8aed23ba700455ac7d4b4435468d4c0e430eb15d02b8bf6b93d34",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Surgeon stool.glb",
+      "sha256": "8cdc16a7f29b5e79a4d9ca4a27a6e53523aaef958278baef240500e282b1d558",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Visitor chair.glb",
+      "sha256": "ee373d67ab841a1ec4c32a8017842eac1b85114e2c2b9bba885074e9353d31e0",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Waiting bench.glb",
+      "sha256": "9a0d6be5a2c91026601301b814bd1f27daef8636663547ff95d450add1104e26",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Ward cot.glb",
+      "sha256": "4b7d66f60854f0c463b6f6a01ce56ad4b3e08a0852c76ba0262d512c2850fe93",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Washbasin.glb",
+      "sha256": "de91d1dd8bdf337e33ea48967aad78bb7f068121dc641fddd4e333baa35e14c0",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Wheelchair.glb",
+      "sha256": "43039b0ad12dddaf27adf2431863d25c4a7a416c578598bed01604910c94002b",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Furnishings\\Writing desk.glb",
+      "sha256": "da2d77975d82be5230eb1cdccbfd1effbe4d5bb774a946ac526e87a8a3823e81",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "assets\\Grounds\\County ambulance.glb",
+      "sha256": "290c6728ad2c657cc5293af6c17b9ee1a846dc06bdeb0a51bf4e5dd9d94429d4",
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "offlineWalkthrough": {
+    "errors": [],
+    "results": {
+      "upperStanding": 4.019929367999998,
+      "entranceGround": -0.03507063200000016,
+      "dropY": 0.1849980959661658,
+      "open": -1.3689276093555205,
+      "closed": -0.025425682616258518,
+      "cartFrom": [
+        11.099971693544108,
+        0.6749704491503488,
+        2.0000279462225823
+      ],
+      "cartTo": [
+        11.554736898268292,
+        0.6683396053985928,
+        1.9999526843228135
+      ],
+      "cartTravel": 0.45476521095196243,
+      "interactiveDoor": true,
+      "vineExcursion": 0.3733697479501745,
+      "lampOffset": 0.1170003273019038,
+      "lampPinError": 0.0010590541437350894,
+      "midLanding": [
+        -0.3600579945069188,
+        2.1121351612146007,
+        -5.193412804490202
+      ],
+      "upperArrival": [
+        1.4496913523412036,
+        4.019917208324985,
+        -0.6042232290614772
+      ],
+      "crownRoots": [
+        16,
+        17,
+        16,
+        12,
+        21
+      ],
+      "loadedCrownBend": 0.1914787473788336,
+      "windToggle": true,
+      "calmCrownBend": 6.980788679539615e-06,
+      "powerToggle": true,
+      "counts": {
+        "fixed": 455,
+        "doors": 15,
+        "loose": 13,
+        "pendants": 24,
+        "windChains": 6
+      }
+    }
+  },
+  "walkthroughSHA256": "e553d2231f5201cab620a74df805d395056c6ae295618f4c2e6a7f1aba9b1e10",
+  "embeddedGLBMatchesEditableScene": true
+}

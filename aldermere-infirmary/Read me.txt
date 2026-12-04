@@ -1,0 +1,16 @@
+ALDERMERE COUNTY INFIRMARY
+North district • established 1931
+
+Open Aldermere.html in a desktop browser with WebGL 2 to explore the building and grounds. The file contains the scene, textures and simulation. In the entrance court, drag to orbit or scroll to zoom. Select “Walk in from the drive” for first-person navigation. Use WASD to walk, drag to turn, hold Shift to hurry, and aim at a nearby door, lamp, supply box or rolling instrument cart and press E. The location menu also takes you directly to the wards, theatre, dispensary or stair. Emergency power and wind switches are in the lower toolbar.
+
+Aldermere Infirmary.glb is the editable, self-contained glTF scene in metres. Open it in Blender or a glTF 2.0 editor to select rooms, fittings, plants and equipment by name. The floor and roof openings over the east ward are real geometry. Furniture copies share mesh data. Make a mesh single-user to change only one copy.
+
+The ground floor houses admissions, the waiting room, triage, imaging, the dispensary and the operating theatre. The upper floor has the convalescent ward, nursing station, isolation room, breached ward, rehabilitation room, patient washroom and staff mess. The two flights of the central staircase connect both floors. See views/Floor directory.jpg for the room locations.
+
+assets/Furnishings, assets/Grounds and assets/Woodland contain 26 independently editable GLBs, each with its own local origin. Surface textures are embedded where used. The trees used in the final scene, complete with their finer twigs and leaf sprays, are in assets/Woodland.
+
+The offline walkthrough runs rigid-body simulation with gravity, architectural, furniture and tree-trunk collision proxies, 15 hinged doors, a rolling instrument cart and 12 loose supply objects, 24 suspended lamps and six articulated hanging vines. The five living tree species bend under wind with a damped spring response. Displacement increases toward the crown and falls to zero at the roots. The ambulance, built-in furnishings, medical machinery, forest floor plants and remaining vines are static scenery. Physics data in scene extras is duplicated in physics.json for engine integration. Generic GLB viewers display the geometry and materials. The browser walkthrough interprets the physics.
+
+The views directory contains camera renders of this scene. The floor cutaways use camera clipping to expose the interior. Verification.json records interchange and walkthrough checks.
+
+StitchPro 6.0 botanical tools supplied the oak, beech and willow bases. The scene also uses local Poly Haven brick_wall_001, old_sandstone_02 and oak_wood_planks materials. The Blender gallery uses Poly Haven's Kloofendal sky for lighting. Three.js and cannon-es licenses are included in Runtime licenses.txt.

@@ -1,0 +1,4 @@
+*.html -text -diff
+*.glb binary
+*.jpg binary
+*.zip binary
