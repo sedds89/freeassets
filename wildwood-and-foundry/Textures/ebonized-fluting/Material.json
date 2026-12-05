@@ -1,0 +1,8 @@
+{
+  "name": "Ebonized fluting",
+  "repeatMetres": 0.55,
+  "normal": "OpenGL +Y",
+  "packing": "R = occlusion, G = roughness, B = metallic",
+  "height": "16-bit normalized relative relief",
+  "source": "Authored periodic procedural surface"
+}

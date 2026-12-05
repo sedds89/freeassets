@@ -1,0 +1,22 @@
+{
+  "primaryModels": 450,
+  "materialSets": 50,
+  "reducedTreeModels": 50,
+  "thumbnailRenders": 450,
+  "alternateRenders": 150,
+  "largerRenders": 37,
+  "validatorErrors": 0,
+  "validatorWarnings": 0,
+  "distinctGeometriesByCategory": {
+    "Trees": 50,
+    "Textures": 1,
+    "Flowers": 50,
+    "Ornaments": 50,
+    "Chests": 50,
+    "Tools": 50,
+    "Armory": 50,
+    "Clothing": 50,
+    "Fixtures": 50
+  },
+  "geometryNote": "The 50 material samples intentionally use the same sphere and plinth for direct surface comparisons."
+}

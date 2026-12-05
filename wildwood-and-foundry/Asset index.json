@@ -1,0 +1,5087 @@
+[
+  {
+    "category": "Trees",
+    "name": "English oak - Meadow veteran",
+    "file": "Trees/01-english-oak-meadow-veteran.glb",
+    "triangles": 902180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "ccd164350bd64175fd62ef0c362c6fd26ac824117732738444887939bd60ab05",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "English oak - Forked canopy",
+    "file": "Trees/02-english-oak-forked-canopy.glb",
+    "triangles": 1804360,
+    "materials": 4,
+    "clips": [],
+    "sha256": "e088ed24dcba6c5670ca6a29e4a9b9ad160e077a551307cf61e0f92e4916642d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "English oak - Windward slope",
+    "file": "Trees/03-english-oak-windward-slope.glb",
+    "triangles": 902180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "3f028b1a9fdab86811bdc700c5c635f26f478a07d94fb445aee20c486851e883",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "English oak - Woodland sapling",
+    "file": "Trees/04-english-oak-woodland-sapling.glb",
+    "triangles": 626204,
+    "materials": 4,
+    "clips": [],
+    "sha256": "69d9bc435f70116fd9b06fda6d96426a2407e5b724493eca2cc0f79336a2f8fd",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "English oak - Open grove",
+    "file": "Trees/05-english-oak-open-grove.glb",
+    "triangles": 902180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "814b9a9caffe79e32f7a94ff11dbea3992042d586d1c91899e08dcef778bf320",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Field maple - Meadow veteran",
+    "file": "Trees/06-field-maple-meadow-veteran.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "70010737e1039a023fdc3d8827ec0cc0f5a003d31842d1f9eb4b0c242c6440e4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Field maple - Forked canopy",
+    "file": "Trees/07-field-maple-forked-canopy.glb",
+    "triangles": 1802360,
+    "materials": 4,
+    "clips": [],
+    "sha256": "0532e98af48675ecf2aba63f41edf30dd39c8c236bbd2ebf5ab27f6a745331ec",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Field maple - Windward slope",
+    "file": "Trees/08-field-maple-windward-slope.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "009aedaf0718587eb5e449151bd96174ff5a2a625ceaf0a8eeb096f4c5498b8f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Field maple - Woodland sapling",
+    "file": "Trees/09-field-maple-woodland-sapling.glb",
+    "triangles": 626004,
+    "materials": 4,
+    "clips": [],
+    "sha256": "cc991a85ead35788f74ab2752962c3f79138d9a4c1a4d8876d16a64d7c8e357e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Field maple - Open grove",
+    "file": "Trees/10-field-maple-open-grove.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "494c44d79b6810457376651ec02b5227cbf9c22f5bb2ab896c255ccc38d5f098",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Silver birch - Meadow veteran",
+    "file": "Trees/11-silver-birch-meadow-veteran.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "535dfa9d73ca65e3c49367e968c97740ccc08d7cc379ebbdeb0282c3b6a33120",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Silver birch - Forked canopy",
+    "file": "Trees/12-silver-birch-forked-canopy.glb",
+    "triangles": 1802360,
+    "materials": 4,
+    "clips": [],
+    "sha256": "27af88527c307d2d1fd558f972aae1dc92a8f585785503a8d823cdf22c2100fe",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Silver birch - Windward slope",
+    "file": "Trees/13-silver-birch-windward-slope.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "d88d2d825c4e917d428cd00932e8eacb08bee4518266a262508262b4c5c420e9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Silver birch - Woodland sapling",
+    "file": "Trees/14-silver-birch-woodland-sapling.glb",
+    "triangles": 626004,
+    "materials": 4,
+    "clips": [],
+    "sha256": "84add7c583d1105082a08cb48069f54b8ab18f282678a668bf0107eccb386e70",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Silver birch - Open grove",
+    "file": "Trees/15-silver-birch-open-grove.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "a82510a477e58390a90399aed748f3ecf376e555ccf6aae7b1105828727d47e4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "European hornbeam - Meadow veteran",
+    "file": "Trees/16-european-hornbeam-meadow-veteran.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "7b337b614c493ba448d8d6d797ef50efbb9b900d28b07cb298daf9ba54ebb106",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "European hornbeam - Forked canopy",
+    "file": "Trees/17-european-hornbeam-forked-canopy.glb",
+    "triangles": 1802360,
+    "materials": 4,
+    "clips": [],
+    "sha256": "ceeea5b6e86dc87f8eb32f99ea9bd8410512a24a824d87452951200357d8e2e6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "European hornbeam - Windward slope",
+    "file": "Trees/18-european-hornbeam-windward-slope.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "1516df1c96c156c22539f06c62180c6ed268f16df8efc95d2b4e0fcb02b94e3a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "European hornbeam - Woodland sapling",
+    "file": "Trees/19-european-hornbeam-woodland-sapling.glb",
+    "triangles": 626004,
+    "materials": 4,
+    "clips": [],
+    "sha256": "d9de5994d569a261c9517818ea0e7db49143926dda3c4855c84d4b4d9927429a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "European hornbeam - Open grove",
+    "file": "Trees/20-european-hornbeam-open-grove.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "ef7f09b6c3e369bee0bd5876cb0568c52a40dc2a5b32f21462c5e6fedc429ab6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Weeping willow - Meadow veteran",
+    "file": "Trees/21-weeping-willow-meadow-veteran.glb",
+    "triangles": 1148476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "113c26200cb94e5cca251373bb1c7f4650cac58f5a2ade5e5307cc19a5ede975",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Weeping willow - Forked canopy",
+    "file": "Trees/22-weeping-willow-forked-canopy.glb",
+    "triangles": 2296952,
+    "materials": 4,
+    "clips": [],
+    "sha256": "c67532d905dd71a7eba8083f48d7f2bdcd0bfa8ac1a52b5ff29fdf8d9bed0d95",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Weeping willow - Windward slope",
+    "file": "Trees/23-weeping-willow-windward-slope.glb",
+    "triangles": 1148476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "4eec678d25551582eea02d9156b63677ffe03d404e1ab1543539c67bda4468d2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Weeping willow - Woodland sapling",
+    "file": "Trees/24-weeping-willow-woodland-sapling.glb",
+    "triangles": 797652,
+    "materials": 4,
+    "clips": [],
+    "sha256": "f76fe88908916219d72e984238f307919984010b822de28463632ca655c812a0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Weeping willow - Open grove",
+    "file": "Trees/25-weeping-willow-open-grove.glb",
+    "triangles": 1148476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "6a8fdbd8e35c1fbe65e182d0a73c055415122976a18b7778f5484560fa10de05",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Scots pine - Meadow veteran",
+    "file": "Trees/26-scots-pine-meadow-veteran.glb",
+    "triangles": 1130344,
+    "materials": 5,
+    "clips": [],
+    "sha256": "02101649824589f095cd2a943740e20e24d8e4052873e3bca2148841b4295fbe",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Scots pine - Forked canopy",
+    "file": "Trees/27-scots-pine-forked-canopy.glb",
+    "triangles": 2260488,
+    "materials": 5,
+    "clips": [],
+    "sha256": "1e58bd27ea9c2d1e6171d8ddc411318e1c1ea67b3c6a19dd1766712b4635cf09",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Scots pine - Windward slope",
+    "file": "Trees/28-scots-pine-windward-slope.glb",
+    "triangles": 1130344,
+    "materials": 5,
+    "clips": [],
+    "sha256": "84c1cdd4f96f60be0fc740444183d88bb900c57affa2a01507e9f5f9404105b2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Scots pine - Woodland sapling",
+    "file": "Trees/29-scots-pine-woodland-sapling.glb",
+    "triangles": 943812,
+    "materials": 5,
+    "clips": [],
+    "sha256": "4a7a29f350c803174ffb7fce7bb2ddfbc5c08f80603ac4b295e4cf59f286da55",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Scots pine - Open grove",
+    "file": "Trees/30-scots-pine-open-grove.glb",
+    "triangles": 1130344,
+    "materials": 5,
+    "clips": [],
+    "sha256": "2884025b73a9bcb836800d64aa7af6b16a9a7523fde43a1453e9f4a22f368136",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Alpine fir - Meadow veteran",
+    "file": "Trees/31-alpine-fir-meadow-veteran.glb",
+    "triangles": 1501608,
+    "materials": 5,
+    "clips": [],
+    "sha256": "7032b884357bedb06ae16856e07ee984cb0f11e5bd76e32107ecce8abdedc688",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Alpine fir - Forked canopy",
+    "file": "Trees/32-alpine-fir-forked-canopy.glb",
+    "triangles": 3003216,
+    "materials": 5,
+    "clips": [],
+    "sha256": "7ea9d4139ac9f2f92bdc8246559a469a402f9e05743cec782f4d9d5db69f2972",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Alpine fir - Windward slope",
+    "file": "Trees/33-alpine-fir-windward-slope.glb",
+    "triangles": 1501608,
+    "materials": 5,
+    "clips": [],
+    "sha256": "11491f4a86e6aaa6c2d812db22e3c7bfa279a6eb977653ca538689d6395db58a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Alpine fir - Woodland sapling",
+    "file": "Trees/34-alpine-fir-woodland-sapling.glb",
+    "triangles": 1315876,
+    "materials": 5,
+    "clips": [],
+    "sha256": "7546a2be36c78180ab4be71afc67e030b56021fd72ad578118c783d3ec97f28a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Alpine fir - Open grove",
+    "file": "Trees/35-alpine-fir-open-grove.glb",
+    "triangles": 1501608,
+    "materials": 5,
+    "clips": [],
+    "sha256": "2c47d07657fc40b77571a93d1cf2be49a356abbd9ace698779001999d1086d14",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Ginkgo - Meadow veteran",
+    "file": "Trees/36-ginkgo-meadow-veteran.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "2be1ef7bbd48a4ba8ab06dae60d8b6f6b1f5f7c9692f471c7a07f872f44a2552",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Ginkgo - Forked canopy",
+    "file": "Trees/37-ginkgo-forked-canopy.glb",
+    "triangles": 1802360,
+    "materials": 4,
+    "clips": [],
+    "sha256": "ca4cc09725d62eadd1351379883a3c7262e1c3b4330f2dbc41c372172b42a019",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Ginkgo - Windward slope",
+    "file": "Trees/38-ginkgo-windward-slope.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "12e5e2e38dfc178a64d08c2f6b55fc9ab382decd827f971c3e22649b8bfa0718",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Ginkgo - Woodland sapling",
+    "file": "Trees/39-ginkgo-woodland-sapling.glb",
+    "triangles": 626004,
+    "materials": 4,
+    "clips": [],
+    "sha256": "5d1edc82d674ecee3edf7b61b1616cdbdb3c08447e065bacef089e0720b78595",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Ginkgo - Open grove",
+    "file": "Trees/40-ginkgo-open-grove.glb",
+    "triangles": 901180,
+    "materials": 4,
+    "clips": [],
+    "sha256": "1a7ee55f944ece8d22774a68b1a0823e74fe3e980e1c2c9e2464f074221cfd89",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Wild olive - Meadow veteran",
+    "file": "Trees/41-wild-olive-meadow-veteran.glb",
+    "triangles": 1149476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "e757089ab1275032864545415ca83f0faedbb1a4abfedfa707c81cbee5cb723c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Wild olive - Forked canopy",
+    "file": "Trees/42-wild-olive-forked-canopy.glb",
+    "triangles": 2298952,
+    "materials": 4,
+    "clips": [],
+    "sha256": "2b44765815bde376e0d6e43aa5064f2297f317d7f05b9e0d74ba9a490b061555",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Wild olive - Windward slope",
+    "file": "Trees/43-wild-olive-windward-slope.glb",
+    "triangles": 1149476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "b9d62684f5f1b9e113fef37d49fab56bc21365f5ebd612ed16fcfa568bc216ab",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Wild olive - Woodland sapling",
+    "file": "Trees/44-wild-olive-woodland-sapling.glb",
+    "triangles": 797852,
+    "materials": 4,
+    "clips": [],
+    "sha256": "e590d087389ad10f95d27b7aadf45cdc3369d27b944288b95561d039bacb1a1b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Wild olive - Open grove",
+    "file": "Trees/45-wild-olive-open-grove.glb",
+    "triangles": 1149476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "900ddecb4aaf08129654393247dc2b8a4c3b617fb39e54f6705879259aecd632",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Rowan - Meadow veteran",
+    "file": "Trees/46-rowan-meadow-veteran.glb",
+    "triangles": 1151476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "c12b3b0d359c87accc14e494a2d917b8a29ae407a1cb21e3265881a6e362b2e5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Rowan - Forked canopy",
+    "file": "Trees/47-rowan-forked-canopy.glb",
+    "triangles": 2302952,
+    "materials": 4,
+    "clips": [],
+    "sha256": "7b4495bcde541ff2f6f8f491ee1da18b8b1245c6ccee9071edfaa31574b8d4dd",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Rowan - Windward slope",
+    "file": "Trees/48-rowan-windward-slope.glb",
+    "triangles": 1151476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "7eaa0dc4899514a750c70b69584d874f24b8b222153b63ae4661781559212659",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Rowan - Woodland sapling",
+    "file": "Trees/49-rowan-woodland-sapling.glb",
+    "triangles": 798252,
+    "materials": 4,
+    "clips": [],
+    "sha256": "0618c7914ab2953c1ce4c264685c7383920dc5f12b261c2c0a69eebb3f77358e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Trees",
+    "name": "Rowan - Open grove",
+    "file": "Trees/50-rowan-open-grove.glb",
+    "triangles": 1151476,
+    "materials": 4,
+    "clips": [],
+    "sha256": "8427b8b4ba6db33af9a2b4a95d32d1a2117d4444291a9babbcbb0b65745fbfdd",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Quarter oak",
+    "file": "Textures/01-quarter-oak.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "3f7d560dd5b03f4f9b264737cf7019a269c866212c0dbc3a10dc82362f241004",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Smoked walnut",
+    "file": "Textures/02-smoked-walnut.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "7624da4b405522793142db32f21d3338035aad7f754c1800ad7dff21ed08e767",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Rosewood",
+    "file": "Textures/03-rosewood.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "86f6ff9424ee2477dd729833eead116adbed64917343851de8e7f64e2c12cc36",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Silver ash",
+    "file": "Textures/04-silver-ash.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "00aaf0437fb62e8c37049255780ed02305c9b20a960dc3492899ab6163e8e821",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Honey cedar",
+    "file": "Textures/05-honey-cedar.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "4c683b0c0fcde4cc781a0170d6049018471f08ce767ce090a31060c7644598f9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Cork oak",
+    "file": "Textures/06-cork-oak.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "3db5f050bb958c3e0bb9203fda46d96772c3cab8ea87f15404f88cb24bbf61c6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Silver birch",
+    "file": "Textures/07-silver-birch.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "6d2e977696e1efaf6fae757010dd9fe6b8d171b8c197c774f8321c834084955d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Fissured pine",
+    "file": "Textures/08-fissured-pine.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "4295b4cbf5d40918187d830aacf77967fab7c832db4203f87f0913a3f22bddd0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Beech bark",
+    "file": "Textures/09-beech-bark.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "bfd9091487b01d910ba694a627bfd5f1ea6e4d998774c6ccee7d4b911a468ff4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Cinnamon bark",
+    "file": "Textures/10-cinnamon-bark.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "f8f9258a31057483a34d565a3cb873487115f15896a1913384752381b287881f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Portland limestone",
+    "file": "Textures/11-portland-limestone.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "5c32979bac41062af7c6de76fbdb233dd450eca8af0bbf1a2643973f892c3acb",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Blue slate",
+    "file": "Textures/12-blue-slate.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "2d9dece7828fb264345aff79ff854c1f704c3379a5e3ab414921125c6b2a93c0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Verde marble",
+    "file": "Textures/13-verde-marble.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "7bb24a7dd543cd5c93d339b24434f637051321833f1ba20d568c84f99616f38f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Rose granite",
+    "file": "Textures/14-rose-granite.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "82319e77f3a78238df1eb2b7f179015fadf82257de9923272053c89e4a1b7d74",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Golden travertine",
+    "file": "Textures/15-golden-travertine.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "ff79bdd76da213cebcb8235a59a1e76c765a1c88aaa60404b5402eb3045cc9ce",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Hammered bronze",
+    "file": "Textures/16-hammered-bronze.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "d7743ab68017668f9479d62075ab2763efa4b03a69d7c2cab823c1d70f51084e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Blackened iron",
+    "file": "Textures/17-blackened-iron.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "b0c5c1057a244d7e22d72e782fbd276cc5a08024c5f31648d16e7cca5f96e8d4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Brushed nickel",
+    "file": "Textures/18-brushed-nickel.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "340ea9136dc79ff3d26da5ac8b47566c2419030805f8829aad9e2c9e54ef3282",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Aged copper",
+    "file": "Textures/19-aged-copper.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "61eed383e8d8fd6c4ca29ba44053925766308ac0b4a228f84fc7f0010cacd738",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Polished brass",
+    "file": "Textures/20-polished-brass.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "f54df111d8a36341f775b613e2698896fa7c4b4a5d45653fe94e7f966e357cf2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Indigo twill",
+    "file": "Textures/21-indigo-twill.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "4c50bc0e50f82e752e7f31273ff37cb34fc7a5b27689846410a62cf053598d59",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Oatmeal linen",
+    "file": "Textures/22-oatmeal-linen.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "6cfa0d739f8fe4d3537b769653b57794d96e91077f067aa2a9ff8959a6e2ec4d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Madder wool",
+    "file": "Textures/23-madder-wool.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "c90abe37e0d5e6817418cadd9d92e5f78137133947a19e8ae3d71e1874cbe41d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Sage herringbone",
+    "file": "Textures/24-sage-herringbone.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "3e23452643685450592f496678a1c7e2915a1d03f93f84024290fdd24fb85909",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Saffron brocade",
+    "file": "Textures/25-saffron-brocade.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "1e11716263fafe50622f92030ffb9393a000547003a8af852c5375158712d289",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Oxblood hide",
+    "file": "Textures/26-oxblood-hide.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "d7993ae4e0045fda524b1a445670bc82dc83fd14f685e331bede0f7e0415c40a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Oiled saddle",
+    "file": "Textures/27-oiled-saddle.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "1d9e2d20bda5418ade3bf291b4e1acb70b8739adce1200af4f30aad0bce4a91f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Midnight calf",
+    "file": "Textures/28-midnight-calf.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "145694d32f6e5db5e61ca064f317fb77a9a24b23bec21fee0f09c1653d47c3a8",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Olive shagreen",
+    "file": "Textures/29-olive-shagreen.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "a5ea9a1c8f6cef8bf02be91550e595309ac259c8adf48b8c7f314e81fa187d35",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Ochre suede",
+    "file": "Textures/30-ochre-suede.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "453e430e914edc4b8b9b8ff13aeb4c66a8e152906424c2ed5b59d0397d1be54c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Celadon crackle",
+    "file": "Textures/31-celadon-crackle.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "41d9992db89e4afdb17db4e2dea6967f04651caa2c0c5250b5bc467ebba9bcbf",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Cobalt glaze",
+    "file": "Textures/32-cobalt-glaze.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "4c716945086df6ad8af83bc0bb3ec2293afa977a9d9204a2a0ab7902fbe6a169",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Ivory porcelain",
+    "file": "Textures/33-ivory-porcelain.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "27d50610cf498d9e32ff87a6c7fa0c614b367621d6e96db95d45b3fcb60c80ff",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Oxide red glaze",
+    "file": "Textures/34-oxide-red-glaze.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "6a2a0bb77bbd45470473f704832e0e15515e9c7caafc2de3fad9c0ac607c4576",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Honey salt glaze",
+    "file": "Textures/35-honey-salt-glaze.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "59a9c79ed5050fbbe5d08a29fde0e21b0b6683590344609fa7e2b17738723083",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Salmon running bond",
+    "file": "Textures/36-salmon-running-bond.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "f72821c66abf6f7877266d8569e74ead1df332d6595be8194373e97f0a022260",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Sooted clinker",
+    "file": "Textures/37-sooted-clinker.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "764619db0d5a699c583052926efe98c339dfa36bbd77b74fd9c5bbf176c2af1a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Lime herring tile",
+    "file": "Textures/38-lime-herring-tile.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "6449fa506b3f0dbfe5a431744cceab9594f3ca992e7ac6f3d9cb29f706de048b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Blue glazed brick",
+    "file": "Textures/39-blue-glazed-brick.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "5620b34a806efb40279552921d451876673d55cff098791aae11f3d34d5f2884",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Ochre flagstone",
+    "file": "Textures/40-ochre-flagstone.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "8d8c1f0aa0b6416344d1962cd5be7ba0e800af4890297e5fe781d011157e2ef0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Pine duff",
+    "file": "Textures/41-pine-duff.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "edc1f80048f708866347bbc841dffae6add20fd7c6578d47974e4719a9ac261e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "River gravel",
+    "file": "Textures/42-river-gravel.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "b09a894e29dc1bccd770e22b3fe642d8d1bd03af479a603759dd7becf7cc62c4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Forest loam",
+    "file": "Textures/43-forest-loam.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "7c1bc4e253d66b5b2ce08f8c0c43a76bbb2c97082ae19772ecd39015f93dd1d1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Volcanic grit",
+    "file": "Textures/44-volcanic-grit.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "67185573985a9f5c4f9cf52f15772829921b35518212dd7f01ecc33d61503323",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Shell sand",
+    "file": "Textures/45-shell-sand.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "b969d428f06a814afc238f73b29c2b1eed52c2eb9fda47425318cd21edf3bdb1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Verdigris damask",
+    "file": "Textures/46-verdigris-damask.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "82df58cbb12a7b74532ebb0ec4af7e3cfe30120263b02e4cdd5f6bd354991d77",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Ochre star tile",
+    "file": "Textures/47-ochre-star-tile.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "b0fd7e179f16035d7ba9b3283c9d06adf326671ba4765d9bbf70a9a66f87ec1f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Blush terrazzo",
+    "file": "Textures/48-blush-terrazzo.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "935671d093d27b552cabe4ce2c12dcc83dbc4916e3e6af498cd6a3640b09fbf6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Ebonized fluting",
+    "file": "Textures/49-ebonized-fluting.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "9257041b936e560d2d40a86f11b5a939d2b3475f2961c5f0a536e29ffe97b8a6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Textures",
+    "name": "Blue fishscale",
+    "file": "Textures/50-blue-fishscale.glb",
+    "triangles": 6892,
+    "materials": 1,
+    "clips": [],
+    "sha256": "dc8ab64ab1273f1876853ade50f4f9f89a4acfff6ab59e3ffce86c1a39da6288",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Iceland poppy - Solitary bloom",
+    "file": "Flowers/01-iceland-poppy-solitary-bloom.glb",
+    "triangles": 3908,
+    "materials": 6,
+    "clips": [],
+    "sha256": "7c23522fd07f077b6e940472ebfad6d8da2a7608b4b53a19df4d45d6ef90877e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Iceland poppy - Forking spray",
+    "file": "Flowers/02-iceland-poppy-forking-spray.glb",
+    "triangles": 19368,
+    "materials": 6,
+    "clips": [],
+    "sha256": "7b2fa73d931d71ce63c8ffb7d6dd11fe643beba0f4cc1de2f48d128c0bf1a06d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Iceland poppy - Border clump",
+    "file": "Flowers/03-iceland-poppy-border-clump.glb",
+    "triangles": 15632,
+    "materials": 6,
+    "clips": [],
+    "sha256": "ae04b496e429031bcec8c6a3ad964c7cad454762f649234188fbdb3df41dee08",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Iceland poppy - Leaning cluster",
+    "file": "Flowers/04-iceland-poppy-leaning-cluster.glb",
+    "triangles": 11724,
+    "materials": 6,
+    "clips": [],
+    "sha256": "12338e17f7b31393ccdb2d29736f2d0753f9e171b043ac43994d5c85a9d585a6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Iceland poppy - Bud and bloom",
+    "file": "Flowers/05-iceland-poppy-bud-and-bloom.glb",
+    "triangles": 10296,
+    "materials": 6,
+    "clips": [],
+    "sha256": "ffd3585abb42f94ef602a6a09edf43e66bd5da18922e0f4860726e89b976a172",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Garden rose - Solitary bloom",
+    "file": "Flowers/06-garden-rose-solitary-bloom.glb",
+    "triangles": 5768,
+    "materials": 6,
+    "clips": [],
+    "sha256": "13e9920dfc59677f0442a990539197ae75327fe7a5f11bad47b564f5ebc14cb1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Garden rose - Forking spray",
+    "file": "Flowers/07-garden-rose-forking-spray.glb",
+    "triangles": 25152,
+    "materials": 6,
+    "clips": [],
+    "sha256": "7a4b25c5c0778d127ba6ded665be14fe9749e45e00474a4b13de015b5514812e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Garden rose - Border clump",
+    "file": "Flowers/08-garden-rose-border-clump.glb",
+    "triangles": 23072,
+    "materials": 6,
+    "clips": [],
+    "sha256": "fee642ebee52087d22acc4a9e0f6532529b474cda41b42eeae7d867c3e6e6947",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Garden rose - Leaning cluster",
+    "file": "Flowers/09-garden-rose-leaning-cluster.glb",
+    "triangles": 17304,
+    "materials": 6,
+    "clips": [],
+    "sha256": "e620e02949c473a501851834651ecdfb99e17ea470643c4682c028067e4422fd",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Garden rose - Bud and bloom",
+    "file": "Flowers/10-garden-rose-bud-and-bloom.glb",
+    "triangles": 15360,
+    "materials": 6,
+    "clips": [],
+    "sha256": "8e5b464c96ff21f45d7c6c2541c569298b7f673c3e66c41b5d55027afa08c073",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Bearded iris - Solitary bloom",
+    "file": "Flowers/11-bearded-iris-solitary-bloom.glb",
+    "triangles": 4132,
+    "materials": 6,
+    "clips": [],
+    "sha256": "acc24fa22d98a258ed6a9f32bde22e8038a2841565d858ceaf0a1b4500673d8e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Bearded iris - Forking spray",
+    "file": "Flowers/12-bearded-iris-forking-spray.glb",
+    "triangles": 21928,
+    "materials": 6,
+    "clips": [],
+    "sha256": "8c699c14796748cd9b1ba522fb984dffc6fd2e0482e7ef59b95d2de10253812b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Bearded iris - Border clump",
+    "file": "Flowers/13-bearded-iris-border-clump.glb",
+    "triangles": 16528,
+    "materials": 6,
+    "clips": [],
+    "sha256": "ba76d9d356afa2d6c26384d2d1cb174cd55763b25e48f34335ef7789d23104fc",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Bearded iris - Leaning cluster",
+    "file": "Flowers/14-bearded-iris-leaning-cluster.glb",
+    "triangles": 12396,
+    "materials": 6,
+    "clips": [],
+    "sha256": "e5946a856cebe9e539c52f6b118d993bc4ed81bd0a26eb3b0fbbf8bedf45c841",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Bearded iris - Bud and bloom",
+    "file": "Flowers/15-bearded-iris-bud-and-bloom.glb",
+    "triangles": 10440,
+    "materials": 6,
+    "clips": [],
+    "sha256": "791dcb915528bd8a88630ec8553e048e88a117aee0f3f9ed43f0e5edafb94bbe",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Echinacea - Solitary bloom",
+    "file": "Flowers/16-echinacea-solitary-bloom.glb",
+    "triangles": 7400,
+    "materials": 6,
+    "clips": [],
+    "sha256": "8a0868c4478d9d93fc280e8d36674dbc1685647fd576521dfbf06788037ddb68",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Echinacea - Forking spray",
+    "file": "Flowers/17-echinacea-forking-spray.glb",
+    "triangles": 40320,
+    "materials": 6,
+    "clips": [],
+    "sha256": "3a82ea09c6233b1b41db049c4f4ac1891b4a8612ca9ecf1aabce8e2fd0e852ef",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Echinacea - Border clump",
+    "file": "Flowers/18-echinacea-border-clump.glb",
+    "triangles": 29600,
+    "materials": 6,
+    "clips": [],
+    "sha256": "652ecfcf8a95c014bc9a474196fe5316cbe75319f3f9bccbacc407e2d14c13fb",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Echinacea - Leaning cluster",
+    "file": "Flowers/19-echinacea-leaning-cluster.glb",
+    "triangles": 22200,
+    "materials": 6,
+    "clips": [],
+    "sha256": "00de44542f48c509041b0641afb09bf641f94f844091eaf08283f03511e0743d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Echinacea - Bud and bloom",
+    "file": "Flowers/20-echinacea-bud-and-bloom.glb",
+    "triangles": 17280,
+    "materials": 6,
+    "clips": [],
+    "sha256": "b243249778128717fc7a85f2424fc56895e903e4aaac81e5c0573848df3744d8",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Foxglove - Solitary bloom",
+    "file": "Flowers/21-foxglove-solitary-bloom.glb",
+    "triangles": 20464,
+    "materials": 6,
+    "clips": [],
+    "sha256": "efbff04f3a1577463902ff2404dbf5e14d68a962be3a756c05a80f8745ea0644",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Foxglove - Forking spray",
+    "file": "Flowers/22-foxglove-forking-spray.glb",
+    "triangles": 40928,
+    "materials": 6,
+    "clips": [],
+    "sha256": "8e5bbc2e05912592833e63c375f4a672fd2c658cea227b1c35af3edc00934c34",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Foxglove - Border clump",
+    "file": "Flowers/23-foxglove-border-clump.glb",
+    "triangles": 81856,
+    "materials": 6,
+    "clips": [],
+    "sha256": "44712835e2091fe577ca9ac540555d7a13e8e92a4907934841ffad4c2cbe9f59",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Foxglove - Leaning cluster",
+    "file": "Flowers/24-foxglove-leaning-cluster.glb",
+    "triangles": 61392,
+    "materials": 6,
+    "clips": [],
+    "sha256": "a6d7268339af149333ed8c063885492b3c27d5cc295e29107318c616911758d1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Foxglove - Bud and bloom",
+    "file": "Flowers/25-foxglove-bud-and-bloom.glb",
+    "triangles": 58008,
+    "materials": 6,
+    "clips": [],
+    "sha256": "7f5746af4527953fa3019fd48ceed20aa815290abf3426555a9bc5105e5d3050",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Oriental lily - Solitary bloom",
+    "file": "Flowers/26-oriental-lily-solitary-bloom.glb",
+    "triangles": 2876,
+    "materials": 6,
+    "clips": [],
+    "sha256": "a138038b27bf4a1b9a7c1499e871e6828e594b18741f9fd17a2fe209b99ef720",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Oriental lily - Forking spray",
+    "file": "Flowers/27-oriental-lily-forking-spray.glb",
+    "triangles": 13176,
+    "materials": 6,
+    "clips": [],
+    "sha256": "32fbfce93064e01433187bff299445f82de9944be230c3dfa07c258b65d50517",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Oriental lily - Border clump",
+    "file": "Flowers/28-oriental-lily-border-clump.glb",
+    "triangles": 11504,
+    "materials": 6,
+    "clips": [],
+    "sha256": "d47b60459d8a76589e0c99204ceea8f5c05067ce597a96ebbc65a3aae065759e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Oriental lily - Leaning cluster",
+    "file": "Flowers/29-oriental-lily-leaning-cluster.glb",
+    "triangles": 8628,
+    "materials": 6,
+    "clips": [],
+    "sha256": "000679e36ecc56f61437543e946c5af351dff86edb2543e618a0a686fca06cfb",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Oriental lily - Bud and bloom",
+    "file": "Flowers/30-oriental-lily-bud-and-bloom.glb",
+    "triangles": 8232,
+    "materials": 6,
+    "clips": [],
+    "sha256": "b97802308348bcb7490041469a340d37d856856967b16f246bfcadb30988fab0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Columbine - Solitary bloom",
+    "file": "Flowers/31-columbine-solitary-bloom.glb",
+    "triangles": 12144,
+    "materials": 6,
+    "clips": [],
+    "sha256": "cb5074fdab33fddccf0cd567f69d83cbdfd149059141b31bb1491dcfa743531c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Columbine - Forking spray",
+    "file": "Flowers/32-columbine-forking-spray.glb",
+    "triangles": 24288,
+    "materials": 6,
+    "clips": [],
+    "sha256": "d384c10b227a9f9e4ab68dbb6d40c692b20648234d3823f17b1bfba0864d9fe5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Columbine - Border clump",
+    "file": "Flowers/33-columbine-border-clump.glb",
+    "triangles": 48576,
+    "materials": 6,
+    "clips": [],
+    "sha256": "2947bbb79759ef12daf056ab3f02aff78d05e0d0dbb596b3f988c2096dec0d2a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Columbine - Leaning cluster",
+    "file": "Flowers/34-columbine-leaning-cluster.glb",
+    "triangles": 36432,
+    "materials": 6,
+    "clips": [],
+    "sha256": "44296e4401ace69598d5a4782abfa1ad32467d7084285c277d8504d02cabf068",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Columbine - Bud and bloom",
+    "file": "Flowers/35-columbine-bud-and-bloom.glb",
+    "triangles": 31032,
+    "materials": 6,
+    "clips": [],
+    "sha256": "a58ea0047963d535c4a89ec558e4cea9d953c93876f188172a5b3e2492e35152",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Meadow daisy - Solitary bloom",
+    "file": "Flowers/36-meadow-daisy-solitary-bloom.glb",
+    "triangles": 8264,
+    "materials": 6,
+    "clips": [],
+    "sha256": "0976476ca8f27c5391d04bde3944b640c3ed2277c24f6995770dedbe28505638",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Meadow daisy - Forking spray",
+    "file": "Flowers/37-meadow-daisy-forking-spray.glb",
+    "triangles": 45504,
+    "materials": 6,
+    "clips": [],
+    "sha256": "cf145d84f30dee502f955079010fc5bc66f7f8a5001e6d5fca9abe7e8647d5d9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Meadow daisy - Border clump",
+    "file": "Flowers/38-meadow-daisy-border-clump.glb",
+    "triangles": 33056,
+    "materials": 6,
+    "clips": [],
+    "sha256": "3f360ebaacc0bdefbc451f09b1e5b4097d8fe6ef30de42d1f004e08803e4a16f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Meadow daisy - Leaning cluster",
+    "file": "Flowers/39-meadow-daisy-leaning-cluster.glb",
+    "triangles": 24792,
+    "materials": 6,
+    "clips": [],
+    "sha256": "427175a91bd92b37e74dba66d4d5d1d46f48f56a10566cf36ed86212dc7489d4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Meadow daisy - Bud and bloom",
+    "file": "Flowers/40-meadow-daisy-bud-and-bloom.glb",
+    "triangles": 19008,
+    "materials": 6,
+    "clips": [],
+    "sha256": "58d6b2b4e7097ebf64da88ad04b8a5f8d5eab03e52ac16a00df9fc74ae19f2e1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Fuchsia - Solitary bloom",
+    "file": "Flowers/41-fuchsia-solitary-bloom.glb",
+    "triangles": 7452,
+    "materials": 6,
+    "clips": [],
+    "sha256": "75173beb38ef8a2cd6947179b04be77c933dee7cc512819d24823ce283c3e256",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Fuchsia - Forking spray",
+    "file": "Flowers/42-fuchsia-forking-spray.glb",
+    "triangles": 14904,
+    "materials": 6,
+    "clips": [],
+    "sha256": "c7af72573c99612e6597f09dcbe34a31d925a304bfa395dcead7c08e3afe36ff",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Fuchsia - Border clump",
+    "file": "Flowers/43-fuchsia-border-clump.glb",
+    "triangles": 29808,
+    "materials": 6,
+    "clips": [],
+    "sha256": "b92dd537365143c068e8fecdb81ccfc9344e5a29dc7dc62f0363ed76d661bac5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Fuchsia - Leaning cluster",
+    "file": "Flowers/44-fuchsia-leaning-cluster.glb",
+    "triangles": 22356,
+    "materials": 6,
+    "clips": [],
+    "sha256": "2ab41a1df1b9f5ad6841f9bababe46c55f5d608b91b69f16eb9254a5b22fb04d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Fuchsia - Bud and bloom",
+    "file": "Flowers/45-fuchsia-bud-and-bloom.glb",
+    "triangles": 20304,
+    "materials": 6,
+    "clips": [],
+    "sha256": "3fce8ae505a9df02342807a38a47539492b736ec2122df878e8fd58597a40db3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Daffodil - Solitary bloom",
+    "file": "Flowers/46-daffodil-solitary-bloom.glb",
+    "triangles": 2800,
+    "materials": 6,
+    "clips": [],
+    "sha256": "48f8532c55b10bcace5de39baf5acd7566e4f6b0cdb8791fde2c0114c2c112d9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Daffodil - Forking spray",
+    "file": "Flowers/47-daffodil-forking-spray.glb",
+    "triangles": 13936,
+    "materials": 6,
+    "clips": [],
+    "sha256": "f25c7d680a997d34670ec36a7234929f180492d4fff6e0c8d17be998bb75d11d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Daffodil - Border clump",
+    "file": "Flowers/48-daffodil-border-clump.glb",
+    "triangles": 11200,
+    "materials": 6,
+    "clips": [],
+    "sha256": "51917ce9a43e9edcc5ed05ca0ace01287bcb9a4809b1b03089cf55473e1eb4b3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Daffodil - Leaning cluster",
+    "file": "Flowers/49-daffodil-leaning-cluster.glb",
+    "triangles": 8400,
+    "materials": 6,
+    "clips": [],
+    "sha256": "917d302835402759e3d84429b3b1d4c06fd5adc2244f30351d683426b88be416",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Flowers",
+    "name": "Daffodil - Bud and bloom",
+    "file": "Flowers/50-daffodil-bud-and-bloom.glb",
+    "triangles": 7776,
+    "materials": 6,
+    "clips": [],
+    "sha256": "5654456861dbfb5fbb3c40dbd72c6e7ae445a5b7415c1655370e8b1f5a5e68d2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Carved ceiling rose - Linden",
+    "file": "Ornaments/01-carved-ceiling-rose-linden.glb",
+    "triangles": 10076,
+    "materials": 3,
+    "clips": [],
+    "sha256": "ad9a6638f60992566503cc25501a937f28465b91857ba74b65b3e9b8d46aa101",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Carved ceiling rose - Burnished",
+    "file": "Ornaments/02-carved-ceiling-rose-burnished.glb",
+    "triangles": 10876,
+    "materials": 3,
+    "clips": [],
+    "sha256": "045c977b692900e7b3198a114861ed173857806f22bce7e5f0e3bbb92e4a3ca6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Carved ceiling rose - Garden",
+    "file": "Ornaments/03-carved-ceiling-rose-garden.glb",
+    "triangles": 11676,
+    "materials": 3,
+    "clips": [],
+    "sha256": "3a2cb0efe5df2c4ba4806547000e7de30105a70d51b0b55c94da50e678c6857c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Carved ceiling rose - Marquetry",
+    "file": "Ornaments/04-carved-ceiling-rose-marquetry.glb",
+    "triangles": 12476,
+    "materials": 3,
+    "clips": [],
+    "sha256": "a514aa9e08be4d4a638c017f8727110fb8143e5d95121a0cca0107e983061f82",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Carved ceiling rose - Gilded",
+    "file": "Ornaments/05-carved-ceiling-rose-gilded.glb",
+    "triangles": 13276,
+    "materials": 2,
+    "clips": [],
+    "sha256": "21902a9258af359ebcd23db41a148c552a6e6ede418658d22d2fdf85636cc929",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Volute bracket - Linden",
+    "file": "Ornaments/06-volute-bracket-linden.glb",
+    "triangles": 3508,
+    "materials": 3,
+    "clips": [],
+    "sha256": "999c2dd4b750240e3422e417828e5f085cca90c23642bac8d68e6fd7e78bc204",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Volute bracket - Burnished",
+    "file": "Ornaments/07-volute-bracket-burnished.glb",
+    "triangles": 4640,
+    "materials": 3,
+    "clips": [],
+    "sha256": "71b1fd356a296f54838a7527496a782a46f7b7c2e8f12744dfecee06111ec82d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Volute bracket - Garden",
+    "file": "Ornaments/08-volute-bracket-garden.glb",
+    "triangles": 5772,
+    "materials": 3,
+    "clips": [],
+    "sha256": "d9f934c84d7673ddecec922bb58be859ad9ff61df0d0ba73b31d9d5578c75473",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Volute bracket - Marquetry",
+    "file": "Ornaments/09-volute-bracket-marquetry.glb",
+    "triangles": 3508,
+    "materials": 3,
+    "clips": [],
+    "sha256": "5a193efcc9a5d903498419b088afd7a0f98a1db9c431368a3ac8d6c2cba371ee",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Volute bracket - Gilded",
+    "file": "Ornaments/10-volute-bracket-gilded.glb",
+    "triangles": 4640,
+    "materials": 2,
+    "clips": [],
+    "sha256": "18a6ce2d78beccd1eca1f2d66f23957c3ea119cbf5cb1b6d34f098f6708662a9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Cartouche keystone - Linden",
+    "file": "Ornaments/11-cartouche-keystone-linden.glb",
+    "triangles": 1964,
+    "materials": 3,
+    "clips": [],
+    "sha256": "3a775d8ca0e9e9c92f898f6d34e1f965a8221e6f94e754f2e3a63f9d0af83962",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Cartouche keystone - Burnished",
+    "file": "Ornaments/12-cartouche-keystone-burnished.glb",
+    "triangles": 2064,
+    "materials": 3,
+    "clips": [],
+    "sha256": "eae79c1fe9b57d9a0542fcf2f5292d00f750a540dca9f9df629f8704b216a345",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Cartouche keystone - Garden",
+    "file": "Ornaments/13-cartouche-keystone-garden.glb",
+    "triangles": 2164,
+    "materials": 3,
+    "clips": [],
+    "sha256": "e46dab83949179c371d69f3f4216926f31fc5f5d7503c6f3a6d05e602f50a901",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Cartouche keystone - Marquetry",
+    "file": "Ornaments/14-cartouche-keystone-marquetry.glb",
+    "triangles": 2264,
+    "materials": 3,
+    "clips": [],
+    "sha256": "d15e72b1003cc6b58e9a76eacfd31afdead3be57c60c3971c00f3366c0cb0ec4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Cartouche keystone - Gilded",
+    "file": "Ornaments/15-cartouche-keystone-gilded.glb",
+    "triangles": 2364,
+    "materials": 2,
+    "clips": [],
+    "sha256": "f034c0be6652fad190fc105956e6ba87bedeaeed7c539a30cf784f5cd2bc6b12",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Pierced quatrefoil grille - Linden",
+    "file": "Ornaments/16-pierced-quatrefoil-grille-linden.glb",
+    "triangles": 6040,
+    "materials": 3,
+    "clips": [],
+    "sha256": "3d2b642634efd2feb0fea53d5d322206a6ce04aa45c0864c1c37298604c0233a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Pierced quatrefoil grille - Burnished",
+    "file": "Ornaments/17-pierced-quatrefoil-grille-burnished.glb",
+    "triangles": 8748,
+    "materials": 3,
+    "clips": [],
+    "sha256": "6520ac183e72f806a96006356e764301b24791330245a8abe3709ca0b9232851",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Pierced quatrefoil grille - Garden",
+    "file": "Ornaments/18-pierced-quatrefoil-grille-garden.glb",
+    "triangles": 6040,
+    "materials": 3,
+    "clips": [],
+    "sha256": "7b691fb7f705f010778bf4aa4141a14e8d7a85f61d726e0ca03597b76c870a09",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Pierced quatrefoil grille - Marquetry",
+    "file": "Ornaments/19-pierced-quatrefoil-grille-marquetry.glb",
+    "triangles": 12810,
+    "materials": 3,
+    "clips": [],
+    "sha256": "fe75f4c99ec446cbea0e7bfb7f80a791e55b7fcd2367941909e04d3db9fad34f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Pierced quatrefoil grille - Gilded",
+    "file": "Ornaments/20-pierced-quatrefoil-grille-gilded.glb",
+    "triangles": 8748,
+    "materials": 2,
+    "clips": [],
+    "sha256": "d045dc725b52a6c937d6524e3b454204f0b79baca0f5f145b66551fdb637fe2b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Urn finial - Linden",
+    "file": "Ornaments/21-urn-finial-linden.glb",
+    "triangles": 6444,
+    "materials": 3,
+    "clips": [],
+    "sha256": "e024d03bf46eaca63f244d98540ad782b4898dce693a0aa1a0c99f3e8d47fea7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Urn finial - Burnished",
+    "file": "Ornaments/22-urn-finial-burnished.glb",
+    "triangles": 6444,
+    "materials": 3,
+    "clips": [],
+    "sha256": "b0bc69030c8355307525301eb0293c0d0b01eec73903127b8485203040c4d517",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Urn finial - Garden",
+    "file": "Ornaments/23-urn-finial-garden.glb",
+    "triangles": 6444,
+    "materials": 3,
+    "clips": [],
+    "sha256": "9ee391b9a5ebf8d5db6145b7768e6b0278bcaef0495cce564f3362b76febae31",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Urn finial - Marquetry",
+    "file": "Ornaments/24-urn-finial-marquetry.glb",
+    "triangles": 6444,
+    "materials": 3,
+    "clips": [],
+    "sha256": "8cb86de7a31cd08627010e5bce319bb499410983854ff7dafda26b9cdad1af95",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Urn finial - Gilded",
+    "file": "Ornaments/25-urn-finial-gilded.glb",
+    "triangles": 6444,
+    "materials": 2,
+    "clips": [],
+    "sha256": "4ae346a1beb99136ac11baa473abcb73912479f05e066652b00ff59c69fcdf2b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Compass roundel - Linden",
+    "file": "Ornaments/26-compass-roundel-linden.glb",
+    "triangles": 8512,
+    "materials": 3,
+    "clips": [],
+    "sha256": "272dafbdb4476ca8374cf10a489a96fd6aaa696e9a900dd141f40a083fe6c2db",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Compass roundel - Burnished",
+    "file": "Ornaments/27-compass-roundel-burnished.glb",
+    "triangles": 9068,
+    "materials": 3,
+    "clips": [],
+    "sha256": "0d5c52411c27ce809bec95c6284292ffe91fb1a987df70b30418de83e2ba3b89",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Compass roundel - Garden",
+    "file": "Ornaments/28-compass-roundel-garden.glb",
+    "triangles": 9624,
+    "materials": 3,
+    "clips": [],
+    "sha256": "df63debe5aeb47af29eabe8c7d675a9da721fd9cb9b903c04a439dc9f278ba9d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Compass roundel - Marquetry",
+    "file": "Ornaments/29-compass-roundel-marquetry.glb",
+    "triangles": 10180,
+    "materials": 3,
+    "clips": [],
+    "sha256": "f6758ed16a93c2ee42a6817fba7ef2598d155d594e50048d4222d2dc27068ef6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Compass roundel - Gilded",
+    "file": "Ornaments/30-compass-roundel-gilded.glb",
+    "triangles": 10736,
+    "materials": 2,
+    "clips": [],
+    "sha256": "b0d501095885a1c0551bb94e99ecad1f77ae94c045e6d9be63b783cd48befd5c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Twisted baluster - Linden",
+    "file": "Ornaments/31-twisted-baluster-linden.glb",
+    "triangles": 9446,
+    "materials": 3,
+    "clips": [],
+    "sha256": "078da22447ac21c54e5b34a19cc0b8668d6d57789d3689f86f261777b12a387a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Twisted baluster - Burnished",
+    "file": "Ornaments/32-twisted-baluster-burnished.glb",
+    "triangles": 9960,
+    "materials": 3,
+    "clips": [],
+    "sha256": "54cbf368a2c94e4284f17d1fe95a7f9c21a39c7524158eaf7a62ce59f14eaaa3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Twisted baluster - Garden",
+    "file": "Ornaments/33-twisted-baluster-garden.glb",
+    "triangles": 10474,
+    "materials": 3,
+    "clips": [],
+    "sha256": "a0bb91a660e37a614eb54b343173f7d476afff2a2864a8e00f25eca6f697133b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Twisted baluster - Marquetry",
+    "file": "Ornaments/34-twisted-baluster-marquetry.glb",
+    "triangles": 10988,
+    "materials": 3,
+    "clips": [],
+    "sha256": "529b5cc70b39244e58a0eab324e204298abafbb338ed2faf8a27ef718bc86373",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Twisted baluster - Gilded",
+    "file": "Ornaments/35-twisted-baluster-gilded.glb",
+    "triangles": 11502,
+    "materials": 2,
+    "clips": [],
+    "sha256": "a6ff699d4b044837ec2922b9dfc0528c32b9058b910c6ce53e53c5660217bd23",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Scallop shell applique - Linden",
+    "file": "Ornaments/36-scallop-shell-applique-linden.glb",
+    "triangles": 18188,
+    "materials": 3,
+    "clips": [],
+    "sha256": "63f178444dd9eb8239625544959cb8d77cd3e3f76c41c9fc37e984faf29f4e9c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Scallop shell applique - Burnished",
+    "file": "Ornaments/37-scallop-shell-applique-burnished.glb",
+    "triangles": 18188,
+    "materials": 3,
+    "clips": [],
+    "sha256": "3d53f780a1a4d6e370bb6ba60e61ce6113d85262bc7cc5f2cfe82da6e8238361",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Scallop shell applique - Garden",
+    "file": "Ornaments/38-scallop-shell-applique-garden.glb",
+    "triangles": 18188,
+    "materials": 3,
+    "clips": [],
+    "sha256": "18329d3d66f355cb2f38df2c2ca3795bc3c8290fd4a882c8def41d51c1b1d4a8",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Scallop shell applique - Marquetry",
+    "file": "Ornaments/39-scallop-shell-applique-marquetry.glb",
+    "triangles": 18188,
+    "materials": 3,
+    "clips": [],
+    "sha256": "c6ae48dc9a331e83d40bc210930ee529144bcb26e1b1ef17427830f75ff59de7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Scallop shell applique - Gilded",
+    "file": "Ornaments/40-scallop-shell-applique-gilded.glb",
+    "triangles": 18188,
+    "materials": 2,
+    "clips": [],
+    "sha256": "dd38f6c00d74dcd882d5cea95152cbf96e4ec389a9bc5cb395defd6c1e85b89b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Guilloche frieze - Linden",
+    "file": "Ornaments/41-guilloche-frieze-linden.glb",
+    "triangles": 6020,
+    "materials": 3,
+    "clips": [],
+    "sha256": "2904a05e99295f11fda21c8101806181a06e7ec6b77015dce43cb2a1a7236b1f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Guilloche frieze - Burnished",
+    "file": "Ornaments/42-guilloche-frieze-burnished.glb",
+    "triangles": 6220,
+    "materials": 3,
+    "clips": [],
+    "sha256": "ad85ec048ac2df6aad4ebeab3c100a84a6bace03a5c17cd3d342dbb9baf28a3a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Guilloche frieze - Garden",
+    "file": "Ornaments/43-guilloche-frieze-garden.glb",
+    "triangles": 6420,
+    "materials": 3,
+    "clips": [],
+    "sha256": "5cc2944574640bb4e66e120827208eec83fa825111e6dc4c9a6b4b57c0fc89f5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Guilloche frieze - Marquetry",
+    "file": "Ornaments/44-guilloche-frieze-marquetry.glb",
+    "triangles": 6620,
+    "materials": 3,
+    "clips": [],
+    "sha256": "3199d2a5d9b75e045f876e924955184e3bff63c4f0417613e3e84a8103b18449",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Guilloche frieze - Gilded",
+    "file": "Ornaments/45-guilloche-frieze-gilded.glb",
+    "triangles": 6820,
+    "materials": 2,
+    "clips": [],
+    "sha256": "23c5d730bad23851a7260ea08a757b492d54e956acd816534a613e906624b17e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Acanthus spandrel - Linden",
+    "file": "Ornaments/46-acanthus-spandrel-linden.glb",
+    "triangles": 3640,
+    "materials": 3,
+    "clips": [],
+    "sha256": "b2c10c2843be170d61d3bd7d9ecca2abef395ad98b12b4e39ca59f1a5500f15a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Acanthus spandrel - Burnished",
+    "file": "Ornaments/47-acanthus-spandrel-burnished.glb",
+    "triangles": 4544,
+    "materials": 3,
+    "clips": [],
+    "sha256": "25763ef39ef14d6592ed00f41604f53a3f9581356dc49f2ef2a1586202ec84e9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Acanthus spandrel - Garden",
+    "file": "Ornaments/48-acanthus-spandrel-garden.glb",
+    "triangles": 3640,
+    "materials": 3,
+    "clips": [],
+    "sha256": "c0ecf1cb568835d4e6a5948f69b34414d46f1e6775be8cdc110aa62860315e23",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Acanthus spandrel - Marquetry",
+    "file": "Ornaments/49-acanthus-spandrel-marquetry.glb",
+    "triangles": 4544,
+    "materials": 3,
+    "clips": [],
+    "sha256": "787698b94a24f17cbf29f6141ce1647211a5692ab222c37f85039589b8b44b3c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Ornaments",
+    "name": "Acanthus spandrel - Gilded",
+    "file": "Ornaments/50-acanthus-spandrel-gilded.glb",
+    "triangles": 3640,
+    "materials": 2,
+    "clips": [],
+    "sha256": "2ca711a8828c39eb0367e05d4aebe5ec2434789788a84364a74ef60e92cf9d16",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Barrel-top steamer - Coastal",
+    "file": "Chests/01-barrel-top-steamer-coastal.glb",
+    "triangles": 6614,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "5730318ec6c9859058d56504ec8051904037df9f6bf18c14a230fbfff50ca898",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Barrel-top steamer - Guild",
+    "file": "Chests/02-barrel-top-steamer-guild.glb",
+    "triangles": 8030,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "8d2e26491d39a51d82c74bcb38b5f532d3694e2dd29eda767f6632397d6be76c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Barrel-top steamer - Highland",
+    "file": "Chests/03-barrel-top-steamer-highland.glb",
+    "triangles": 7342,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "dc0eca28d85f813495781af6700d61962470631e1d96dae9858698a10c910c85",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Barrel-top steamer - Railway",
+    "file": "Chests/04-barrel-top-steamer-railway.glb",
+    "triangles": 6614,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "cd0406f9482d6e52cca96df4d1db5ce6e5c8cdbfe7015f37d2d1587164c44eb7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Barrel-top steamer - Estate",
+    "file": "Chests/05-barrel-top-steamer-estate.glb",
+    "triangles": 9830,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "312f7101f17e8dc6737c7d240249927dbbaeb85852ca80eb984c8e21c295edb4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Joiners tool chest - Coastal",
+    "file": "Chests/06-joiners-tool-chest-coastal.glb",
+    "triangles": 8838,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "168f36ee93851f65473c16c7bed042925de9106d741aad32c12b7a1007c8cbe7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Joiners tool chest - Guild",
+    "file": "Chests/07-joiners-tool-chest-guild.glb",
+    "triangles": 10454,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "b50167445f8981e736ec73ac2071be6607c70b2e24555bf75b160534f040d584",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Joiners tool chest - Highland",
+    "file": "Chests/08-joiners-tool-chest-highland.glb",
+    "triangles": 9966,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "97cc55a678f3054175a96be4e7a2608fdaadd99bf953aff46ba99be5d176f279",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Joiners tool chest - Railway",
+    "file": "Chests/09-joiners-tool-chest-railway.glb",
+    "triangles": 8838,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "12eb7705d72ebaf32f7923804824bebc656ad8fc0a421d7b0893e50a987fffd2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Joiners tool chest - Estate",
+    "file": "Chests/10-joiners-tool-chest-estate.glb",
+    "triangles": 10454,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "e7a40518dce138d96f227801ca7728a5ad62e5fb433323197e120e025bdfed92",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Campaign field trunk - Coastal",
+    "file": "Chests/11-campaign-field-trunk-coastal.glb",
+    "triangles": 6614,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "07c1c9c1353f2741016f0c8935541ced4f62853ee0474eadd39e22b687421f4b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Campaign field trunk - Guild",
+    "file": "Chests/12-campaign-field-trunk-guild.glb",
+    "triangles": 8030,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "50ec76e5bd5ecb9f9c43eaa41aabed1f9b2c8955f0bf67b5e8d3ecf2b683f127",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Campaign field trunk - Highland",
+    "file": "Chests/13-campaign-field-trunk-highland.glb",
+    "triangles": 7342,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "cf9fea7e85875697a6f485e68f42df62e5319a7db252d1c99c66e7f0e39929b3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Campaign field trunk - Railway",
+    "file": "Chests/14-campaign-field-trunk-railway.glb",
+    "triangles": 6614,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "ed451f780d3c510a5e2602602d07a7eb076a3c0f4b94cc04b9111bf4d7c44fe9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Campaign field trunk - Estate",
+    "file": "Chests/15-campaign-field-trunk-estate.glb",
+    "triangles": 9830,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "266ebf6ed8fe93280375ef60698fcde6143c29b4e2ce95e832a34e817b148f6b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Apothecary drawers - Coastal",
+    "file": "Chests/16-apothecary-drawers-coastal.glb",
+    "triangles": 13472,
+    "materials": 6,
+    "clips": [
+      "Inspect drawer"
+    ],
+    "sha256": "dd22a7df1caf6b6fef7f1c9812aaa1dd7d62d566d97c25d3fcfdbcaa6835dbec",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Apothecary drawers - Guild",
+    "file": "Chests/17-apothecary-drawers-guild.glb",
+    "triangles": 17048,
+    "materials": 6,
+    "clips": [
+      "Inspect drawer"
+    ],
+    "sha256": "e87a2e51661b918809ea1a0e1d24336b04e989becb77cad6d1686ce6243ad4a6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Apothecary drawers - Highland",
+    "file": "Chests/18-apothecary-drawers-highland.glb",
+    "triangles": 13472,
+    "materials": 5,
+    "clips": [
+      "Inspect drawer"
+    ],
+    "sha256": "285d79a851a821602a4cbdfec3c16ab13a00032295dc1ccdc1ae5295d42ac070",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Apothecary drawers - Railway",
+    "file": "Chests/19-apothecary-drawers-railway.glb",
+    "triangles": 21816,
+    "materials": 6,
+    "clips": [
+      "Inspect drawer"
+    ],
+    "sha256": "a60928b003e1338b5335abe32698dc90fcdb9c017a1d17d0b1fdcb3438924986",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Apothecary drawers - Estate",
+    "file": "Chests/20-apothecary-drawers-estate.glb",
+    "triangles": 17048,
+    "materials": 6,
+    "clips": [
+      "Inspect drawer"
+    ],
+    "sha256": "00b7b4475c5d004c58ef0764aca414fe6079717c0b160927ef7525a08c61895d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Tapered sea coffer - Coastal",
+    "file": "Chests/21-tapered-sea-coffer-coastal.glb",
+    "triangles": 7958,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "6aeb4aa715d7d2162a89844e357b5ef0c838b572111ee9211728790dd28c4b4c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Tapered sea coffer - Guild",
+    "file": "Chests/22-tapered-sea-coffer-guild.glb",
+    "triangles": 9574,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "8b1df9d37a57e102db32907e4ee6fee2738606963ea70bdd831304507ee9f8e2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Tapered sea coffer - Highland",
+    "file": "Chests/23-tapered-sea-coffer-highland.glb",
+    "triangles": 9086,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "1139af62ff617bbdc2769d77bdaf12c81c1369e2c20a52bd8f915b2524f97408",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Tapered sea coffer - Railway",
+    "file": "Chests/24-tapered-sea-coffer-railway.glb",
+    "triangles": 7958,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "158f77219cc1ddd91d7ad11e5e99f46a07c81ebcc9218c06fa8aced9c323a84b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Tapered sea coffer - Estate",
+    "file": "Chests/25-tapered-sea-coffer-estate.glb",
+    "triangles": 9574,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "6885384369624ab9a12ea61bf889014633ddc0da22f6bcb0b7cb93a4f719db67",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Oval milliners trunk - Coastal",
+    "file": "Chests/26-oval-milliners-trunk-coastal.glb",
+    "triangles": 6274,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "7f835536767536a9e402488b91fa447e725954cadbf5819b003c34899677837b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Oval milliners trunk - Guild",
+    "file": "Chests/27-oval-milliners-trunk-guild.glb",
+    "triangles": 7002,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "5e7f92d8611139a60bcb277b4d6913792442dd342637dcf58d821ef0a66dd231",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Oval milliners trunk - Highland",
+    "file": "Chests/28-oval-milliners-trunk-highland.glb",
+    "triangles": 7002,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "bb845c7f7213f9bc8d4cf7205a79ce7ad8bfa6250476c3e5c70077a759461df9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Oval milliners trunk - Railway",
+    "file": "Chests/29-oval-milliners-trunk-railway.glb",
+    "triangles": 6274,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "75944b16040bcdadcaedfa4a40da7fce540721060a52190f40436638680764ed",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Oval milliners trunk - Estate",
+    "file": "Chests/30-oval-milliners-trunk-estate.glb",
+    "triangles": 8802,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "7669da28383d4c87abc70dcf613f4f2d1d9ded7c55530274c654f779662c3f06",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Ironbound document box - Coastal",
+    "file": "Chests/31-ironbound-document-box-coastal.glb",
+    "triangles": 6614,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "7bed0644540554777532b7bd454d2e1aee07284c85969ffd70871166c54a3f69",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Ironbound document box - Guild",
+    "file": "Chests/32-ironbound-document-box-guild.glb",
+    "triangles": 8030,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "85fb1cbd481251199f440b58530867ac3b9ac3e624e89fe88286c5abc91903a8",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Ironbound document box - Highland",
+    "file": "Chests/33-ironbound-document-box-highland.glb",
+    "triangles": 7342,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "a58605e5e0ce2e99082fe1f729f066a4651cfcf84098a70ca1b8df9608e005ca",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Ironbound document box - Railway",
+    "file": "Chests/34-ironbound-document-box-railway.glb",
+    "triangles": 6614,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "da9c0db78e6831ced67c76de0e983c395e174f5440401b76eaadb92e5d69e697",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Ironbound document box - Estate",
+    "file": "Chests/35-ironbound-document-box-estate.glb",
+    "triangles": 9830,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "4f4f6cbda42119867f81480663ecd4e818ca7735c3981b90d16955b9cf860ec4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Marquetry jewel casket - Coastal",
+    "file": "Chests/36-marquetry-jewel-casket-coastal.glb",
+    "triangles": 8838,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "3db429d7aa73b2b87a53564be204852e3da7f82972b2e27eba7f8d64d0b90163",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Marquetry jewel casket - Guild",
+    "file": "Chests/37-marquetry-jewel-casket-guild.glb",
+    "triangles": 10454,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "ee83dd79242c53b1be13e2b1fd23a5c837a72993c3f0525060c67aeed51b3bd8",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Marquetry jewel casket - Highland",
+    "file": "Chests/38-marquetry-jewel-casket-highland.glb",
+    "triangles": 9966,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "8902c9c5ead42e175335873fd7a597ba9c1b3508ae2e708c2e8b5cd0da5f63f4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Marquetry jewel casket - Railway",
+    "file": "Chests/39-marquetry-jewel-casket-railway.glb",
+    "triangles": 8838,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "69a1aad3046d043c1ef6e6ce4ea6328eabc599b9e355546e6585a11a2a2acfb1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Marquetry jewel casket - Estate",
+    "file": "Chests/40-marquetry-jewel-casket-estate.glb",
+    "triangles": 10454,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "d8d183caf9957d48e59a4393981f03c85593f2484a0cd451bd59ab5275151f2f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Field dispensary case - Coastal",
+    "file": "Chests/41-field-dispensary-case-coastal.glb",
+    "triangles": 7238,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "0ae47184c9f211352c2f5d88369350c591f928d13d08ecbb9da89c82cda4ce1d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Field dispensary case - Guild",
+    "file": "Chests/42-field-dispensary-case-guild.glb",
+    "triangles": 8654,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "855b9e2d9245f245ae5e1c6b255ccabcffa7859900a64ae3ff490f93134deaac",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Field dispensary case - Highland",
+    "file": "Chests/43-field-dispensary-case-highland.glb",
+    "triangles": 7966,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "eaff71011fc7519e24dc847e09c95eb15e846c4287d0516a835a4ff18be64822",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Field dispensary case - Railway",
+    "file": "Chests/44-field-dispensary-case-railway.glb",
+    "triangles": 7238,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "62e7cf2dfdf11a2c123feef746f5512f63294509bf3128d43d49d6dfa18380e3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Field dispensary case - Estate",
+    "file": "Chests/45-field-dispensary-case-estate.glb",
+    "triangles": 10454,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "6349029a5d9283bb393c254db60180514cd773486b05266102443a97832388dd",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Woven travel hamper - Coastal",
+    "file": "Chests/46-woven-travel-hamper-coastal.glb",
+    "triangles": 46166,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "1759a0a2b55aa7bd0b8bc6cef40bce60093d20ec3f6fb473006a73d538c18b4a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Woven travel hamper - Guild",
+    "file": "Chests/47-woven-travel-hamper-guild.glb",
+    "triangles": 47582,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "27a8e02c8a0788c408e3e0f47365201ecb5c3f89a14fa6fc92af1863d6f03d8f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Woven travel hamper - Highland",
+    "file": "Chests/48-woven-travel-hamper-highland.glb",
+    "triangles": 46894,
+    "materials": 6,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "4f49923c8c39a5c15d34532fa20b6c75090ae824a98a6c33aaadabaacbbf1ef1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Woven travel hamper - Railway",
+    "file": "Chests/49-woven-travel-hamper-railway.glb",
+    "triangles": 46166,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "a65fa5c126968e304bbe7b12edceba689a09bb2b768af456141c50fa968e59ad",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Chests",
+    "name": "Woven travel hamper - Estate",
+    "file": "Chests/50-woven-travel-hamper-estate.glb",
+    "triangles": 49382,
+    "materials": 7,
+    "clips": [
+      "Open and close lid"
+    ],
+    "sha256": "263f935b8873842f87bfd51787aa53f82f4a49a666e6c90f147fd1acea2ba8e0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Coopers mallet - Pattern I",
+    "file": "Tools/01-coopers-mallet-pattern-i.glb",
+    "triangles": 2888,
+    "materials": 6,
+    "clips": [],
+    "sha256": "869803ea8e26f856e8a303bddc14e5ea6be20e8525365be3f1a150d3122a4da1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Coopers mallet - Bench pattern",
+    "file": "Tools/02-coopers-mallet-bench-pattern.glb",
+    "triangles": 2888,
+    "materials": 5,
+    "clips": [],
+    "sha256": "d5b4e15511f600eb537460740ec300857e5a94db0f0b665c598943f9d2dc9130",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Coopers mallet - Travel pattern",
+    "file": "Tools/03-coopers-mallet-travel-pattern.glb",
+    "triangles": 2888,
+    "materials": 5,
+    "clips": [],
+    "sha256": "76453172c3511a628e152d6cbc0c4790faa27a2bca0004fb13d99461c316aae2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Coopers mallet - Foremans pattern",
+    "file": "Tools/04-coopers-mallet-foremans-pattern.glb",
+    "triangles": 2888,
+    "materials": 5,
+    "clips": [],
+    "sha256": "f4ac1e6ce49d0fea4feb3f6c58e558b4358f5ebf52ae504cdc2c19efe82582d7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Coopers mallet - Exhibition pattern",
+    "file": "Tools/05-coopers-mallet-exhibition-pattern.glb",
+    "triangles": 2888,
+    "materials": 5,
+    "clips": [],
+    "sha256": "f5f45bd724ebba07e455766d9cfa57a519dabd4e3d41530e07846ba791bd2702",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet smoothing plane - Pattern I",
+    "file": "Tools/06-cabinet-smoothing-plane-pattern-i.glb",
+    "triangles": 1676,
+    "materials": 7,
+    "clips": [],
+    "sha256": "d50d3d69792939246847a13db1b4c4211256d6fbc46989261009319bcc37ddd9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet smoothing plane - Bench pattern",
+    "file": "Tools/07-cabinet-smoothing-plane-bench-pattern.glb",
+    "triangles": 1676,
+    "materials": 6,
+    "clips": [],
+    "sha256": "b00d3f04c388da457d3d14df437865594c5f30e08c257b4972d8e824eedc1a37",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet smoothing plane - Travel pattern",
+    "file": "Tools/08-cabinet-smoothing-plane-travel-pattern.glb",
+    "triangles": 1676,
+    "materials": 6,
+    "clips": [],
+    "sha256": "a6039c974220e91ded238e6ece89f1266337f7790bc525a784a513fe0b56206b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet smoothing plane - Foremans pattern",
+    "file": "Tools/09-cabinet-smoothing-plane-foremans-pattern.glb",
+    "triangles": 1676,
+    "materials": 6,
+    "clips": [],
+    "sha256": "2aaf873f300aa61683a44a32ebda8ac05289974132229d2e3f7602372251d87f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet smoothing plane - Exhibition pattern",
+    "file": "Tools/10-cabinet-smoothing-plane-exhibition-pattern.glb",
+    "triangles": 1676,
+    "materials": 6,
+    "clips": [],
+    "sha256": "d81081a9770dd68a694896dfba225512c0d6b2eb77fad3b4833dc504f2c1c860",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Surveyors spirit level - Pattern I",
+    "file": "Tools/11-surveyors-spirit-level-pattern-i.glb",
+    "triangles": 3204,
+    "materials": 8,
+    "clips": [],
+    "sha256": "6c568a66229fb7783d169d893adf959a85d38564b4a25f9adc3e92fee6d8cdda",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Surveyors spirit level - Bench pattern",
+    "file": "Tools/12-surveyors-spirit-level-bench-pattern.glb",
+    "triangles": 3204,
+    "materials": 7,
+    "clips": [],
+    "sha256": "a7592948bd0db338e7189d916c9733d8ab9771bfd3ae1402dd1c561e8f786843",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Surveyors spirit level - Travel pattern",
+    "file": "Tools/13-surveyors-spirit-level-travel-pattern.glb",
+    "triangles": 3204,
+    "materials": 7,
+    "clips": [],
+    "sha256": "8261d60d9133375a166b40a2b4462f7b758c5d451826f4a8bbd21fdb34138561",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Surveyors spirit level - Foremans pattern",
+    "file": "Tools/14-surveyors-spirit-level-foremans-pattern.glb",
+    "triangles": 3204,
+    "materials": 7,
+    "clips": [],
+    "sha256": "f0c82b7e99208c8d1c5a2904348a58ec8f5757b9e1b444a28565a42e324cb2cd",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Surveyors spirit level - Exhibition pattern",
+    "file": "Tools/15-surveyors-spirit-level-exhibition-pattern.glb",
+    "triangles": 3204,
+    "materials": 7,
+    "clips": [],
+    "sha256": "ffebabc5fcca0ac5dcd449ab8644dd627309b8c20e731b1aee0e9d5dfb2ba1be",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Spring dividers - Pattern I",
+    "file": "Tools/16-spring-dividers-pattern-i.glb",
+    "triangles": 1566,
+    "materials": 7,
+    "clips": [],
+    "sha256": "2cfa09ca7549ba0f0d51fe0e0212d331283b2df23599feb39abf523ff0b30261",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Spring dividers - Bench pattern",
+    "file": "Tools/17-spring-dividers-bench-pattern.glb",
+    "triangles": 1566,
+    "materials": 6,
+    "clips": [],
+    "sha256": "7b21cc281e21c2fa6667469ba4445ef0436ff8fa5db1ffcc77a38a63e9fbde0f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Spring dividers - Travel pattern",
+    "file": "Tools/18-spring-dividers-travel-pattern.glb",
+    "triangles": 1566,
+    "materials": 6,
+    "clips": [],
+    "sha256": "1c4da8610fd0b310b49eec4027e651fa629cf86be2393210359d90f73ad55b40",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Spring dividers - Foremans pattern",
+    "file": "Tools/19-spring-dividers-foremans-pattern.glb",
+    "triangles": 1566,
+    "materials": 6,
+    "clips": [],
+    "sha256": "646a483e29dab31e287f5c60d22e5db7474b35d39cb93a87b15f0077ddbabc25",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Spring dividers - Exhibition pattern",
+    "file": "Tools/20-spring-dividers-exhibition-pattern.glb",
+    "triangles": 1566,
+    "materials": 6,
+    "clips": [],
+    "sha256": "6ab0f15fa0ce1cc6562d1922943775a291c939f8580ca0fcf76ba5007f3ed39f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Carpenters screw clamp - Pattern I",
+    "file": "Tools/21-carpenters-screw-clamp-pattern-i.glb",
+    "triangles": 4304,
+    "materials": 6,
+    "clips": [],
+    "sha256": "74a8d169d24f48d4efccd04133feaa2d666aabce416e5fe1176c1992a3c2f6c7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Carpenters screw clamp - Bench pattern",
+    "file": "Tools/22-carpenters-screw-clamp-bench-pattern.glb",
+    "triangles": 4816,
+    "materials": 5,
+    "clips": [],
+    "sha256": "2f2bef33244b4c755e5bbeb2d7a6bd5dd47008bf9b8875e77bdd0b82ca22656d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Carpenters screw clamp - Travel pattern",
+    "file": "Tools/23-carpenters-screw-clamp-travel-pattern.glb",
+    "triangles": 4048,
+    "materials": 5,
+    "clips": [],
+    "sha256": "5f9918c3c4737f97a449304d0a292793768c56e0c1e7d225c79374dde8e51dad",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Carpenters screw clamp - Foremans pattern",
+    "file": "Tools/24-carpenters-screw-clamp-foremans-pattern.glb",
+    "triangles": 5072,
+    "materials": 5,
+    "clips": [],
+    "sha256": "b292c028e875a34f7d912d81835e799003f35ef32aee5c4fafb817f2f37c6a3e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Carpenters screw clamp - Exhibition pattern",
+    "file": "Tools/25-carpenters-screw-clamp-exhibition-pattern.glb",
+    "triangles": 4816,
+    "materials": 5,
+    "clips": [],
+    "sha256": "d90d3798001c5325c16281af85287cb0b26d1582c764b18cfad45bbdc768d35c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Oval varnish brush - Pattern I",
+    "file": "Tools/26-oval-varnish-brush-pattern-i.glb",
+    "triangles": 7936,
+    "materials": 7,
+    "clips": [],
+    "sha256": "c269e7c3fe43632fadb39019bcb03b6787521bfabf75b14a823f90a657a27b03",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Oval varnish brush - Bench pattern",
+    "file": "Tools/27-oval-varnish-brush-bench-pattern.glb",
+    "triangles": 7936,
+    "materials": 6,
+    "clips": [],
+    "sha256": "0929f5564e973ea472c6ee0105b0a33b7eefb430d1934d881ede0f6d0bba5d04",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Oval varnish brush - Travel pattern",
+    "file": "Tools/28-oval-varnish-brush-travel-pattern.glb",
+    "triangles": 7936,
+    "materials": 6,
+    "clips": [],
+    "sha256": "0a99aa70f254f4ae5844bfe67905591370a9fd6cc3b313383efc8babcc1ea13b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Oval varnish brush - Foremans pattern",
+    "file": "Tools/29-oval-varnish-brush-foremans-pattern.glb",
+    "triangles": 7936,
+    "materials": 6,
+    "clips": [],
+    "sha256": "e412597c7716a295ca4950e3ffdc7a3748326a532ef5f1c6f11c419931960c89",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Oval varnish brush - Exhibition pattern",
+    "file": "Tools/30-oval-varnish-brush-exhibition-pattern.glb",
+    "triangles": 7936,
+    "materials": 6,
+    "clips": [],
+    "sha256": "753b3b32136f3cb281c0f2f53d87baae25c32c07d088f40f841f5b4496eb0566",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Wheel marking gauge - Pattern I",
+    "file": "Tools/31-wheel-marking-gauge-pattern-i.glb",
+    "triangles": 4348,
+    "materials": 6,
+    "clips": [],
+    "sha256": "61c68514bc41342d476458c32e183eaf963210989a7cecfa5907b857a1275a3a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Wheel marking gauge - Bench pattern",
+    "file": "Tools/32-wheel-marking-gauge-bench-pattern.glb",
+    "triangles": 4348,
+    "materials": 5,
+    "clips": [],
+    "sha256": "11dd39aa9e55b7621c439273a93d6f8fb4fb4fad507cd4189e54d8423f2c90a7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Wheel marking gauge - Travel pattern",
+    "file": "Tools/33-wheel-marking-gauge-travel-pattern.glb",
+    "triangles": 4348,
+    "materials": 5,
+    "clips": [],
+    "sha256": "b318a5bc7a1a2a998881a25f91f494a07689c7ef23aac7a33b5bd40fbde7d255",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Wheel marking gauge - Foremans pattern",
+    "file": "Tools/34-wheel-marking-gauge-foremans-pattern.glb",
+    "triangles": 4348,
+    "materials": 5,
+    "clips": [],
+    "sha256": "4294b742e8cfd846c8ca391a5de033b75db733b2e8504635c6310b431491ab1a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Wheel marking gauge - Exhibition pattern",
+    "file": "Tools/35-wheel-marking-gauge-exhibition-pattern.glb",
+    "triangles": 4348,
+    "materials": 5,
+    "clips": [],
+    "sha256": "30668e0e8c523d0fb847f9de5047d9191cc150f39e436a3cd30fd4a6f40f78b1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Brace and bit - Pattern I",
+    "file": "Tools/36-brace-and-bit-pattern-i.glb",
+    "triangles": 2212,
+    "materials": 6,
+    "clips": [],
+    "sha256": "10599bf02d0bb0995fd76580db54a6b358136c2e1b8199cbff7bb32d6ae1bd15",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Brace and bit - Bench pattern",
+    "file": "Tools/37-brace-and-bit-bench-pattern.glb",
+    "triangles": 2212,
+    "materials": 5,
+    "clips": [],
+    "sha256": "3f82001dc62ca8aed5a9f824fe6b9bd8d67a2c54c4a7b102852150313ab42015",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Brace and bit - Travel pattern",
+    "file": "Tools/38-brace-and-bit-travel-pattern.glb",
+    "triangles": 2212,
+    "materials": 5,
+    "clips": [],
+    "sha256": "2e5cb85949fca4a146f431b6b7e3bb65a38fc8b5151211ae39184dc3a84c7662",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Brace and bit - Foremans pattern",
+    "file": "Tools/39-brace-and-bit-foremans-pattern.glb",
+    "triangles": 2212,
+    "materials": 5,
+    "clips": [],
+    "sha256": "8a4bca19e31e3289ee250b03dc56b77d8a1884cca9b4dd341ebbc2959d03cc56",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Brace and bit - Exhibition pattern",
+    "file": "Tools/40-brace-and-bit-exhibition-pattern.glb",
+    "triangles": 2212,
+    "materials": 5,
+    "clips": [],
+    "sha256": "d44aaf8c5f4c30d341b19dc2c0f41466285a34d29811082f63ed4101b6015889",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet spokeshave - Pattern I",
+    "file": "Tools/41-cabinet-spokeshave-pattern-i.glb",
+    "triangles": 696,
+    "materials": 7,
+    "clips": [],
+    "sha256": "9b83561faef308bb064b663ccf4a0231c3dcc9d675b45984c37547eae1b3c8e9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet spokeshave - Bench pattern",
+    "file": "Tools/42-cabinet-spokeshave-bench-pattern.glb",
+    "triangles": 696,
+    "materials": 6,
+    "clips": [],
+    "sha256": "d5a40edd5029fd56da6d65cdaa23dc31ee9e3fba09b96d02ab390bbfd8557f97",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet spokeshave - Travel pattern",
+    "file": "Tools/43-cabinet-spokeshave-travel-pattern.glb",
+    "triangles": 696,
+    "materials": 6,
+    "clips": [],
+    "sha256": "1eba7772e309022210f457816261bdfc5491946b34673337dc7ad20b4ae8a077",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet spokeshave - Foremans pattern",
+    "file": "Tools/44-cabinet-spokeshave-foremans-pattern.glb",
+    "triangles": 696,
+    "materials": 6,
+    "clips": [],
+    "sha256": "d733937f9170fa00aaf575ac25496629182b27ff7a1e2f148e8db09182883fd8",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Cabinet spokeshave - Exhibition pattern",
+    "file": "Tools/45-cabinet-spokeshave-exhibition-pattern.glb",
+    "triangles": 696,
+    "materials": 6,
+    "clips": [],
+    "sha256": "071dd9eb0873f39ac699fa32be9233e51fbf9a4bc4b358cadda6c26dbe614665",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Joiners try square - Pattern I",
+    "file": "Tools/46-joiners-try-square-pattern-i.glb",
+    "triangles": 6376,
+    "materials": 7,
+    "clips": [],
+    "sha256": "5b572763d9a58ad41542e5dbf7568f4128930647449a4aba33a6d802c8abd3ca",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Joiners try square - Bench pattern",
+    "file": "Tools/47-joiners-try-square-bench-pattern.glb",
+    "triangles": 6376,
+    "materials": 6,
+    "clips": [],
+    "sha256": "0c9b954a6ae7dd7950077c94251209820f50bc52ebd7c3ee175143672a2650d3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Joiners try square - Travel pattern",
+    "file": "Tools/48-joiners-try-square-travel-pattern.glb",
+    "triangles": 6376,
+    "materials": 6,
+    "clips": [],
+    "sha256": "c447f93089b302163c87b370117a8f8217f7a7481781e8c865c92a6611ed9862",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Joiners try square - Foremans pattern",
+    "file": "Tools/49-joiners-try-square-foremans-pattern.glb",
+    "triangles": 6376,
+    "materials": 6,
+    "clips": [],
+    "sha256": "e178284dab15ed96e23ec3cd4210f18f9876c894b4b30ce7aa50b7595373ddc4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Tools",
+    "name": "Joiners try square - Exhibition pattern",
+    "file": "Tools/50-joiners-try-square-exhibition-pattern.glb",
+    "triangles": 6376,
+    "materials": 6,
+    "clips": [],
+    "sha256": "100ab194021f62b4ada73c7c13739453f7022cf71a50bd689c08cb9cb1f57cf7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Crescent sabre wall piece - Thistle court",
+    "file": "Armory/01-crescent-sabre-wall-piece-thistle-court.glb",
+    "triangles": 7188,
+    "materials": 6,
+    "clips": [],
+    "sha256": "9e8dabe039ab04286a8adf9f3690972bcb2b5278c5b252f15018a0a8a7f0a1f5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Crescent sabre wall piece - Solar court",
+    "file": "Armory/02-crescent-sabre-wall-piece-solar-court.glb",
+    "triangles": 7528,
+    "materials": 5,
+    "clips": [],
+    "sha256": "59f43bbc6b223feeb9f651a367ea47ea863c3551dd246377f3187d3733c1f652",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Crescent sabre wall piece - Raven court",
+    "file": "Armory/03-crescent-sabre-wall-piece-raven-court.glb",
+    "triangles": 7868,
+    "materials": 5,
+    "clips": [],
+    "sha256": "4d21630da0f1b4eed3af53cfb7564905e27df2f9580fa79c4d105a59850a247e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Crescent sabre wall piece - Tidal court",
+    "file": "Armory/04-crescent-sabre-wall-piece-tidal-court.glb",
+    "triangles": 8208,
+    "materials": 6,
+    "clips": [],
+    "sha256": "d9608ec9897c520ed175c37c701a7b3000d0d3cd691e3975a19f90b73818984e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Crescent sabre wall piece - Laurel court",
+    "file": "Armory/05-crescent-sabre-wall-piece-laurel-court.glb",
+    "triangles": 8548,
+    "materials": 6,
+    "clips": [],
+    "sha256": "66d4068aec09d83364603f9fb682e4ea769473e64cb37a9f9c4ab28a9a150daf",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Sun court parade sword - Thistle court",
+    "file": "Armory/06-sun-court-parade-sword-thistle-court.glb",
+    "triangles": 6984,
+    "materials": 6,
+    "clips": [],
+    "sha256": "d2fed29f08eb052225481b017bccf9270b4068a54ec1ccca1010193c6b46c0c1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Sun court parade sword - Solar court",
+    "file": "Armory/07-sun-court-parade-sword-solar-court.glb",
+    "triangles": 7324,
+    "materials": 5,
+    "clips": [],
+    "sha256": "978a6fa6ab1f78ccad88f621e0f8d0d9d8de5cc735baf4103b3944f6ad0ef19d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Sun court parade sword - Raven court",
+    "file": "Armory/08-sun-court-parade-sword-raven-court.glb",
+    "triangles": 7664,
+    "materials": 5,
+    "clips": [],
+    "sha256": "f5577c49a17646d0bfb05ca5db757c5581c316d79a05b6fc4c5dd660f9ff734a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Sun court parade sword - Tidal court",
+    "file": "Armory/09-sun-court-parade-sword-tidal-court.glb",
+    "triangles": 8004,
+    "materials": 6,
+    "clips": [],
+    "sha256": "5d283bc38b938f472ac531f735e1279c9a014c643cbb697cb95d1e602d9b5d8f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Sun court parade sword - Laurel court",
+    "file": "Armory/10-sun-court-parade-sword-laurel-court.glb",
+    "triangles": 8344,
+    "materials": 6,
+    "clips": [],
+    "sha256": "03719d019dd4709aad40314b49c26fa96145dc27b6b007d06dca90c69c30334e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Moon axe stage prop - Thistle court",
+    "file": "Armory/11-moon-axe-stage-prop-thistle-court.glb",
+    "triangles": 7244,
+    "materials": 7,
+    "clips": [],
+    "sha256": "96f437aa3b8147b38ce746323c6e61704bdd5b3b2f2e6354f20976aefc80c15a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Moon axe stage prop - Solar court",
+    "file": "Armory/12-moon-axe-stage-prop-solar-court.glb",
+    "triangles": 7444,
+    "materials": 6,
+    "clips": [],
+    "sha256": "65cc63cd40d6ff801cb638a638ba132ff8e448ca6a01e10e33540114020398f5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Moon axe stage prop - Raven court",
+    "file": "Armory/13-moon-axe-stage-prop-raven-court.glb",
+    "triangles": 7644,
+    "materials": 6,
+    "clips": [],
+    "sha256": "ab3ea1e8e31920d95cf62ee0841a84116910d1573f1af5a57c75397d7f372f6f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Moon axe stage prop - Tidal court",
+    "file": "Armory/14-moon-axe-stage-prop-tidal-court.glb",
+    "triangles": 7844,
+    "materials": 7,
+    "clips": [],
+    "sha256": "31bb3a949bc966fae5ca5c1c091dca2acf0c904114da5ce7564c8071c8f1a131",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Moon axe stage prop - Laurel court",
+    "file": "Armory/15-moon-axe-stage-prop-laurel-court.glb",
+    "triangles": 8044,
+    "materials": 7,
+    "clips": [],
+    "sha256": "a27aafef7200776c3e01490b5e124d88e8d31c3323e60e6c3878c3c650719991",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Banner halberd ornament - Thistle court",
+    "file": "Armory/16-banner-halberd-ornament-thistle-court.glb",
+    "triangles": 7244,
+    "materials": 7,
+    "clips": [],
+    "sha256": "8efd7363526838489641c120870f4bebd98d623c1e1db801cc04a01155a512cf",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Banner halberd ornament - Solar court",
+    "file": "Armory/17-banner-halberd-ornament-solar-court.glb",
+    "triangles": 7444,
+    "materials": 6,
+    "clips": [],
+    "sha256": "a52395d8cdffe807a7f7cba1c7a775d76a7d51350ce613022d4592222624db58",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Banner halberd ornament - Raven court",
+    "file": "Armory/18-banner-halberd-ornament-raven-court.glb",
+    "triangles": 7644,
+    "materials": 6,
+    "clips": [],
+    "sha256": "7e5f1825a66dfbf02efeb6c24d6ae51e0a712704d647e3e7715cb6046da81af4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Banner halberd ornament - Tidal court",
+    "file": "Armory/19-banner-halberd-ornament-tidal-court.glb",
+    "triangles": 7844,
+    "materials": 7,
+    "clips": [],
+    "sha256": "efc61d1dd497a16a849606ad66dc117b0489225f234cec5e0e421726abee14df",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Banner halberd ornament - Laurel court",
+    "file": "Armory/20-banner-halberd-ornament-laurel-court.glb",
+    "triangles": 8044,
+    "materials": 7,
+    "clips": [],
+    "sha256": "33bae3e938c1edc84b0e4659f7c2740101b17595e5329ba9cb20226a8e44e97c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Heraldic kite shield - Thistle court",
+    "file": "Armory/21-heraldic-kite-shield-thistle-court.glb",
+    "triangles": 3472,
+    "materials": 6,
+    "clips": [],
+    "sha256": "a88ddefee208308f46b744e07e0239cc2b190e80caee24e9939b60f2e23afeb3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Heraldic kite shield - Solar court",
+    "file": "Armory/22-heraldic-kite-shield-solar-court.glb",
+    "triangles": 3572,
+    "materials": 5,
+    "clips": [],
+    "sha256": "fd16059ec5fb0769d9c44c8b1aae10894e9ebe5d4fe6005c7c9dc2b1a5c7e051",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Heraldic kite shield - Raven court",
+    "file": "Armory/23-heraldic-kite-shield-raven-court.glb",
+    "triangles": 3672,
+    "materials": 5,
+    "clips": [],
+    "sha256": "d71aa1e2ab570ca6dfd2d0ccc5eeabc54774697498047594accdb29c580b2c8e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Heraldic kite shield - Tidal court",
+    "file": "Armory/24-heraldic-kite-shield-tidal-court.glb",
+    "triangles": 3772,
+    "materials": 6,
+    "clips": [],
+    "sha256": "87945e8fc9aeefc4ace4ac902275fe8c1815e25af502f07ada78e34fb7776e3b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Heraldic kite shield - Laurel court",
+    "file": "Armory/25-heraldic-kite-shield-laurel-court.glb",
+    "triangles": 3872,
+    "materials": 6,
+    "clips": [],
+    "sha256": "8dbd75a1b5270634753c85454e58473b141d22058794aff379a1f5a04fd54f27",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Embossed round shield - Thistle court",
+    "file": "Armory/26-embossed-round-shield-thistle-court.glb",
+    "triangles": 16800,
+    "materials": 6,
+    "clips": [],
+    "sha256": "6322c35b205340f6ae27780db36d1c9fc2ebe3503e0c3c3e10dabb491d0d02c5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Embossed round shield - Solar court",
+    "file": "Armory/27-embossed-round-shield-solar-court.glb",
+    "triangles": 18300,
+    "materials": 5,
+    "clips": [],
+    "sha256": "5aa05f330627d1dd58e2511d07a78443fa6f52962e7e2e296177428b6d0e9828",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Embossed round shield - Raven court",
+    "file": "Armory/28-embossed-round-shield-raven-court.glb",
+    "triangles": 19800,
+    "materials": 5,
+    "clips": [],
+    "sha256": "385569eef18e91697e3734ea822f15b9aa2df84bd37465a405875f6e2b1bc85d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Embossed round shield - Tidal court",
+    "file": "Armory/29-embossed-round-shield-tidal-court.glb",
+    "triangles": 21300,
+    "materials": 6,
+    "clips": [],
+    "sha256": "8c038edab4c1f2026c1ebd7ce55a5e23f383d634d026b7b18dd8b486911054ea",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Embossed round shield - Laurel court",
+    "file": "Armory/30-embossed-round-shield-laurel-court.glb",
+    "triangles": 22800,
+    "materials": 6,
+    "clips": [],
+    "sha256": "30b4e2ca32ddf34852c5fd618dad09085fc4e1cd496c3458c9bf12f4b75967f7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Astral procession staff - Thistle court",
+    "file": "Armory/31-astral-procession-staff-thistle-court.glb",
+    "triangles": 8668,
+    "materials": 7,
+    "clips": [],
+    "sha256": "96902ae49c67bcfdcba183fc8beac70e66f42711060b0eef3e37a46f8ed93669",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Astral procession staff - Solar court",
+    "file": "Armory/32-astral-procession-staff-solar-court.glb",
+    "triangles": 8792,
+    "materials": 6,
+    "clips": [],
+    "sha256": "1cb23b073283a484a3ab673be83f8e7ec84d27a0d42bcc1dd3c79e17b2170596",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Astral procession staff - Raven court",
+    "file": "Armory/33-astral-procession-staff-raven-court.glb",
+    "triangles": 8916,
+    "materials": 6,
+    "clips": [],
+    "sha256": "6533927c2e8eff3f951927c658f6237f68b067ec0d991305242224c3ab8cbf84",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Astral procession staff - Tidal court",
+    "file": "Armory/34-astral-procession-staff-tidal-court.glb",
+    "triangles": 9040,
+    "materials": 7,
+    "clips": [],
+    "sha256": "217aa625194386c5625a06390b24f4c032913d78f19d73fd78c0b57955e7393f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Astral procession staff - Laurel court",
+    "file": "Armory/35-astral-procession-staff-laurel-court.glb",
+    "triangles": 9164,
+    "materials": 7,
+    "clips": [],
+    "sha256": "165ae7c517629f04f95a9f6136729f6f023bb14fecc67efa6ba3d333e62dfccc",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Leaf glaive stage prop - Thistle court",
+    "file": "Armory/36-leaf-glaive-stage-prop-thistle-court.glb",
+    "triangles": 8242,
+    "materials": 7,
+    "clips": [],
+    "sha256": "4e6fcbae04b32685f5bfa09a8882551b495d6df8d9062ca285639c91c8dd45a4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Leaf glaive stage prop - Solar court",
+    "file": "Armory/37-leaf-glaive-stage-prop-solar-court.glb",
+    "triangles": 8582,
+    "materials": 6,
+    "clips": [],
+    "sha256": "3fffec2fd2026506978c155bdf1b9e5da96f4068f22b8ee010a9ba80c40d03bd",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Leaf glaive stage prop - Raven court",
+    "file": "Armory/38-leaf-glaive-stage-prop-raven-court.glb",
+    "triangles": 8922,
+    "materials": 6,
+    "clips": [],
+    "sha256": "00d647f31738f159c974ad1278fc1293ccfa68ceb07a18ea19ee5f7240bf224a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Leaf glaive stage prop - Tidal court",
+    "file": "Armory/39-leaf-glaive-stage-prop-tidal-court.glb",
+    "triangles": 9262,
+    "materials": 7,
+    "clips": [],
+    "sha256": "18116f986938f8e059e5decd258b63e91182acdb84f8a89b4c7707cc59278655",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Leaf glaive stage prop - Laurel court",
+    "file": "Armory/40-leaf-glaive-stage-prop-laurel-court.glb",
+    "triangles": 9602,
+    "materials": 7,
+    "clips": [],
+    "sha256": "7b73471b3bdaa190a0325c93987001880d22389bc9c5697725147aaebc738fbf",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Festival hammer - Thistle court",
+    "file": "Armory/41-festival-hammer-thistle-court.glb",
+    "triangles": 8920,
+    "materials": 7,
+    "clips": [],
+    "sha256": "b82ae60154f0ae58db46edf1ee8f00a98899d6fbb49f1ace5e18cf8bd0142ee2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Festival hammer - Solar court",
+    "file": "Armory/42-festival-hammer-solar-court.glb",
+    "triangles": 9120,
+    "materials": 6,
+    "clips": [],
+    "sha256": "c82936874033c2331d0332d6ba255f81197b0fc26d123941c2bfda805c881199",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Festival hammer - Raven court",
+    "file": "Armory/43-festival-hammer-raven-court.glb",
+    "triangles": 9320,
+    "materials": 6,
+    "clips": [],
+    "sha256": "1a1a4851f6f4e130c12d57ec807c79094cde5954bc5a9803985d7a55ae86a9d6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Festival hammer - Tidal court",
+    "file": "Armory/44-festival-hammer-tidal-court.glb",
+    "triangles": 9520,
+    "materials": 7,
+    "clips": [],
+    "sha256": "1ac82696ee1130232c26dd99991b5e4b7e18350420e38c18e349209ae1f01c88",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Festival hammer - Laurel court",
+    "file": "Armory/45-festival-hammer-laurel-court.glb",
+    "triangles": 9720,
+    "materials": 7,
+    "clips": [],
+    "sha256": "e933effb5e750356fb6c505ac9a502cf09abb9e59e6303c6615f0f372142eeae",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Tide trident ornament - Thistle court",
+    "file": "Armory/46-tide-trident-ornament-thistle-court.glb",
+    "triangles": 6324,
+    "materials": 7,
+    "clips": [],
+    "sha256": "46859f939b2a61617bc48d47d8949827522e2782e5bd3c049760f4c16c260ff1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Tide trident ornament - Solar court",
+    "file": "Armory/47-tide-trident-ornament-solar-court.glb",
+    "triangles": 6424,
+    "materials": 6,
+    "clips": [],
+    "sha256": "7c9c3848abd2e6dfaa04477f882fedaf4aa4f82028d73c1f4dde8dbef5cbc523",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Tide trident ornament - Raven court",
+    "file": "Armory/48-tide-trident-ornament-raven-court.glb",
+    "triangles": 6524,
+    "materials": 6,
+    "clips": [],
+    "sha256": "b9f4e492072aeb1162cdbcda2ca9eaa85e48f7fa21825d7f9fbcecee95c4071a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Tide trident ornament - Tidal court",
+    "file": "Armory/49-tide-trident-ornament-tidal-court.glb",
+    "triangles": 6624,
+    "materials": 7,
+    "clips": [],
+    "sha256": "84c6de79b1cb2733fe9693824901cad208ebdaec95e5e7b483d6aa3381a46819",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Armory",
+    "name": "Tide trident ornament - Laurel court",
+    "file": "Armory/50-tide-trident-ornament-laurel-court.glb",
+    "triangles": 6724,
+    "materials": 7,
+    "clips": [],
+    "sha256": "5a62babe66edd9e5fc95f23fbd71f1d3d8ac6e4b002b7b164403df726833a4a2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Storm trench coat - Standard fit",
+    "file": "Clothing/01-storm-trench-coat-standard-fit.glb",
+    "triangles": 36628,
+    "materials": 5,
+    "clips": [],
+    "sha256": "e573cb0168d728633b6c47e71b92ad5a7460e884bb80436836e556f5db7d5f93",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Storm trench coat - Box pleat",
+    "file": "Clothing/02-storm-trench-coat-box-pleat.glb",
+    "triangles": 35404,
+    "materials": 5,
+    "clips": [],
+    "sha256": "4ebde1c34047db66cb8f985a5b6fc9ec9732882fc2e86f21b642b1ddcec95424",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Storm trench coat - Longline",
+    "file": "Clothing/03-storm-trench-coat-longline.glb",
+    "triangles": 37180,
+    "materials": 5,
+    "clips": [],
+    "sha256": "0e5802d79198835dbd6d1f3db3573cfbd4a62ddf3ff55306c2c9e9bc20bf5a73",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Storm trench coat - Short cut",
+    "file": "Clothing/04-storm-trench-coat-short-cut.glb",
+    "triangles": 35956,
+    "materials": 5,
+    "clips": [],
+    "sha256": "d180edb8784056a2a815b697feb0af5ba4db85f4790bfcdd08740ec605431648",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Storm trench coat - Atelier finish",
+    "file": "Clothing/05-storm-trench-coat-atelier-finish.glb",
+    "triangles": 37732,
+    "materials": 5,
+    "clips": [],
+    "sha256": "ea891f3eb7846fe48fdb17aed9e5e3a81aff93a55364af5f27e158f4f18437b7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Brocade waistcoat - Standard fit",
+    "file": "Clothing/06-brocade-waistcoat-standard-fit.glb",
+    "triangles": 22728,
+    "materials": 5,
+    "clips": [],
+    "sha256": "46a913ac021ca50aa31141168e007a295833ba6a847f1809e233459e368d1621",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Brocade waistcoat - Box pleat",
+    "file": "Clothing/07-brocade-waistcoat-box-pleat.glb",
+    "triangles": 22728,
+    "materials": 5,
+    "clips": [],
+    "sha256": "b151e735300ec91fd11f2974665edb569e078111fca0e407daf863dd0226f330",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Brocade waistcoat - Longline",
+    "file": "Clothing/08-brocade-waistcoat-longline.glb",
+    "triangles": 22796,
+    "materials": 5,
+    "clips": [],
+    "sha256": "c4eabbc3ce655d5cc0cb969afbcad6cee732ff632cff61ce4fe78d42b35c3fc2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Brocade waistcoat - Short cut",
+    "file": "Clothing/09-brocade-waistcoat-short-cut.glb",
+    "triangles": 22592,
+    "materials": 5,
+    "clips": [],
+    "sha256": "bc0be0223f2203222063baca3faa4c058a51979975ed96a482b871ce01079335",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Brocade waistcoat - Atelier finish",
+    "file": "Clothing/10-brocade-waistcoat-atelier-finish.glb",
+    "triangles": 22796,
+    "materials": 5,
+    "clips": [],
+    "sha256": "085e63fc85c67b242bbbb1d2b0aec4d461bda7a2d485b0413d57cc4e4c13f7da",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Field jacket - Standard fit",
+    "file": "Clothing/11-field-jacket-standard-fit.glb",
+    "triangles": 30600,
+    "materials": 5,
+    "clips": [],
+    "sha256": "d46e79d0c9a5a4868d49f91ce2344b4bc777d848d6a3dbf234015b9171159005",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Field jacket - Box pleat",
+    "file": "Clothing/12-field-jacket-box-pleat.glb",
+    "triangles": 30600,
+    "materials": 5,
+    "clips": [],
+    "sha256": "add78e6949e7bba38ac4c635f4f286460658f8bde386c27c05a397af09dc3bfb",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Field jacket - Longline",
+    "file": "Clothing/13-field-jacket-longline.glb",
+    "triangles": 30600,
+    "materials": 5,
+    "clips": [],
+    "sha256": "5ee21c022ff7bdab2b667693b6b37c2af306853f6ab35dbc934a79042a55c948",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Field jacket - Short cut",
+    "file": "Clothing/14-field-jacket-short-cut.glb",
+    "triangles": 30600,
+    "materials": 5,
+    "clips": [],
+    "sha256": "d4d6e5af41b07a7d1cadb8461be86b71ca349aa96c67a8f9c53713cca3bccb0a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Field jacket - Atelier finish",
+    "file": "Clothing/15-field-jacket-atelier-finish.glb",
+    "triangles": 30600,
+    "materials": 5,
+    "clips": [],
+    "sha256": "5a3dd1d8a0fc876fb0c560b046c2f425dd3ab4e19050fa11a972dbec99b600e7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Fishermans pullover - Standard fit",
+    "file": "Clothing/16-fishermans-pullover-standard-fit.glb",
+    "triangles": 25232,
+    "materials": 5,
+    "clips": [],
+    "sha256": "8a27bc6c9707585575daa31c71780412dc9d7a9bc623ea8ca2d574ae5ad79f24",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Fishermans pullover - Box pleat",
+    "file": "Clothing/17-fishermans-pullover-box-pleat.glb",
+    "triangles": 25240,
+    "materials": 5,
+    "clips": [],
+    "sha256": "f8eceda15f290228a3f5d56d65d1e9d24a998cde0b9853ff7dfc09a06e41c3e1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Fishermans pullover - Longline",
+    "file": "Clothing/18-fishermans-pullover-longline.glb",
+    "triangles": 25240,
+    "materials": 5,
+    "clips": [],
+    "sha256": "240d08a8c5b10f1b64f62f3b0a19fda8f59716f5d434c5f622e474401bb366f4",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Fishermans pullover - Short cut",
+    "file": "Clothing/19-fishermans-pullover-short-cut.glb",
+    "triangles": 25228,
+    "materials": 5,
+    "clips": [],
+    "sha256": "9b1a37273ffa37624db11a2ea5afbf093d7310eb6f40587062bbec049cf19f1f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Fishermans pullover - Atelier finish",
+    "file": "Clothing/20-fishermans-pullover-atelier-finish.glb",
+    "triangles": 25240,
+    "materials": 5,
+    "clips": [],
+    "sha256": "b151cfe41559c3b01eeba3746b1cb6341b00b1f46c9f835909bd96ae58c6c802",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Travel cape - Standard fit",
+    "file": "Clothing/21-travel-cape-standard-fit.glb",
+    "triangles": 22832,
+    "materials": 5,
+    "clips": [],
+    "sha256": "b1c0c8434d5fd9d1e71e55f7879d6b919466814b3aec0ce49ae0625440be981a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Travel cape - Box pleat",
+    "file": "Clothing/22-travel-cape-box-pleat.glb",
+    "triangles": 23108,
+    "materials": 5,
+    "clips": [],
+    "sha256": "6c15f1ee3efe870150231257b7e348176e7d0afbe4caaf922bf459371409d817",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Travel cape - Longline",
+    "file": "Clothing/23-travel-cape-longline.glb",
+    "triangles": 23384,
+    "materials": 5,
+    "clips": [],
+    "sha256": "ec3a34b1555bcf1258957238f968f9173ca9cf51679139f42b027c1ad364cf1b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Travel cape - Short cut",
+    "file": "Clothing/24-travel-cape-short-cut.glb",
+    "triangles": 23660,
+    "materials": 5,
+    "clips": [],
+    "sha256": "7fb74bfb455316012d4728a76044075ce699e65915d9130f719b2f1b83a544c3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Travel cape - Atelier finish",
+    "file": "Clothing/25-travel-cape-atelier-finish.glb",
+    "triangles": 23936,
+    "materials": 5,
+    "clips": [],
+    "sha256": "ba39ceda7b7ec44cc3e1dced7544a3634e2c709b0fad241df48a922adfa69ac0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Panelled day dress - Standard fit",
+    "file": "Clothing/26-panelled-day-dress-standard-fit.glb",
+    "triangles": 30252,
+    "materials": 5,
+    "clips": [],
+    "sha256": "3f053d87065d5930c1ff6e3509a7bef7cf195edd74814b08ed26e26c9f610cb5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Panelled day dress - Box pleat",
+    "file": "Clothing/27-panelled-day-dress-box-pleat.glb",
+    "triangles": 30528,
+    "materials": 5,
+    "clips": [],
+    "sha256": "16f4164902e1747de70118d81f73b3ce4283de5fa5f19fb843b220694ef64004",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Panelled day dress - Longline",
+    "file": "Clothing/28-panelled-day-dress-longline.glb",
+    "triangles": 30808,
+    "materials": 5,
+    "clips": [],
+    "sha256": "360450071cfc4147c74f27d6d20e6bed1748ca8c06d1139ce8e669c34c1178a3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Panelled day dress - Short cut",
+    "file": "Clothing/29-panelled-day-dress-short-cut.glb",
+    "triangles": 31080,
+    "materials": 5,
+    "clips": [],
+    "sha256": "f5a3795f04ad37e1eb3ee8cba3e19e494f1f5ea5b0b111fa33050f286794b384",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Panelled day dress - Atelier finish",
+    "file": "Clothing/30-panelled-day-dress-atelier-finish.glb",
+    "triangles": 31360,
+    "materials": 5,
+    "clips": [],
+    "sha256": "8bcbd7d3148ba21ae0b31e63e5723976b79ad93d8497ed11ce4869108918ba73",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Pleated work trousers - Standard fit",
+    "file": "Clothing/31-pleated-work-trousers-standard-fit.glb",
+    "triangles": 19144,
+    "materials": 5,
+    "clips": [],
+    "sha256": "08d9fe5efcc0733e40b47f3e388a658e4c79db82244262a952aba78aba181765",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Pleated work trousers - Box pleat",
+    "file": "Clothing/32-pleated-work-trousers-box-pleat.glb",
+    "triangles": 19144,
+    "materials": 5,
+    "clips": [],
+    "sha256": "18320703010f16d3ca50c32a5e68c436ddb83896a5208df04886285d49a400b3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Pleated work trousers - Longline",
+    "file": "Clothing/33-pleated-work-trousers-longline.glb",
+    "triangles": 19144,
+    "materials": 5,
+    "clips": [],
+    "sha256": "8d4c9de52ee3f36d6930bed1e9ab8e6c24358d395b69803a71daddc067addfc5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Pleated work trousers - Short cut",
+    "file": "Clothing/34-pleated-work-trousers-short-cut.glb",
+    "triangles": 19144,
+    "materials": 5,
+    "clips": [],
+    "sha256": "51b4534c0048e0c17a4a45294f5ba45c3645325489ae69480d093746f28c890d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Pleated work trousers - Atelier finish",
+    "file": "Clothing/35-pleated-work-trousers-atelier-finish.glb",
+    "triangles": 19144,
+    "materials": 5,
+    "clips": [],
+    "sha256": "268062060aa6aae889b3b87b1d05b4badab26010e4e67fc2a6e775be4f5fc7b6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Crossback workshop apron - Standard fit",
+    "file": "Clothing/36-crossback-workshop-apron-standard-fit.glb",
+    "triangles": 7478,
+    "materials": 5,
+    "clips": [],
+    "sha256": "0643413c4a292c6644e9e969386a81f6763853031c0340872ca1e7b17196ee5e",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Crossback workshop apron - Box pleat",
+    "file": "Clothing/37-crossback-workshop-apron-box-pleat.glb",
+    "triangles": 7478,
+    "materials": 5,
+    "clips": [],
+    "sha256": "16d30f44621e5ee9be6692e659f39cd6ae46eccfdc6f56ba977c272711a2fbef",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Crossback workshop apron - Longline",
+    "file": "Clothing/38-crossback-workshop-apron-longline.glb",
+    "triangles": 7478,
+    "materials": 5,
+    "clips": [],
+    "sha256": "dc90b2b51dd4dac92fe260df02f6d0c379422c071862b520416f9e570a60391d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Crossback workshop apron - Short cut",
+    "file": "Clothing/39-crossback-workshop-apron-short-cut.glb",
+    "triangles": 7478,
+    "materials": 5,
+    "clips": [],
+    "sha256": "8b0565ee24dc5235e680f6a817cc985e8c429ac06eac73735a4ec04c4d1584a9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Crossback workshop apron - Atelier finish",
+    "file": "Clothing/40-crossback-workshop-apron-atelier-finish.glb",
+    "triangles": 7478,
+    "materials": 5,
+    "clips": [],
+    "sha256": "49d239d2bdacd24795ff63be4edc5fe78e1de2628749aa435d03cb400032ff28",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "High collar shirt - Standard fit",
+    "file": "Clothing/41-high-collar-shirt-standard-fit.glb",
+    "triangles": 30248,
+    "materials": 5,
+    "clips": [],
+    "sha256": "02c54240a94f68b6c5a47875e489ddf527413be8f87dc2d67eb530d781c9349b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "High collar shirt - Box pleat",
+    "file": "Clothing/42-high-collar-shirt-box-pleat.glb",
+    "triangles": 30248,
+    "materials": 5,
+    "clips": [],
+    "sha256": "7348ba238747128e4c3abf4ca5c581a32a85deffd24d06b6142c83aadeb86663",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "High collar shirt - Longline",
+    "file": "Clothing/43-high-collar-shirt-longline.glb",
+    "triangles": 30248,
+    "materials": 5,
+    "clips": [],
+    "sha256": "2cbc6dfbca7b0f5408cdf99732e69cfe8400ee0643b2a08e499bccba6de9d1d7",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "High collar shirt - Short cut",
+    "file": "Clothing/44-high-collar-shirt-short-cut.glb",
+    "triangles": 30248,
+    "materials": 5,
+    "clips": [],
+    "sha256": "b0c359636928b5d0b333f2ce0a57ccbc5ee947770c7e46447635c58ac69b98e8",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "High collar shirt - Atelier finish",
+    "file": "Clothing/45-high-collar-shirt-atelier-finish.glb",
+    "triangles": 30248,
+    "materials": 5,
+    "clips": [],
+    "sha256": "7000900de1a17bd14a5e04e50df45fc5246b6acac91f0b88090570ec9a5ec7b8",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Walking skirt - Standard fit",
+    "file": "Clothing/46-walking-skirt-standard-fit.glb",
+    "triangles": 20896,
+    "materials": 5,
+    "clips": [],
+    "sha256": "8be6d5766983a8ebed9063f8b25f3279e34bcbb81a90b948c47a741c5c450936",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Walking skirt - Box pleat",
+    "file": "Clothing/47-walking-skirt-box-pleat.glb",
+    "triangles": 21172,
+    "materials": 5,
+    "clips": [],
+    "sha256": "7d2baa9a7b24dd79bf6668234363c3d35ecf1654882cd8dad77c2bcd7693398c",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Walking skirt - Longline",
+    "file": "Clothing/48-walking-skirt-longline.glb",
+    "triangles": 21448,
+    "materials": 5,
+    "clips": [],
+    "sha256": "4e370fe7419e946b5a19e117e02dbbdaac13fba1c14a1ebf69f66ca600090f18",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Walking skirt - Short cut",
+    "file": "Clothing/49-walking-skirt-short-cut.glb",
+    "triangles": 21724,
+    "materials": 5,
+    "clips": [],
+    "sha256": "243a2976ab2fb402e2b6a5b64695bab2d44e0a5f4b698916cf987cadd4fb4779",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Clothing",
+    "name": "Walking skirt - Atelier finish",
+    "file": "Clothing/50-walking-skirt-atelier-finish.glb",
+    "triangles": 22000,
+    "materials": 5,
+    "clips": [],
+    "sha256": "8acd278378ace79cbc75db2100e836a3354103dab097f989eebea431dc4d8d51",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bankers desk lamp - Foundry",
+    "file": "Fixtures/01-bankers-desk-lamp-foundry.glb",
+    "triangles": 11912,
+    "materials": 7,
+    "clips": [],
+    "sha256": "08d6b8d581930855916ea55987a554a780e5ad7b0352f2a5ac5e57f1b90cad38",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bankers desk lamp - Nickel",
+    "file": "Fixtures/02-bankers-desk-lamp-nickel.glb",
+    "triangles": 11912,
+    "materials": 7,
+    "clips": [],
+    "sha256": "249d3c1151a71111c29fb009087c39169335ddc14cd0ffbd0bb8802a5c44cf5f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bankers desk lamp - Library",
+    "file": "Fixtures/03-bankers-desk-lamp-library.glb",
+    "triangles": 11912,
+    "materials": 6,
+    "clips": [],
+    "sha256": "771929df4fe0e03777dfbdd75e9547b0871c81a1cbe8a3a6ab7d3ad95f5c4681",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bankers desk lamp - Verdigris",
+    "file": "Fixtures/04-bankers-desk-lamp-verdigris.glb",
+    "triangles": 11912,
+    "materials": 7,
+    "clips": [],
+    "sha256": "30ff1814e7e8cfc5592d429245da55e6058c92e6d1d62663e55d085ffb0be253",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bankers desk lamp - Deco",
+    "file": "Fixtures/05-bankers-desk-lamp-deco.glb",
+    "triangles": 11912,
+    "materials": 6,
+    "clips": [],
+    "sha256": "e7f69274811b8e2e4fc879947fc34e4e8de6e569bd88c402f1684c274ae48ab9",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Opaline wall sconce - Foundry",
+    "file": "Fixtures/06-opaline-wall-sconce-foundry.glb",
+    "triangles": 2940,
+    "materials": 8,
+    "clips": [],
+    "sha256": "2986dcd815f26a78f4fe3f8b3a1af70201186b9433e107877e077dc23dc2f6ca",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Opaline wall sconce - Nickel",
+    "file": "Fixtures/07-opaline-wall-sconce-nickel.glb",
+    "triangles": 2940,
+    "materials": 8,
+    "clips": [],
+    "sha256": "d2509b2591a824b406cf83505c86f6c9af1d5234fa62e1bc2c1a0cd4522d4333",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Opaline wall sconce - Library",
+    "file": "Fixtures/08-opaline-wall-sconce-library.glb",
+    "triangles": 2940,
+    "materials": 7,
+    "clips": [],
+    "sha256": "7a2e88a64cd2e662a696771b6074d479610d8221f378826206ade52b20b4a124",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Opaline wall sconce - Verdigris",
+    "file": "Fixtures/09-opaline-wall-sconce-verdigris.glb",
+    "triangles": 2940,
+    "materials": 8,
+    "clips": [],
+    "sha256": "c4aaa8b8571e4c682379121a25d17b5ad019f4ddfe26e45993239130d877d445",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Opaline wall sconce - Deco",
+    "file": "Fixtures/10-opaline-wall-sconce-deco.glb",
+    "triangles": 2940,
+    "materials": 7,
+    "clips": [],
+    "sha256": "de8a237cd3bd237b0ab1bb67ea826915b7942f3d2f9353785a0b8bee46acc167",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bridge basin faucet - Foundry",
+    "file": "Fixtures/11-bridge-basin-faucet-foundry.glb",
+    "triangles": 3532,
+    "materials": 7,
+    "clips": [
+      "Turn left valve",
+      "Turn right valve"
+    ],
+    "sha256": "3efabb46cdc1e9072e4815e455c3b3c5da2502afada0ab19a26c7dbf7d4e293f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bridge basin faucet - Nickel",
+    "file": "Fixtures/12-bridge-basin-faucet-nickel.glb",
+    "triangles": 3532,
+    "materials": 7,
+    "clips": [
+      "Turn left valve",
+      "Turn right valve"
+    ],
+    "sha256": "2470e25b5d6d9216d20e2592f4f157760820d7e442366ec5723699aeeeb6fc7f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bridge basin faucet - Library",
+    "file": "Fixtures/13-bridge-basin-faucet-library.glb",
+    "triangles": 3532,
+    "materials": 6,
+    "clips": [
+      "Turn left valve",
+      "Turn right valve"
+    ],
+    "sha256": "adb2b2725603d3b5181a8e8cbb6ae2801790cc36f08dcaf37e0714dfdd45f1bb",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bridge basin faucet - Verdigris",
+    "file": "Fixtures/14-bridge-basin-faucet-verdigris.glb",
+    "triangles": 3532,
+    "materials": 7,
+    "clips": [
+      "Turn left valve",
+      "Turn right valve"
+    ],
+    "sha256": "432e5f1ccd0d6f684af5633a3311c18cc7fda89d15a0cbfd3ccf136b8ea77d07",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Bridge basin faucet - Deco",
+    "file": "Fixtures/15-bridge-basin-faucet-deco.glb",
+    "triangles": 3532,
+    "materials": 6,
+    "clips": [
+      "Turn left valve",
+      "Turn right valve"
+    ],
+    "sha256": "7186db6a6f4828bb8c442fea801eba811dd947d9a5a9bf9ed7e708ed55c6bf6a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Rain shower rose - Foundry",
+    "file": "Fixtures/16-rain-shower-rose-foundry.glb",
+    "triangles": 5812,
+    "materials": 8,
+    "clips": [],
+    "sha256": "016ace7d85f996172bd0ea92bb4d6d23f5c43f420d67025bc4604a95cf9fa18f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Rain shower rose - Nickel",
+    "file": "Fixtures/17-rain-shower-rose-nickel.glb",
+    "triangles": 8206,
+    "materials": 8,
+    "clips": [],
+    "sha256": "13e8bebc389ddedaeddbdf4b0bfa49b4468bb1f42a30001d65c0bab5edfabe58",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Rain shower rose - Library",
+    "file": "Fixtures/18-rain-shower-rose-library.glb",
+    "triangles": 11440,
+    "materials": 7,
+    "clips": [],
+    "sha256": "9d038ab0db33f732edbca412c0f7008c59d6b848434a1cd144ba694f0e82a828",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Rain shower rose - Verdigris",
+    "file": "Fixtures/19-rain-shower-rose-verdigris.glb",
+    "triangles": 7702,
+    "materials": 8,
+    "clips": [],
+    "sha256": "3dc3e48f57115f054de49df66961974a22f42d64291109ec5f04011a0d7529bb",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Rain shower rose - Deco",
+    "file": "Fixtures/20-rain-shower-rose-deco.glb",
+    "triangles": 10852,
+    "materials": 7,
+    "clips": [],
+    "sha256": "0b734b5764687f5d4c4d91843d8ea95222051d911c6ee918fe3a037cf25d7da0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Escutcheon door lever - Foundry",
+    "file": "Fixtures/21-escutcheon-door-lever-foundry.glb",
+    "triangles": 2368,
+    "materials": 8,
+    "clips": [
+      "Lever travel"
+    ],
+    "sha256": "63b90f9dbdf4c90f39878508bc9fef0dc78c4447d116393e146a148f5e4e3aa3",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Escutcheon door lever - Nickel",
+    "file": "Fixtures/22-escutcheon-door-lever-nickel.glb",
+    "triangles": 2368,
+    "materials": 8,
+    "clips": [
+      "Lever travel"
+    ],
+    "sha256": "71799fe7d4aa378674c6db55038f6146cc5df9f52dc8fdf3b82c3c355c4e9a60",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Escutcheon door lever - Library",
+    "file": "Fixtures/23-escutcheon-door-lever-library.glb",
+    "triangles": 2368,
+    "materials": 7,
+    "clips": [
+      "Lever travel"
+    ],
+    "sha256": "6e31db34235ea2f58fc0ed0b717e15655baf44d4e280880050626875065a30bb",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Escutcheon door lever - Verdigris",
+    "file": "Fixtures/24-escutcheon-door-lever-verdigris.glb",
+    "triangles": 2368,
+    "materials": 8,
+    "clips": [
+      "Lever travel"
+    ],
+    "sha256": "6f63dc55026d9cff4d686530c10b2e4fa5b114ae4bdbd6c2cf7391de78728c65",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Escutcheon door lever - Deco",
+    "file": "Fixtures/25-escutcheon-door-lever-deco.glb",
+    "triangles": 2368,
+    "materials": 7,
+    "clips": [
+      "Lever travel"
+    ],
+    "sha256": "49c88c6e5564d5952f8ef5d4528d16e27abfadc5264e1065296b57058cac43c2",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Glazed carriage lantern - Foundry",
+    "file": "Fixtures/26-glazed-carriage-lantern-foundry.glb",
+    "triangles": 1382,
+    "materials": 7,
+    "clips": [],
+    "sha256": "6203f7a77b85da108f5b30c389216be72148ffed89fb4a87b2c4b86682d3c4b1",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Glazed carriage lantern - Nickel",
+    "file": "Fixtures/27-glazed-carriage-lantern-nickel.glb",
+    "triangles": 1460,
+    "materials": 7,
+    "clips": [],
+    "sha256": "1d9b6a99c8497d69a9f3b1a824a301fe3f03358c08b6501e3a6349cead9c896d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Glazed carriage lantern - Library",
+    "file": "Fixtures/28-glazed-carriage-lantern-library.glb",
+    "triangles": 1538,
+    "materials": 6,
+    "clips": [],
+    "sha256": "64d6ac117990877eea27f6391e20662b724668fb6d94ac93e57da239e6325040",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Glazed carriage lantern - Verdigris",
+    "file": "Fixtures/29-glazed-carriage-lantern-verdigris.glb",
+    "triangles": 1382,
+    "materials": 7,
+    "clips": [],
+    "sha256": "251d0f4b19ef841926abcbd78f9d88ea1792fc8be1482066c83743c8d9cf2ec6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Glazed carriage lantern - Deco",
+    "file": "Fixtures/30-glazed-carriage-lantern-deco.glb",
+    "triangles": 1460,
+    "materials": 6,
+    "clips": [],
+    "sha256": "53c4d7dc7d74d658f0365c2ab562bda0aeb04614cfd96e0d45f4696e15c13c56",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Hall coat rail - Foundry",
+    "file": "Fixtures/31-hall-coat-rail-foundry.glb",
+    "triangles": 4392,
+    "materials": 8,
+    "clips": [],
+    "sha256": "214c7b99e8201ad7b36a98f89cf563564d0082408446af99f5dbecaee961fee5",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Hall coat rail - Nickel",
+    "file": "Fixtures/32-hall-coat-rail-nickel.glb",
+    "triangles": 5700,
+    "materials": 8,
+    "clips": [],
+    "sha256": "6ab2ac03f20ef76225a7f42a47d1728dd6f091dc67dcf0a0a6f3341f28e17a1b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Hall coat rail - Library",
+    "file": "Fixtures/33-hall-coat-rail-library.glb",
+    "triangles": 7008,
+    "materials": 7,
+    "clips": [],
+    "sha256": "ec8265d3e23b0919d9aa153042710c0cebef4af31cabf13ae6265f69b1a89035",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Hall coat rail - Verdigris",
+    "file": "Fixtures/34-hall-coat-rail-verdigris.glb",
+    "triangles": 4392,
+    "materials": 8,
+    "clips": [],
+    "sha256": "0d47501fa89a3472a69e02bae3aa809e4d73722f8f9b0fb4cd69ac793fa3b985",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Hall coat rail - Deco",
+    "file": "Fixtures/35-hall-coat-rail-deco.glb",
+    "triangles": 5700,
+    "materials": 7,
+    "clips": [],
+    "sha256": "7ba647b6dbb2ea0860e18452f605c432dbf7383f2dea7304e00f5fc1e567c4dd",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Cast return grille - Foundry",
+    "file": "Fixtures/36-cast-return-grille-foundry.glb",
+    "triangles": 6044,
+    "materials": 8,
+    "clips": [],
+    "sha256": "de8e940abbd20df32889d733cc4d6a5f429cd7d0a74b405eb8b8164df70dbe34",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Cast return grille - Nickel",
+    "file": "Fixtures/37-cast-return-grille-nickel.glb",
+    "triangles": 6616,
+    "materials": 8,
+    "clips": [],
+    "sha256": "7966517d2c7a40e273b9c9e3bcd9e26fe551d3d1d4860c3775d8b1cd4ee84bbb",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Cast return grille - Library",
+    "file": "Fixtures/38-cast-return-grille-library.glb",
+    "triangles": 7188,
+    "materials": 7,
+    "clips": [],
+    "sha256": "7e8675c3024e174f9d2b83cb9c27032e266215df929e7e0b66ded89e174ea592",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Cast return grille - Verdigris",
+    "file": "Fixtures/39-cast-return-grille-verdigris.glb",
+    "triangles": 7760,
+    "materials": 8,
+    "clips": [],
+    "sha256": "9f27f4c4d2e521a0813df952267031d7cfa5d1f0543b79d436ab33e98d73524b",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Cast return grille - Deco",
+    "file": "Fixtures/40-cast-return-grille-deco.glb",
+    "triangles": 8332,
+    "materials": 7,
+    "clips": [],
+    "sha256": "4186ac577abefa8e038b2c2edeb129bdd202a2b1841760c898b86186c35962df",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Schoolhouse pendant - Foundry",
+    "file": "Fixtures/41-schoolhouse-pendant-foundry.glb",
+    "triangles": 4310,
+    "materials": 7,
+    "clips": [],
+    "sha256": "6e889c8dbc366d7825f6736b868ad8dccf2c2fb44b3ff48404886a4ed47fcac0",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Schoolhouse pendant - Nickel",
+    "file": "Fixtures/42-schoolhouse-pendant-nickel.glb",
+    "triangles": 4310,
+    "materials": 7,
+    "clips": [],
+    "sha256": "4d0cf91db6382066f6a60867317fd8df2837996b49c01e6fcc31bba8de9d8906",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Schoolhouse pendant - Library",
+    "file": "Fixtures/43-schoolhouse-pendant-library.glb",
+    "triangles": 4310,
+    "materials": 6,
+    "clips": [],
+    "sha256": "7ee5744993f6c123dea33c15932c9f245a7aea2f15b9d2ff42a5a286d4f1f792",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Schoolhouse pendant - Verdigris",
+    "file": "Fixtures/44-schoolhouse-pendant-verdigris.glb",
+    "triangles": 4310,
+    "materials": 7,
+    "clips": [],
+    "sha256": "139bb631fdfc59085f0731fb60c8afb9983f1469896cba5fe002c2d7a482b97d",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Schoolhouse pendant - Deco",
+    "file": "Fixtures/45-schoolhouse-pendant-deco.glb",
+    "triangles": 4310,
+    "materials": 6,
+    "clips": [],
+    "sha256": "ec3ef9504a29d9aac196773f0e2c2600080d35df54f4004dd1b3e7422138f20a",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Ring door knocker - Foundry",
+    "file": "Fixtures/46-ring-door-knocker-foundry.glb",
+    "triangles": 3604,
+    "materials": 8,
+    "clips": [
+      "Knocker tap"
+    ],
+    "sha256": "fbec6e85b2882726dad4c518351ff0ae68cf7b10bcc937e202199e4cdac7c641",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Ring door knocker - Nickel",
+    "file": "Fixtures/47-ring-door-knocker-nickel.glb",
+    "triangles": 3704,
+    "materials": 8,
+    "clips": [
+      "Knocker tap"
+    ],
+    "sha256": "6e692069db42f2615c96a9fc9716964b4e51cfc5234f294faf12be3dbf624af6",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Ring door knocker - Library",
+    "file": "Fixtures/48-ring-door-knocker-library.glb",
+    "triangles": 3804,
+    "materials": 7,
+    "clips": [
+      "Knocker tap"
+    ],
+    "sha256": "0db461c1667196e589373b1cd9b94ec522ddfacb908faa46deb3655cb134870f",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Ring door knocker - Verdigris",
+    "file": "Fixtures/49-ring-door-knocker-verdigris.glb",
+    "triangles": 3904,
+    "materials": 8,
+    "clips": [
+      "Knocker tap"
+    ],
+    "sha256": "9cbe25e995476af0e6794ab9fef89aa2009536866ee2ae58e253c93e5e958b08",
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "category": "Fixtures",
+    "name": "Ring door knocker - Deco",
+    "file": "Fixtures/50-ring-door-knocker-deco.glb",
+    "triangles": 4004,
+    "materials": 7,
+    "clips": [
+      "Knocker tap"
+    ],
+    "sha256": "7aa889c7316ecf83d9c3094e685abb9be6de8a2efb5940f300a06d8f50233706",
+    "errors": 0,
+    "warnings": 0
+  }
+]

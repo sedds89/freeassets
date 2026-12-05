@@ -1,0 +1,8 @@
+{
+  "name": "Honey salt glaze",
+  "repeatMetres": 0.38,
+  "normal": "OpenGL +Y",
+  "packing": "R = occlusion, G = roughness, B = metallic",
+  "height": "16-bit normalized relative relief",
+  "source": "Authored periodic procedural surface"
+}

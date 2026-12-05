@@ -1,0 +1,11 @@
+WILDWOOD & FOUNDRY
+
+Open "Open catalog.html" after extracting this collection. Choose a category or search for a species, garment, mechanical fitting, ornament or finish. The gallery works offline. Each GLB opens independently in a glTF 2.0 editor. Units are metres, with Y up. Texture maps used by the models are embedded.
+
+The collection contains 50 trees, 50 PBR material sets with editable sample models, 50 flowering plants, 50 ornamental components, 50 chests, 50 workshop tools, 50 decorative armory props, 50 garments and 50 fixtures. Each modeled category contains ten design families in five forms or editions. Variation can affect proportions, branching, hardware, construction or finish. The extra "Trees - reduced foliage" models keep the authored trunks, branches and leaf placements and use fewer triangles in each leaf. These correspond one-to-one with the 50 original trees.
+
+Chest lids and selected drawers have inspection animations. Faucets, door levers and knockers include motion clips. Lighting fixtures with bulbs carry glTF punctual lights. Garments are hollow, editable display meshes for fitting to a character. The armory collection consists of decorative digital props. Each asset's animation names, materials, triangle count and SHA-256 are in "Asset index.json".
+
+Each texture folder contains a 1024 x 1024 sRGB BaseColor map, a tangent-space Normal-OpenGL map, an ORM map (red occlusion, green roughness, blue metallic), a 16-bit normalized Height map and a material file with the authored repeat scale in metres. Treat normal, height and ORM as linear data. Embedded maps on models are optimized 512-pixel versions. The actual preview images render the corresponding geometry and maps.
+
+The material sets combine original periodic surface patterns with selected CC0 Poly Haven microsurface data from oak_wood_planks, wood_floor_deck, palm_bark, old_sandstone_02, dark_rock, rough_linen, brown_leather, brick_wall_001 and coast_sand_01. The Material.json beside each set identifies the source where used.

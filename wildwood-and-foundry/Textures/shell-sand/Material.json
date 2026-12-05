@@ -1,0 +1,8 @@
+{
+  "name": "Shell sand",
+  "repeatMetres": 0.68,
+  "normal": "OpenGL +Y",
+  "packing": "R = occlusion, G = roughness, B = metallic",
+  "height": "16-bit normalized relative relief",
+  "source": "Authored periodic procedural surface with CC0 Poly Haven microsurface from dark_rock"
+}
