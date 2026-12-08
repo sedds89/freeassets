@@ -1,9 +1,11 @@
 {
   "glb_path": "F:\\Frankenstein-Codex-Handoff\\generated_assets\\chibi_4my_character\\Chibi_4MY_Character.glb",
   "skin_count": 1,
-  "joint_count": 23,
+  "joint_count": 38,
   "animation_names": [
     "happy_wave",
+    "draw_sketch",
+    "hold_tool_idle",
     "idle_breathe"
   ],
   "verified_nodes": [
@@ -16,31 +18,167 @@
       "has_WEIGHTS_1": false,
       "vertex_count": 57458,
       "bad_weight_sums": 0,
-      "multi_joint_fraction": 0.9957,
+      "multi_joint_fraction": 0.6168,
       "dominant_joints": [
         [
           "head",
-          0.2387
-        ],
-        [
-          "neck",
-          0.089
-        ],
-        [
-          "chest",
-          0.0559
+          0.3846
         ],
         [
           "thigh_L",
-          0.0555
+          0.0554
         ],
         [
           "thigh_R",
-          0.0532
+          0.0531
         ],
         [
-          "clavicle_L",
-          0.0425
+          "calf_L",
+          0.038
+        ],
+        [
+          "upperarm_R",
+          0.0368
+        ],
+        [
+          "upperarm_L",
+          0.0366
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Eye_L",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 486,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "eye_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Eye_R",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 486,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "eye_R",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Eyelashes_0",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Eyelashes_1",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Eyelashes_2",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Eyelashes_3",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Eyebrows_0",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "brow_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Eyebrows_1",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "brow_R",
+          1.0
         ]
       ]
     },
@@ -51,7 +189,7 @@
       "has_WEIGHTS_0": true,
       "has_JOINTS_1": false,
       "has_WEIGHTS_1": false,
-      "vertex_count": 22114,
+      "vertex_count": 35170,
       "bad_weight_sums": 0,
       "multi_joint_fraction": 0.0,
       "dominant_joints": [
@@ -68,13 +206,17 @@
       "has_WEIGHTS_0": true,
       "has_JOINTS_1": false,
       "has_WEIGHTS_1": false,
-      "vertex_count": 4396,
+      "vertex_count": 5317,
       "bad_weight_sums": 0,
-      "multi_joint_fraction": 0.0,
+      "multi_joint_fraction": 0.8168,
       "dominant_joints": [
         [
-          "pigtail_L",
-          1.0
+          "pigtail_L_0",
+          0.5494
+        ],
+        [
+          "pigtail_L_1",
+          0.4506
         ]
       ]
     },
@@ -85,13 +227,17 @@
       "has_WEIGHTS_0": true,
       "has_JOINTS_1": false,
       "has_WEIGHTS_1": false,
-      "vertex_count": 4421,
+      "vertex_count": 5286,
       "bad_weight_sums": 0,
-      "multi_joint_fraction": 0.0,
+      "multi_joint_fraction": 0.8161,
       "dominant_joints": [
         [
-          "pigtail_R",
-          1.0
+          "pigtail_R_0",
+          0.5498
+        ],
+        [
+          "pigtail_R_1",
+          0.4502
         ]
       ]
     },
@@ -107,7 +253,7 @@
       "multi_joint_fraction": 0.0,
       "dominant_joints": [
         [
-          "pigtail_L",
+          "pigtail_L_0",
           1.0
         ]
       ]
@@ -124,7 +270,7 @@
       "multi_joint_fraction": 0.0,
       "dominant_joints": [
         [
-          "pigtail_R",
+          "pigtail_R_0",
           1.0
         ]
       ]
@@ -226,28 +372,28 @@
       "multi_joint_fraction": 1.0,
       "dominant_joints": [
         [
-          "neck",
-          0.0949
-        ],
-        [
           "chest",
-          0.0923
+          0.1036
         ],
         [
-          "clavicle_L",
-          0.0917
-        ],
-        [
-          "clavicle_R",
-          0.0906
+          "neck",
+          0.0951
         ],
         [
           "upperarm_L",
-          0.0882
+          0.0807
         ],
         [
           "upperarm_R",
-          0.087
+          0.0798
+        ],
+        [
+          "clavicle_L",
+          0.0768
+        ],
+        [
+          "clavicle_R",
+          0.0763
         ]
       ]
     },
@@ -260,31 +406,31 @@
       "has_WEIGHTS_1": true,
       "vertex_count": 18702,
       "bad_weight_sums": 0,
-      "multi_joint_fraction": 0.9427,
+      "multi_joint_fraction": 0.8558,
       "dominant_joints": [
         [
-          "spine",
-          0.169
+          "chest",
+          0.2394
         ],
         [
           "thigh_R",
-          0.1635
+          0.1501
         ],
         [
           "thigh_L",
-          0.1632
-        ],
-        [
-          "chest",
           0.1493
         ],
         [
-          "pelvis",
-          0.1149
+          "spine",
+          0.1293
         ],
         [
           "calf_L",
-          0.0932
+          0.0945
+        ],
+        [
+          "calf_R",
+          0.0927
         ]
       ]
     },
@@ -301,7 +447,7 @@
       "dominant_joints": [
         [
           "clavicle_L",
-          0.3128
+          0.3129
         ],
         [
           "chest",
@@ -338,7 +484,7 @@
       "dominant_joints": [
         [
           "clavicle_R",
-          0.3049
+          0.305
         ],
         [
           "chest",
@@ -346,11 +492,11 @@
         ],
         [
           "spine",
-          0.1794
+          0.1795
         ],
         [
           "neck",
-          0.0965
+          0.0964
         ],
         [
           "pelvis",
@@ -358,7 +504,7 @@
         ],
         [
           "clavicle_L",
-          0.0543
+          0.0544
         ]
       ]
     },
@@ -603,356 +749,29 @@
         ],
         [
           "thigh_R",
-          0.0459
+          0.0458
         ]
       ]
     }
   ],
   "animation_evaluation": {
-    "ok": true,
-    "operation_version": "1.0",
-    "operation": "asset_evaluate_animation_v1",
-    "glb_path": "F:\\Frankenstein-Codex-Handoff\\generated_assets\\chibi_4my_character\\Chibi_4MY_Character.glb",
-    "animation_source": "gltf_animation",
-    "animation_index": 0,
-    "animation_name": "happy_wave",
-    "duration_sec": 1.2,
-    "channel_count": 13,
-    "skin_count": 1,
-    "frame_count": 3,
-    "panel_size": 256,
-    "gif_fps": 6,
-    "aggregate": {
-      "inverted_triangle_count": 1239,
-      "total_inverted_triangles_across_frames": 1239,
-      "degenerate_triangle_count": 0,
-      "extreme_stretch_triangles_max_frame": 4326,
-      "extreme_crush_triangles_max_frame": 931,
-      "surface_stretch": {
-        "area_ratio_min": 0.0163,
-        "area_ratio_p95_max": 1.7366,
-        "area_ratio_max": 428.93,
-        "edge_strain_p95_max": 0.775,
-        "edge_strain_max": 51.1293
-      },
-      "joint_volume_preservation": {
-        "evaluated_joint_count": 102,
-        "min_ratio": 0.8719,
-        "max_ratio": 2.3819,
-        "collapsed_joint_count": 0
-      },
-      "normal_continuity_seam_deg_mean_max": 0.241,
-      "normal_continuity_seam_deg_max": 45,
-      "material_uv_drift_max": 0,
-      "interpenetration": {
-        "new_interpenetration_tri_pairs_max": 613,
-        "total_interpenetration_tri_pairs_max": 1939,
-        "has_new_motion_interpenetration": true,
-        "intra_mesh_self_intersections_max": 494
-      },
-      "intra_mesh_self_intersections_max": 494,
-      "max_joint_gap_m": 0,
-      "disconnected_joint_edges": 0,
-      "welded_skin_coverage_ratio": 1,
-      "floating_component_count": 9,
-      "max_floating_gap_m": 0.08163,
-      "skin_count": 1
+    "happy_wave": {
+      "ok": true,
+      "sha": "99812f5656f3c4ab5e1b93c8621adb697be6bccbc944fe8634e3f4fd4bd41f7b"
     },
-    "frames": [
-      {
-        "frame_index": 0,
-        "label": "T=0.00s",
-        "pose_time_sec": 0,
-        "evaluated_triangles": 73918,
-        "inverted_triangles": 0,
-        "degenerate_triangles": 0,
-        "area_ratio_min": 1,
-        "area_ratio_p95": 1,
-        "area_ratio_max": 1,
-        "edge_strain_p95": 0,
-        "edge_strain_max": 0,
-        "joint_volume_min_ratio": 1,
-        "joint_volume_max_ratio": 1,
-        "collapsed_joint_count": 0,
-        "seam_normal_jump_deg_max": 45,
-        "material_uv_drift_max": 0,
-        "new_interpenetration_tri_pairs": 0,
-        "total_interpenetration_tri_pairs": 1371,
-        "interpenetrating_pairs": [
-          {
-            "node_a": "Amy_PinkSweater",
-            "node_b": "Amy_SageOveralls",
-            "new_pairs": 0,
-            "total_pairs": 92
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_SageOveralls",
-            "new_pairs": 0,
-            "total_pairs": 76
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_HairMain",
-            "new_pairs": 0,
-            "total_pairs": 63
-          },
-          {
-            "node_a": "Amy_PantCuff_R",
-            "node_b": "Amy_Sneaker_R",
-            "new_pairs": 0,
-            "total_pairs": 62
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_OverallStraps_1",
-            "new_pairs": 0,
-            "total_pairs": 60
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_OverallStraps_0",
-            "new_pairs": 0,
-            "total_pairs": 59
-          },
-          {
-            "node_a": "Amy_PantCuff_L",
-            "node_b": "Amy_Sneaker_L",
-            "new_pairs": 0,
-            "total_pairs": 59
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_Sneaker_R",
-            "new_pairs": 0,
-            "total_pairs": 57
-          }
-        ]
-      },
-      {
-        "frame_index": 1,
-        "label": "T=0.60s",
-        "pose_time_sec": 0.6,
-        "evaluated_triangles": 73918,
-        "inverted_triangles": 1239,
-        "degenerate_triangles": 0,
-        "area_ratio_min": 0.0163,
-        "area_ratio_p95": 1.7366,
-        "area_ratio_max": 428.93,
-        "edge_strain_p95": 0.775,
-        "edge_strain_max": 51.1293,
-        "joint_volume_min_ratio": 0.8719,
-        "joint_volume_max_ratio": 2.3819,
-        "collapsed_joint_count": 0,
-        "seam_normal_jump_deg_max": 45,
-        "material_uv_drift_max": 0,
-        "new_interpenetration_tri_pairs": 613,
-        "total_interpenetration_tri_pairs": 1939,
-        "interpenetrating_pairs": [
-          {
-            "node_a": "Amy_SageOveralls",
-            "node_b": "Amy_BibFlower_1",
-            "new_pairs": 66,
-            "total_pairs": 75
-          },
-          {
-            "node_a": "Amy_Eye_R",
-            "node_b": "Amy_Eyelashes_2",
-            "new_pairs": 50,
-            "total_pairs": 50
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_Eye_R",
-            "new_pairs": 45,
-            "total_pairs": 50
-          },
-          {
-            "node_a": "Amy_HairMain",
-            "node_b": "Amy_Pigtail_L",
-            "new_pairs": 42,
-            "total_pairs": 64
-          },
-          {
-            "node_a": "Amy_BibFlower_0",
-            "node_b": "Amy_BibFlower_2",
-            "new_pairs": 36,
-            "total_pairs": 36
-          },
-          {
-            "node_a": "Amy_BibFlower_1",
-            "node_b": "Amy_BibFlower_2",
-            "new_pairs": 36,
-            "total_pairs": 36
-          },
-          {
-            "node_a": "Amy_Pigtail_L",
-            "node_b": "Amy_HairTie_L",
-            "new_pairs": 34,
-            "total_pairs": 49
-          },
-          {
-            "node_a": "Amy_Eyebrows_1",
-            "node_b": "Amy_HairMain",
-            "new_pairs": 34,
-            "total_pairs": 34
-          }
-        ]
-      },
-      {
-        "frame_index": 2,
-        "label": "T=1.20s",
-        "pose_time_sec": 1.2,
-        "evaluated_triangles": 73918,
-        "inverted_triangles": 0,
-        "degenerate_triangles": 0,
-        "area_ratio_min": 1,
-        "area_ratio_p95": 1,
-        "area_ratio_max": 1,
-        "edge_strain_p95": 0,
-        "edge_strain_max": 0,
-        "joint_volume_min_ratio": 1,
-        "joint_volume_max_ratio": 1,
-        "collapsed_joint_count": 0,
-        "seam_normal_jump_deg_max": 45,
-        "material_uv_drift_max": 0,
-        "new_interpenetration_tri_pairs": 0,
-        "total_interpenetration_tri_pairs": 1371,
-        "interpenetrating_pairs": [
-          {
-            "node_a": "Amy_PinkSweater",
-            "node_b": "Amy_SageOveralls",
-            "new_pairs": 0,
-            "total_pairs": 92
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_SageOveralls",
-            "new_pairs": 0,
-            "total_pairs": 76
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_HairMain",
-            "new_pairs": 0,
-            "total_pairs": 63
-          },
-          {
-            "node_a": "Amy_PantCuff_R",
-            "node_b": "Amy_Sneaker_R",
-            "new_pairs": 0,
-            "total_pairs": 62
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_OverallStraps_1",
-            "new_pairs": 0,
-            "total_pairs": 60
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_OverallStraps_0",
-            "new_pairs": 0,
-            "total_pairs": 59
-          },
-          {
-            "node_a": "Amy_PantCuff_L",
-            "node_b": "Amy_Sneaker_L",
-            "new_pairs": 0,
-            "total_pairs": 59
-          },
-          {
-            "node_a": "Amy_BodyClay",
-            "node_b": "Amy_Sneaker_R",
-            "new_pairs": 0,
-            "total_pairs": 57
-          }
-        ]
-      }
-    ],
-    "out_contact_sheet_png": null,
-    "out_animation_gif": null,
-    "out_compare_sheet_png": null,
-    "out_frame_pngs": null,
-    "compare_summary": null,
-    "compare_frames": null,
-    "elapsed_ms": 5659.63,
-    "inline_image_width": 768,
-    "inline_image_height": 256,
-    "technical_checks": {
-      "status": "advisory",
-      "glb_sha256": "79d94137ff80d4c0fa760acefd2de248b18ba9fb984a2315ce7f04516a769a4a"
+    "draw_sketch": {
+      "ok": true,
+      "sha": "99812f5656f3c4ab5e1b93c8621adb697be6bccbc944fe8634e3f4fd4bd41f7b"
     },
-    "native_contract": {
-      "declared_arguments": "checked",
-      "engine": "stp_compiler"
+    "hold_tool_idle": {
+      "ok": true,
+      "sha": "99812f5656f3c4ab5e1b93c8621adb697be6bccbc944fe8634e3f4fd4bd41f7b"
     },
-    "capability_tier": "diagnostic"
+    "idle_breathe": {
+      "ok": true,
+      "sha": "99812f5656f3c4ab5e1b93c8621adb697be6bccbc944fe8634e3f4fd4bd41f7b"
+    }
   },
-  "rest_sweep": [
-    {
-      "name": "left_arm_wave_sweep",
-      "kind": "revolute",
-      "moving_primitives": [
-        {
-          "primitive_index": 20,
-          "name": "Amy_PinkSweater"
-        }
-      ],
-      "obstacle_primitives": [
-        {
-          "primitive_index": 10,
-          "name": "Amy_HairMain"
-        },
-        {
-          "primitive_index": 11,
-          "name": "Amy_Pigtail_L"
-        }
-      ],
-      "evaluated": true,
-      "samples_evaluated": 17,
-      "collision_free": false,
-      "min_clearance_mm": 0,
-      "worst_pose_value": 60.7857,
-      "first_collision_pose_value": 60.7857,
-      "witness_point_m": [
-        0.20506,
-        0.4616,
-        -0.02995
-      ]
-    }
-  ],
-  "posed_sweep": [
-    {
-      "name": "left_arm_wave_sweep",
-      "kind": "revolute",
-      "moving_primitives": [
-        {
-          "primitive_index": 20,
-          "name": "Amy_PinkSweater"
-        }
-      ],
-      "obstacle_primitives": [
-        {
-          "primitive_index": 10,
-          "name": "Amy_HairMain"
-        },
-        {
-          "primitive_index": 11,
-          "name": "Amy_Pigtail_L"
-        }
-      ],
-      "evaluated": true,
-      "samples_evaluated": 17,
-      "collision_free": false,
-      "min_clearance_mm": 0,
-      "worst_pose_value": -0.5,
-      "first_collision_pose_value": -0.5,
-      "witness_point_m": [
-        0.02219,
-        0.49343,
-        -0.06088
-      ]
-    }
-  ]
+  "rest_sweep": [],
+  "posed_sweep": []
 }

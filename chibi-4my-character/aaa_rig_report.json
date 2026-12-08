@@ -1,0 +1,154 @@
+{
+  "OptionA_SculptedLocks": {
+    "path": "F:\\Frankenstein-Codex-Handoff\\generated_assets\\chibi_4my_character\\aaa_options\\Chibi_4MY_AAA_OptionA_SculptedLocks.glb",
+    "bytes": 22695732,
+    "triangles": 80318,
+    "nodes": 79,
+    "mesh_nodes": 39,
+    "skin_count": 1,
+    "joint_count": 38,
+    "animations": [
+      "happy_wave",
+      "draw_sketch",
+      "hold_tool_idle",
+      "idle_breathe"
+    ],
+    "sockets": [
+      "SOCKET_Hand_R_DrawTool",
+      "SOCKET_Hand_L_Prop"
+    ],
+    "bad_weight_sums": 0,
+    "clips_eval": {
+      "happy_wave": {
+        "ok": true,
+        "sha": "99812f5656f3c4ab5e1b93c8621adb697be6bccbc944fe8634e3f4fd4bd41f7b"
+      },
+      "draw_sketch": {
+        "ok": true,
+        "sha": "99812f5656f3c4ab5e1b93c8621adb697be6bccbc944fe8634e3f4fd4bd41f7b"
+      },
+      "hold_tool_idle": {
+        "ok": true,
+        "sha": "99812f5656f3c4ab5e1b93c8621adb697be6bccbc944fe8634e3f4fd4bd41f7b"
+      },
+      "idle_breathe": {
+        "ok": true,
+        "sha": "99812f5656f3c4ab5e1b93c8621adb697be6bccbc944fe8634e3f4fd4bd41f7b"
+      }
+    }
+  },
+  "OptionB_3DStrands": {
+    "path": "F:\\Frankenstein-Codex-Handoff\\generated_assets\\chibi_4my_character\\aaa_options\\Chibi_4MY_AAA_OptionB_3DStrands.glb",
+    "bytes": 26739272,
+    "triangles": 134158,
+    "nodes": 83,
+    "mesh_nodes": 43,
+    "skin_count": 1,
+    "joint_count": 38,
+    "animations": [
+      "happy_wave",
+      "draw_sketch",
+      "hold_tool_idle",
+      "idle_breathe"
+    ],
+    "sockets": [
+      "SOCKET_Hand_R_DrawTool",
+      "SOCKET_Hand_L_Prop"
+    ],
+    "bad_weight_sums": 0,
+    "clips_eval": {
+      "happy_wave": {
+        "ok": true,
+        "sha": "57399a1641ede9f16a2fda7447c51a808bb98be3bac4ae94a4556bf0b158fa28"
+      },
+      "draw_sketch": {
+        "ok": true,
+        "sha": "57399a1641ede9f16a2fda7447c51a808bb98be3bac4ae94a4556bf0b158fa28"
+      },
+      "hold_tool_idle": {
+        "ok": true,
+        "sha": "57399a1641ede9f16a2fda7447c51a808bb98be3bac4ae94a4556bf0b158fa28"
+      },
+      "idle_breathe": {
+        "ok": true,
+        "sha": "57399a1641ede9f16a2fda7447c51a808bb98be3bac4ae94a4556bf0b158fa28"
+      }
+    }
+  },
+  "OptionC_FeatheredCards": {
+    "path": "F:\\Frankenstein-Codex-Handoff\\generated_assets\\chibi_4my_character\\aaa_options\\Chibi_4MY_AAA_OptionC_FeatheredCards.glb",
+    "bytes": 27566552,
+    "triangles": 128878,
+    "nodes": 83,
+    "mesh_nodes": 43,
+    "skin_count": 1,
+    "joint_count": 38,
+    "animations": [
+      "happy_wave",
+      "draw_sketch",
+      "hold_tool_idle",
+      "idle_breathe"
+    ],
+    "sockets": [
+      "SOCKET_Hand_R_DrawTool",
+      "SOCKET_Hand_L_Prop"
+    ],
+    "bad_weight_sums": 0,
+    "clips_eval": {
+      "happy_wave": {
+        "ok": true,
+        "sha": "9053c58bc9721fec40b85ba63a746d8c3f70138f9bc4186040df8d81eb6a0d46"
+      },
+      "draw_sketch": {
+        "ok": true,
+        "sha": "9053c58bc9721fec40b85ba63a746d8c3f70138f9bc4186040df8d81eb6a0d46"
+      },
+      "hold_tool_idle": {
+        "ok": true,
+        "sha": "9053c58bc9721fec40b85ba63a746d8c3f70138f9bc4186040df8d81eb6a0d46"
+      },
+      "idle_breathe": {
+        "ok": true,
+        "sha": "9053c58bc9721fec40b85ba63a746d8c3f70138f9bc4186040df8d81eb6a0d46"
+      }
+    }
+  },
+  "DrawPreview": {
+    "path": "F:\\Frankenstein-Codex-Handoff\\generated_assets\\chibi_4my_character\\aaa_options\\Chibi_4MY_AAA_DrawPreview.glb",
+    "bytes": 22910224,
+    "triangles": 81758,
+    "nodes": 82,
+    "mesh_nodes": 42,
+    "skin_count": 1,
+    "joint_count": 38,
+    "animations": [
+      "happy_wave",
+      "draw_sketch",
+      "hold_tool_idle",
+      "idle_breathe"
+    ],
+    "sockets": [
+      "SOCKET_Hand_R_DrawTool",
+      "SOCKET_Hand_L_Prop"
+    ],
+    "bad_weight_sums": 0,
+    "clips_eval": {
+      "happy_wave": {
+        "ok": true,
+        "sha": "81532f731b3c0b99282868318362e40dc0ec3d424f4be258641153f975cb19c5"
+      },
+      "draw_sketch": {
+        "ok": true,
+        "sha": "81532f731b3c0b99282868318362e40dc0ec3d424f4be258641153f975cb19c5"
+      },
+      "hold_tool_idle": {
+        "ok": true,
+        "sha": "81532f731b3c0b99282868318362e40dc0ec3d424f4be258641153f975cb19c5"
+      },
+      "idle_breathe": {
+        "ok": true,
+        "sha": "81532f731b3c0b99282868318362e40dc0ec3d424f4be258641153f975cb19c5"
+      }
+    }
+  }
+}
