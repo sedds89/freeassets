@@ -1,0 +1,958 @@
+{
+  "glb_path": "F:\\Frankenstein-Codex-Handoff\\generated_assets\\chibi_4my_character\\Chibi_4MY_Character.glb",
+  "skin_count": 1,
+  "joint_count": 23,
+  "animation_names": [
+    "happy_wave",
+    "idle_breathe"
+  ],
+  "verified_nodes": [
+    {
+      "node_name": "Amy_BodyClay",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 57458,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.9957,
+      "dominant_joints": [
+        [
+          "head",
+          0.2387
+        ],
+        [
+          "neck",
+          0.089
+        ],
+        [
+          "chest",
+          0.0559
+        ],
+        [
+          "thigh_L",
+          0.0555
+        ],
+        [
+          "thigh_R",
+          0.0532
+        ],
+        [
+          "clavicle_L",
+          0.0425
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_HairMain",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 22114,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Pigtail_L",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 4396,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "pigtail_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Pigtail_R",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 4421,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "pigtail_R",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_HairTie_L",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 421,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "pigtail_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_HairTie_R",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 421,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "pigtail_R",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_HairFlowers_0",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 1685,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_HairFlowers_1",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 1653,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_HairFlowers_2",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 448,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_HairFlowers_3",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 448,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_HairFlowers_4",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 1600,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "head",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_PinkSweater",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": true,
+      "has_WEIGHTS_1": true,
+      "vertex_count": 23821,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 1.0,
+      "dominant_joints": [
+        [
+          "neck",
+          0.0949
+        ],
+        [
+          "chest",
+          0.0923
+        ],
+        [
+          "clavicle_L",
+          0.0917
+        ],
+        [
+          "clavicle_R",
+          0.0906
+        ],
+        [
+          "upperarm_L",
+          0.0882
+        ],
+        [
+          "upperarm_R",
+          0.087
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_SageOveralls",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": true,
+      "has_WEIGHTS_1": true,
+      "vertex_count": 18702,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.9427,
+      "dominant_joints": [
+        [
+          "spine",
+          0.169
+        ],
+        [
+          "thigh_R",
+          0.1635
+        ],
+        [
+          "thigh_L",
+          0.1632
+        ],
+        [
+          "chest",
+          0.1493
+        ],
+        [
+          "pelvis",
+          0.1149
+        ],
+        [
+          "calf_L",
+          0.0932
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_OverallStraps_0",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": true,
+      "has_WEIGHTS_1": true,
+      "vertex_count": 490,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 1.0,
+      "dominant_joints": [
+        [
+          "clavicle_L",
+          0.3128
+        ],
+        [
+          "chest",
+          0.2274
+        ],
+        [
+          "spine",
+          0.1761
+        ],
+        [
+          "neck",
+          0.0991
+        ],
+        [
+          "pelvis",
+          0.0897
+        ],
+        [
+          "clavicle_R",
+          0.0557
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_OverallStraps_1",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": true,
+      "has_WEIGHTS_1": true,
+      "vertex_count": 490,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 1.0,
+      "dominant_joints": [
+        [
+          "clavicle_R",
+          0.3049
+        ],
+        [
+          "chest",
+          0.2259
+        ],
+        [
+          "spine",
+          0.1794
+        ],
+        [
+          "neck",
+          0.0965
+        ],
+        [
+          "pelvis",
+          0.0961
+        ],
+        [
+          "clavicle_L",
+          0.0543
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_OverallHardware",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 1582,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "chest",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_BibFlower_0",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 925,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "chest",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_BibFlower_1",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "chest",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_BibFlower_2",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "chest",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_BibFlower_3",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 425,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "chest",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_ShinPatch_0",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 750,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "calf_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_ShinPatch_1",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 270,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "calf_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_ShinPatch_2",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 255,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "calf_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_ShinPatch_3",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 305,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "calf_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_ShinPatch_4",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 274,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "calf_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_ShinPatch_5",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 255,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 0.0,
+      "dominant_joints": [
+        [
+          "calf_L",
+          1.0
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Sneaker_L",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 5291,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 1.0,
+      "dominant_joints": [
+        [
+          "foot_L",
+          0.3813
+        ],
+        [
+          "toe_L",
+          0.3018
+        ],
+        [
+          "calf_L",
+          0.2721
+        ],
+        [
+          "thigh_L",
+          0.0448
+        ]
+      ]
+    },
+    {
+      "node_name": "Amy_Sneaker_R",
+      "skin_index": 0,
+      "has_JOINTS_0": true,
+      "has_WEIGHTS_0": true,
+      "has_JOINTS_1": false,
+      "has_WEIGHTS_1": false,
+      "vertex_count": 5291,
+      "bad_weight_sums": 0,
+      "multi_joint_fraction": 1.0,
+      "dominant_joints": [
+        [
+          "foot_R",
+          0.3808
+        ],
+        [
+          "toe_R",
+          0.3007
+        ],
+        [
+          "calf_R",
+          0.2727
+        ],
+        [
+          "thigh_R",
+          0.0459
+        ]
+      ]
+    }
+  ],
+  "animation_evaluation": {
+    "ok": true,
+    "operation_version": "1.0",
+    "operation": "asset_evaluate_animation_v1",
+    "glb_path": "F:\\Frankenstein-Codex-Handoff\\generated_assets\\chibi_4my_character\\Chibi_4MY_Character.glb",
+    "animation_source": "gltf_animation",
+    "animation_index": 0,
+    "animation_name": "happy_wave",
+    "duration_sec": 1.2,
+    "channel_count": 13,
+    "skin_count": 1,
+    "frame_count": 3,
+    "panel_size": 256,
+    "gif_fps": 6,
+    "aggregate": {
+      "inverted_triangle_count": 1239,
+      "total_inverted_triangles_across_frames": 1239,
+      "degenerate_triangle_count": 0,
+      "extreme_stretch_triangles_max_frame": 4326,
+      "extreme_crush_triangles_max_frame": 931,
+      "surface_stretch": {
+        "area_ratio_min": 0.0163,
+        "area_ratio_p95_max": 1.7366,
+        "area_ratio_max": 428.93,
+        "edge_strain_p95_max": 0.775,
+        "edge_strain_max": 51.1293
+      },
+      "joint_volume_preservation": {
+        "evaluated_joint_count": 102,
+        "min_ratio": 0.8719,
+        "max_ratio": 2.3819,
+        "collapsed_joint_count": 0
+      },
+      "normal_continuity_seam_deg_mean_max": 0.241,
+      "normal_continuity_seam_deg_max": 45,
+      "material_uv_drift_max": 0,
+      "interpenetration": {
+        "new_interpenetration_tri_pairs_max": 613,
+        "total_interpenetration_tri_pairs_max": 1939,
+        "has_new_motion_interpenetration": true,
+        "intra_mesh_self_intersections_max": 494
+      },
+      "intra_mesh_self_intersections_max": 494,
+      "max_joint_gap_m": 0,
+      "disconnected_joint_edges": 0,
+      "welded_skin_coverage_ratio": 1,
+      "floating_component_count": 9,
+      "max_floating_gap_m": 0.08163,
+      "skin_count": 1
+    },
+    "frames": [
+      {
+        "frame_index": 0,
+        "label": "T=0.00s",
+        "pose_time_sec": 0,
+        "evaluated_triangles": 73918,
+        "inverted_triangles": 0,
+        "degenerate_triangles": 0,
+        "area_ratio_min": 1,
+        "area_ratio_p95": 1,
+        "area_ratio_max": 1,
+        "edge_strain_p95": 0,
+        "edge_strain_max": 0,
+        "joint_volume_min_ratio": 1,
+        "joint_volume_max_ratio": 1,
+        "collapsed_joint_count": 0,
+        "seam_normal_jump_deg_max": 45,
+        "material_uv_drift_max": 0,
+        "new_interpenetration_tri_pairs": 0,
+        "total_interpenetration_tri_pairs": 1371,
+        "interpenetrating_pairs": [
+          {
+            "node_a": "Amy_PinkSweater",
+            "node_b": "Amy_SageOveralls",
+            "new_pairs": 0,
+            "total_pairs": 92
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_SageOveralls",
+            "new_pairs": 0,
+            "total_pairs": 76
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_HairMain",
+            "new_pairs": 0,
+            "total_pairs": 63
+          },
+          {
+            "node_a": "Amy_PantCuff_R",
+            "node_b": "Amy_Sneaker_R",
+            "new_pairs": 0,
+            "total_pairs": 62
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_OverallStraps_1",
+            "new_pairs": 0,
+            "total_pairs": 60
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_OverallStraps_0",
+            "new_pairs": 0,
+            "total_pairs": 59
+          },
+          {
+            "node_a": "Amy_PantCuff_L",
+            "node_b": "Amy_Sneaker_L",
+            "new_pairs": 0,
+            "total_pairs": 59
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_Sneaker_R",
+            "new_pairs": 0,
+            "total_pairs": 57
+          }
+        ]
+      },
+      {
+        "frame_index": 1,
+        "label": "T=0.60s",
+        "pose_time_sec": 0.6,
+        "evaluated_triangles": 73918,
+        "inverted_triangles": 1239,
+        "degenerate_triangles": 0,
+        "area_ratio_min": 0.0163,
+        "area_ratio_p95": 1.7366,
+        "area_ratio_max": 428.93,
+        "edge_strain_p95": 0.775,
+        "edge_strain_max": 51.1293,
+        "joint_volume_min_ratio": 0.8719,
+        "joint_volume_max_ratio": 2.3819,
+        "collapsed_joint_count": 0,
+        "seam_normal_jump_deg_max": 45,
+        "material_uv_drift_max": 0,
+        "new_interpenetration_tri_pairs": 613,
+        "total_interpenetration_tri_pairs": 1939,
+        "interpenetrating_pairs": [
+          {
+            "node_a": "Amy_SageOveralls",
+            "node_b": "Amy_BibFlower_1",
+            "new_pairs": 66,
+            "total_pairs": 75
+          },
+          {
+            "node_a": "Amy_Eye_R",
+            "node_b": "Amy_Eyelashes_2",
+            "new_pairs": 50,
+            "total_pairs": 50
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_Eye_R",
+            "new_pairs": 45,
+            "total_pairs": 50
+          },
+          {
+            "node_a": "Amy_HairMain",
+            "node_b": "Amy_Pigtail_L",
+            "new_pairs": 42,
+            "total_pairs": 64
+          },
+          {
+            "node_a": "Amy_BibFlower_0",
+            "node_b": "Amy_BibFlower_2",
+            "new_pairs": 36,
+            "total_pairs": 36
+          },
+          {
+            "node_a": "Amy_BibFlower_1",
+            "node_b": "Amy_BibFlower_2",
+            "new_pairs": 36,
+            "total_pairs": 36
+          },
+          {
+            "node_a": "Amy_Pigtail_L",
+            "node_b": "Amy_HairTie_L",
+            "new_pairs": 34,
+            "total_pairs": 49
+          },
+          {
+            "node_a": "Amy_Eyebrows_1",
+            "node_b": "Amy_HairMain",
+            "new_pairs": 34,
+            "total_pairs": 34
+          }
+        ]
+      },
+      {
+        "frame_index": 2,
+        "label": "T=1.20s",
+        "pose_time_sec": 1.2,
+        "evaluated_triangles": 73918,
+        "inverted_triangles": 0,
+        "degenerate_triangles": 0,
+        "area_ratio_min": 1,
+        "area_ratio_p95": 1,
+        "area_ratio_max": 1,
+        "edge_strain_p95": 0,
+        "edge_strain_max": 0,
+        "joint_volume_min_ratio": 1,
+        "joint_volume_max_ratio": 1,
+        "collapsed_joint_count": 0,
+        "seam_normal_jump_deg_max": 45,
+        "material_uv_drift_max": 0,
+        "new_interpenetration_tri_pairs": 0,
+        "total_interpenetration_tri_pairs": 1371,
+        "interpenetrating_pairs": [
+          {
+            "node_a": "Amy_PinkSweater",
+            "node_b": "Amy_SageOveralls",
+            "new_pairs": 0,
+            "total_pairs": 92
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_SageOveralls",
+            "new_pairs": 0,
+            "total_pairs": 76
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_HairMain",
+            "new_pairs": 0,
+            "total_pairs": 63
+          },
+          {
+            "node_a": "Amy_PantCuff_R",
+            "node_b": "Amy_Sneaker_R",
+            "new_pairs": 0,
+            "total_pairs": 62
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_OverallStraps_1",
+            "new_pairs": 0,
+            "total_pairs": 60
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_OverallStraps_0",
+            "new_pairs": 0,
+            "total_pairs": 59
+          },
+          {
+            "node_a": "Amy_PantCuff_L",
+            "node_b": "Amy_Sneaker_L",
+            "new_pairs": 0,
+            "total_pairs": 59
+          },
+          {
+            "node_a": "Amy_BodyClay",
+            "node_b": "Amy_Sneaker_R",
+            "new_pairs": 0,
+            "total_pairs": 57
+          }
+        ]
+      }
+    ],
+    "out_contact_sheet_png": null,
+    "out_animation_gif": null,
+    "out_compare_sheet_png": null,
+    "out_frame_pngs": null,
+    "compare_summary": null,
+    "compare_frames": null,
+    "elapsed_ms": 5659.63,
+    "inline_image_width": 768,
+    "inline_image_height": 256,
+    "technical_checks": {
+      "status": "advisory",
+      "glb_sha256": "79d94137ff80d4c0fa760acefd2de248b18ba9fb984a2315ce7f04516a769a4a"
+    },
+    "native_contract": {
+      "declared_arguments": "checked",
+      "engine": "stp_compiler"
+    },
+    "capability_tier": "diagnostic"
+  },
+  "rest_sweep": [
+    {
+      "name": "left_arm_wave_sweep",
+      "kind": "revolute",
+      "moving_primitives": [
+        {
+          "primitive_index": 20,
+          "name": "Amy_PinkSweater"
+        }
+      ],
+      "obstacle_primitives": [
+        {
+          "primitive_index": 10,
+          "name": "Amy_HairMain"
+        },
+        {
+          "primitive_index": 11,
+          "name": "Amy_Pigtail_L"
+        }
+      ],
+      "evaluated": true,
+      "samples_evaluated": 17,
+      "collision_free": false,
+      "min_clearance_mm": 0,
+      "worst_pose_value": 60.7857,
+      "first_collision_pose_value": 60.7857,
+      "witness_point_m": [
+        0.20506,
+        0.4616,
+        -0.02995
+      ]
+    }
+  ],
+  "posed_sweep": [
+    {
+      "name": "left_arm_wave_sweep",
+      "kind": "revolute",
+      "moving_primitives": [
+        {
+          "primitive_index": 20,
+          "name": "Amy_PinkSweater"
+        }
+      ],
+      "obstacle_primitives": [
+        {
+          "primitive_index": 10,
+          "name": "Amy_HairMain"
+        },
+        {
+          "primitive_index": 11,
+          "name": "Amy_Pigtail_L"
+        }
+      ],
+      "evaluated": true,
+      "samples_evaluated": 17,
+      "collision_free": false,
+      "min_clearance_mm": 0,
+      "worst_pose_value": -0.5,
+      "first_collision_pose_value": -0.5,
+      "witness_point_m": [
+        0.02219,
+        0.49343,
+        -0.06088
+      ]
+    }
+  ]
+}
