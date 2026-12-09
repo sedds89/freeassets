@@ -1,0 +1,732 @@
+{
+  "region_id": "R01_03",
+  "row": 1,
+  "col": 3,
+  "bounds_xz_m": [
+    -4000.0,
+    -8000.0,
+    -2000.0,
+    -6000.0
+  ],
+  "center_xz_m": [
+    -3000.0,
+    -7000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R01_03_lod1.glb",
+  "terrain_lod0_glb": "R01_03_lod0.glb",
+  "elevation_and_biome": {
+    "min_y_m": 108.57,
+    "max_y_m": 738.76,
+    "mean_y_m": 400.42,
+    "mean_moisture": 0.32,
+    "urban_fraction": 0.0,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172612
+  },
+  "districts": [],
+  "settlements": [
+    "highspire_abandoned"
+  ],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R01_03_C0_0",
+      "bounds_xz": [
+        -4000.0,
+        -8000.0,
+        -3500.0,
+        -7500.0
+      ],
+      "seed": 101300
+    },
+    {
+      "chunk_id": "R01_03_C0_1",
+      "bounds_xz": [
+        -3500.0,
+        -8000.0,
+        -3000.0,
+        -7500.0
+      ],
+      "seed": 101301
+    },
+    {
+      "chunk_id": "R01_03_C0_2",
+      "bounds_xz": [
+        -3000.0,
+        -8000.0,
+        -2500.0,
+        -7500.0
+      ],
+      "seed": 101302
+    },
+    {
+      "chunk_id": "R01_03_C0_3",
+      "bounds_xz": [
+        -2500.0,
+        -8000.0,
+        -2000.0,
+        -7500.0
+      ],
+      "seed": 101303
+    },
+    {
+      "chunk_id": "R01_03_C1_0",
+      "bounds_xz": [
+        -4000.0,
+        -7500.0,
+        -3500.0,
+        -7000.0
+      ],
+      "seed": 101310
+    },
+    {
+      "chunk_id": "R01_03_C1_1",
+      "bounds_xz": [
+        -3500.0,
+        -7500.0,
+        -3000.0,
+        -7000.0
+      ],
+      "seed": 101311
+    },
+    {
+      "chunk_id": "R01_03_C1_2",
+      "bounds_xz": [
+        -3000.0,
+        -7500.0,
+        -2500.0,
+        -7000.0
+      ],
+      "seed": 101312
+    },
+    {
+      "chunk_id": "R01_03_C1_3",
+      "bounds_xz": [
+        -2500.0,
+        -7500.0,
+        -2000.0,
+        -7000.0
+      ],
+      "seed": 101313
+    },
+    {
+      "chunk_id": "R01_03_C2_0",
+      "bounds_xz": [
+        -4000.0,
+        -7000.0,
+        -3500.0,
+        -6500.0
+      ],
+      "seed": 101320
+    },
+    {
+      "chunk_id": "R01_03_C2_1",
+      "bounds_xz": [
+        -3500.0,
+        -7000.0,
+        -3000.0,
+        -6500.0
+      ],
+      "seed": 101321
+    },
+    {
+      "chunk_id": "R01_03_C2_2",
+      "bounds_xz": [
+        -3000.0,
+        -7000.0,
+        -2500.0,
+        -6500.0
+      ],
+      "seed": 101322
+    },
+    {
+      "chunk_id": "R01_03_C2_3",
+      "bounds_xz": [
+        -2500.0,
+        -7000.0,
+        -2000.0,
+        -6500.0
+      ],
+      "seed": 101323
+    },
+    {
+      "chunk_id": "R01_03_C3_0",
+      "bounds_xz": [
+        -4000.0,
+        -6500.0,
+        -3500.0,
+        -6000.0
+      ],
+      "seed": 101330
+    },
+    {
+      "chunk_id": "R01_03_C3_1",
+      "bounds_xz": [
+        -3500.0,
+        -6500.0,
+        -3000.0,
+        -6000.0
+      ],
+      "seed": 101331
+    },
+    {
+      "chunk_id": "R01_03_C3_2",
+      "bounds_xz": [
+        -3000.0,
+        -6500.0,
+        -2500.0,
+        -6000.0
+      ],
+      "seed": 101332
+    },
+    {
+      "chunk_id": "R01_03_C3_3",
+      "bounds_xz": [
+        -2500.0,
+        -6500.0,
+        -2000.0,
+        -6000.0
+      ],
+      "seed": 101333
+    }
+  ],
+  "populated_objects": [
+    {
+      "uuid": "5a0fc765-2978-58aa-9ab1-b21cd92c021e",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -2745.57,
+        297.25,
+        -6200.0
+      ],
+      "yaw_deg": 47.4,
+      "terrain_slope_deg": 19.0,
+      "settlement_id": "highspire_abandoned",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950728,
+        "plan_digest": "2360d697fe5a0812",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "16809727-faa2-55e3-8a0d-528d0517a254",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        -2869.51,
+        324.94,
+        -6136.32
+      ],
+      "yaw_deg": 21.2,
+      "terrain_slope_deg": 16.7,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "35f1fddc-4d03-5bf6-8de7-ca978b4be489",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        -2789.36,
+        344.15,
+        -6321.24
+      ],
+      "yaw_deg": 266.2,
+      "terrain_slope_deg": 40.9,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "43a40eec-ad7c-5715-9a5b-566f3bf3a1d2",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -2712.38,
+        191.56,
+        -6085.72
+      ],
+      "yaw_deg": 285.7,
+      "terrain_slope_deg": 45.9,
+      "settlement_id": "highspire_abandoned",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950731,
+        "plan_digest": "be3315a17165d8a2",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "7f1b4357-e987-59eb-b941-166639dca53f",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        -2960.79,
+        343.11,
+        -6228.44
+      ],
+      "yaw_deg": 316.9,
+      "terrain_slope_deg": 22.8,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "1ef6c70e-b0c4-5849-a440-74f87bc250bc",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        -2647.69,
+        285.84,
+        -6296.89
+      ],
+      "yaw_deg": 128.7,
+      "terrain_slope_deg": 35.1,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "296db3af-89f6-5f79-abef-226bb942e89d",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -2850.94,
+        265.35,
+        -6010.49
+      ],
+      "yaw_deg": 307.8,
+      "terrain_slope_deg": 28.0,
+      "settlement_id": "highspire_abandoned",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950734,
+        "plan_digest": "4953709ea5fcd97e",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "4a4a1a37-36e5-5803-9e68-1c3334f4edcc",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        -2897.16,
+        296.26,
+        -6387.07
+      ],
+      "yaw_deg": 192.6,
+      "terrain_slope_deg": 14.3,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "acc23c9f-6916-5e82-9b13-bc2859ef3eef",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        -2589.21,
+        157.64,
+        -6123.02
+      ],
+      "yaw_deg": 118.7,
+      "terrain_slope_deg": 40.0,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "7eea547c-3a4d-5174-8953-1a30654946b0",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3019.29,
+        287.45,
+        -6109.47
+      ],
+      "yaw_deg": 124.1,
+      "terrain_slope_deg": 21.0,
+      "settlement_id": "highspire_abandoned",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950737,
+        "plan_digest": "8486f4203f8ddff7",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "5b1236b9-77c5-5a1f-ab64-55cff1e345ec",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        -2694.29,
+        414.33,
+        -6425.91
+      ],
+      "yaw_deg": 36.1,
+      "terrain_slope_deg": 28.5,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "f27c0868-a01a-53fa-8d4f-5e86fe109c18",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3035.46,
+        314.54,
+        -6336.44
+      ],
+      "yaw_deg": 235.0,
+      "terrain_slope_deg": 16.6,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "9161010b-c4ba-5ac3-8d6c-d0daa9bb893c",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        -2523.79,
+        180.23,
+        -6260.74
+      ],
+      "yaw_deg": 188.6,
+      "terrain_slope_deg": 42.6,
+      "settlement_id": "highspire_abandoned",
+      "enterable": false,
+      "interior_plan": null
+    }
+  ],
+  "transport_nodes": [
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        -2400.0,
+        -6050.0
+      ],
+      "yaw_deg": 122.0
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        -2240.0,
+        -6150.0
+      ],
+      "yaw_deg": 122.0
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        -2080.0,
+        -6250.0
+      ],
+      "yaw_deg": 122.0
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        -3841.5,
+        684.14,
+        -7917.4
+      ],
+      "yaw_deg": 80.9,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -2459.5,
+        339.44,
+        -6895.1
+      ],
+      "yaw_deg": 117.1,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -3234.5,
+        267.57,
+        -6285.8
+      ],
+      "yaw_deg": 251.1,
+      "scale": 1.06
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -2277.4,
+        345.21,
+        -7733.8
+      ],
+      "yaw_deg": 316.8,
+      "scale": 0.96
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -2514.5,
+        449.35,
+        -7845.1
+      ],
+      "yaw_deg": 278.1,
+      "scale": 0.9
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        -2992.5,
+        440.95,
+        -6730.2
+      ],
+      "yaw_deg": 145.9,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        -3165.7,
+        269.08,
+        -6242.5
+      ],
+      "yaw_deg": 43.6,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        -3182.3,
+        506.21,
+        -7553.7
+      ],
+      "yaw_deg": 94.3,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -3198.0,
+        465.76,
+        -7423.5
+      ],
+      "yaw_deg": 67.5,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -2425.6,
+        412.22,
+        -7798.0
+      ],
+      "yaw_deg": 215.6,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        -3861.6,
+        598.73,
+        -7391.5
+      ],
+      "yaw_deg": 201.6,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -3596.5,
+        499.72,
+        -6980.5
+      ],
+      "yaw_deg": 158.5,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -2119.0,
+        260.26,
+        -7030.8
+      ],
+      "yaw_deg": 106.6,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -3883.8,
+        285.45,
+        -6207.6
+      ],
+      "yaw_deg": 150.3,
+      "scale": 1.09
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -3197.2,
+        423.43,
+        -7868.3
+      ],
+      "yaw_deg": 5.2,
+      "scale": 1.02
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -3890.6,
+        676.22,
+        -7624.4
+      ],
+      "yaw_deg": 58.1,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        -2069.2,
+        207.55,
+        -6205.3
+      ],
+      "yaw_deg": 72.3,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -3135.2,
+        452.93,
+        -7586.5
+      ],
+      "yaw_deg": 50.6,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -3343.8,
+        443.63,
+        -7040.0
+      ],
+      "yaw_deg": 52.4,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        -3385.1,
+        570.17,
+        -7302.8
+      ],
+      "yaw_deg": 108.7,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -2340.1,
+        347.56,
+        -7447.6
+      ],
+      "yaw_deg": 96.7,
+      "scale": 0.88
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -3267.5,
+        441.19,
+        -7117.2
+      ],
+      "yaw_deg": 27.8,
+      "scale": 1.09
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        -3525.9,
+        618.8,
+        -7299.3
+      ],
+      "yaw_deg": 343.5,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        -3228.6,
+        293.8,
+        -6511.1
+      ],
+      "yaw_deg": 305.8,
+      "scale": 1.12
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        -2427.9,
+        368.74,
+        -6965.1
+      ],
+      "yaw_deg": 34.7,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        -3414.8,
+        193.23,
+        -6097.1
+      ],
+      "yaw_deg": 18.5,
+      "scale": 1.09
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_mountain_ibex",
+      "pos_m": [
+        -3836.5,
+        684.14,
+        -7912.4
+      ],
+      "yaw_deg": 60.9
+    }
+  ],
+  "world_version": "1.0"
+}

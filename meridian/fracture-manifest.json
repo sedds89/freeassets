@@ -1,0 +1,252 @@
+{
+  "collection": "Meridian Fracture & Acoustics Samples",
+  "units": "metres, kilograms, joules, hertz",
+  "samples": [
+    {
+      "id": "matrix_a_brick_energy_45J",
+      "study": "A_energy_perturbation",
+      "parameters": {
+        "energy_j": 45.0,
+        "projectile_mass_kg": 4.0,
+        "projectile_velocity_mps": 4.7434,
+        "impact_uv": [
+          0.5,
+          0.52
+        ],
+        "matter": "brick_masonry"
+      },
+      "metrics": {
+        "damaged_fraction": 0.0262,
+        "max_chip_depth_mm": 42.7102,
+        "fracture_event_count": 2,
+        "sim_kinetic_energy_j": null
+      },
+      "glb": "fracture_samples/brick_energy_45J.glb",
+      "audio": "audio/brick_energy_45J.wav",
+      "preview": "views/fracture/brick_energy_45J.jpg",
+      "sha256": "5eb1a1413d35fd1010764c38a046670603d8858ff870a28aa3ffa076714fe041"
+    },
+    {
+      "id": "matrix_a_brick_energy_240J",
+      "study": "A_energy_perturbation",
+      "parameters": {
+        "energy_j": 240.0,
+        "projectile_mass_kg": 4.0,
+        "projectile_velocity_mps": 10.9545,
+        "impact_uv": [
+          0.5,
+          0.52
+        ],
+        "matter": "brick_masonry"
+      },
+      "metrics": {
+        "damaged_fraction": 0.0339,
+        "max_chip_depth_mm": 51.9958,
+        "fracture_event_count": 2,
+        "sim_kinetic_energy_j": null
+      },
+      "glb": "fracture_samples/brick_energy_240J.glb",
+      "audio": "audio/brick_energy_240J.wav",
+      "preview": "views/fracture/brick_energy_240J.jpg",
+      "sha256": "3a1ef9450bf1eaaa3c4f4c2f90a5090a357b5d7937f26ddeccc41a35dc44525f"
+    },
+    {
+      "id": "matrix_b_drywall_angle_glancing_35deg_uv28",
+      "study": "B_angle_uv_perturbation",
+      "parameters": {
+        "energy_j": 140.0,
+        "impact_uv": [
+          0.28,
+          0.5
+        ],
+        "impact_point_m": [
+          -0.42,
+          0.5,
+          0.11
+        ],
+        "matter": "drywall_gypsum"
+      },
+      "metrics": {
+        "damaged_fraction": 0.0797,
+        "max_chip_depth_mm": 47.8119,
+        "fracture_event_count": 16
+      },
+      "glb": "fracture_samples/drywall_angle_glancing_35deg_uv28.glb",
+      "audio": "audio/drywall_angle_glancing_35deg_uv28.wav",
+      "preview": "views/fracture/drywall_angle_glancing_35deg_uv28.jpg",
+      "sha256": "fda3f14c8fe57fe2d986ca2cad88a328567ceb18c09604ddcfbf997066564af9"
+    },
+    {
+      "id": "matrix_b_drywall_angle_normal_90deg_uv50",
+      "study": "B_angle_uv_perturbation",
+      "parameters": {
+        "energy_j": 140.0,
+        "impact_uv": [
+          0.5,
+          0.5
+        ],
+        "impact_point_m": [
+          0.0,
+          0.5,
+          0.11
+        ],
+        "matter": "drywall_gypsum"
+      },
+      "metrics": {
+        "damaged_fraction": 0.0786,
+        "max_chip_depth_mm": 48,
+        "fracture_event_count": 18
+      },
+      "glb": "fracture_samples/drywall_angle_normal_90deg_uv50.glb",
+      "audio": "audio/drywall_angle_normal_90deg_uv50.wav",
+      "preview": "views/fracture/drywall_angle_normal_90deg_uv50.jpg",
+      "sha256": "fe62bafbb22d537f4fa69bb38d2d1cfb0b77c904621cfe62b385f0eafd2742cc"
+    },
+    {
+      "id": "matrix_c_material_brick_masonry",
+      "study": "C_material_swap",
+      "parameters": {
+        "matter_key_id": "brick_masonry",
+        "input_glb": "input_masonry_block.glb"
+      },
+      "metrics": {
+        "primary_mode_hz": 758.3,
+        "frequencies_hz": [
+          758.3,
+          1402.9,
+          2237,
+          3147,
+          4246.5,
+          5497.7
+        ],
+        "mass_kg": 406.4256,
+        "fracture_fragment_count": 7
+      },
+      "glb": "fracture_samples/cleavage_brick_masonry.glb",
+      "audio": "audio/strike_brick_masonry.wav",
+      "preview": "views/fracture/cleavage_brick_masonry.jpg",
+      "sha256": "a7a5fc08905fc0e34b1e112f4b8977534782d9d37ce8f5abb0dad02683d08fe4"
+    },
+    {
+      "id": "matrix_c_material_crystalline_granite",
+      "study": "C_material_swap",
+      "parameters": {
+        "matter_key_id": "crystalline_granite",
+        "input_glb": "mat_crystalline_granite_slab.glb"
+      },
+      "metrics": {
+        "primary_mode_hz": 2259.7,
+        "frequencies_hz": [
+          2259.7,
+          4180.5,
+          6666.1,
+          9377.8,
+          12654.3,
+          16382.9
+        ],
+        "mass_kg": 68.6299,
+        "fracture_fragment_count": 7
+      },
+      "glb": "fracture_samples/cleavage_crystalline_granite.glb",
+      "audio": "audio/strike_crystalline_granite.wav",
+      "preview": "views/fracture/cleavage_crystalline_granite.jpg",
+      "sha256": "eebed74c5589687da634e5055375ecb3399bcbbca5abcf430964ab40347778b1"
+    },
+    {
+      "id": "matrix_c_material_borosilicate_glass",
+      "study": "C_material_swap",
+      "parameters": {
+        "matter_key_id": "borosilicate_glass",
+        "input_glb": "input_slab_006m.glb"
+      },
+      "metrics": {
+        "primary_mode_hz": 24,
+        "frequencies_hz": [
+          24,
+          24,
+          24.1,
+          33.9,
+          45.7,
+          59.2
+        ],
+        "mass_kg": 69.3619,
+        "fracture_fragment_count": 7
+      },
+      "glb": "fracture_samples/cleavage_borosilicate_glass.glb",
+      "audio": "audio/strike_borosilicate_glass.wav",
+      "preview": "views/fracture/cleavage_borosilicate_glass.jpg",
+      "sha256": "8816f76c104222de351177530753bf8b5f20d924165db40a359df4b72c16c13c"
+    },
+    {
+      "id": "matrix_c_material_oak_timber",
+      "study": "C_material_swap",
+      "parameters": {
+        "matter_key_id": "oak_timber",
+        "input_glb": "input_masonry_block.glb"
+      },
+      "metrics": {
+        "primary_mode_hz": 878.2,
+        "frequencies_hz": [
+          878.2,
+          1413.2,
+          2590.6,
+          3170.2,
+          4917.7,
+          5538.3
+        ],
+        "mass_kg": 156.6432,
+        "fracture_fragment_count": 7
+      },
+      "glb": "fracture_samples/cleavage_oak_timber.glb",
+      "audio": "audio/strike_oak_timber.wav",
+      "preview": "views/fracture/cleavage_oak_timber.jpg",
+      "sha256": "a7a5fc08905fc0e34b1e112f4b8977534782d9d37ce8f5abb0dad02683d08fe4"
+    },
+    {
+      "id": "matrix_d_thickness_006m_thin",
+      "study": "D_thickness_perturbation",
+      "parameters": {
+        "thickness_m": 0.06,
+        "length_m": 1.8,
+        "width_m": 0.6,
+        "matter": "crystalline_granite"
+      },
+      "metrics": {
+        "frequencies_hz": [
+          13.628401164118342,
+          85.40773220781173,
+          239.14412325496946,
+          468.62703591488514
+        ],
+        "fragment_count": 6
+      },
+      "glb": "fracture_samples/cleavage_slab_006m_thin.glb",
+      "audio": "audio/cantilever_006m_thin.wav",
+      "preview": "views/fracture/cleavage_slab_006m_thin.jpg",
+      "sha256": "ae1d01debb47013bff8c9eeb2081d281d56a49168d5bf96515daf7a9cd9698b5"
+    },
+    {
+      "id": "matrix_d_thickness_018m_thick",
+      "study": "D_thickness_perturbation",
+      "parameters": {
+        "thickness_m": 0.18,
+        "length_m": 1.8,
+        "width_m": 0.6,
+        "matter": "crystalline_granite"
+      },
+      "metrics": {
+        "frequencies_hz": [
+          40.885203492355025,
+          256.2231966234352,
+          717.4323697649083,
+          1405.8811077446555
+        ],
+        "fragment_count": 6
+      },
+      "glb": "fracture_samples/cleavage_slab_018m_thick.glb",
+      "audio": "audio/cantilever_018m_thick.wav",
+      "preview": "views/fracture/cleavage_slab_018m_thick.jpg",
+      "sha256": "7390a26d8c2052851ebd6350884edbf8acbc105cc1734b51ab1d08beb13430e8"
+    }
+  ]
+}

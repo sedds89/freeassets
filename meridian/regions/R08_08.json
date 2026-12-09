@@ -1,0 +1,1104 @@
+{
+  "region_id": "R08_08",
+  "row": 8,
+  "col": 8,
+  "bounds_xz_m": [
+    6000.0,
+    6000.0,
+    8000.0,
+    8000.0
+  ],
+  "center_xz_m": [
+    7000.0,
+    7000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R08_08_lod1.glb",
+  "terrain_lod0_glb": "R08_08_lod0.glb",
+  "elevation_and_biome": {
+    "min_y_m": -3.01,
+    "max_y_m": 78.06,
+    "mean_y_m": 37.57,
+    "mean_moisture": 0.322,
+    "urban_fraction": 0.0,
+    "water_fraction": 0.004,
+    "triangles": 4092,
+    "glb_bytes": 172616
+  },
+  "districts": [],
+  "settlements": [
+    "thalassa_old_port"
+  ],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R08_08_C0_0",
+      "bounds_xz": [
+        6000.0,
+        6000.0,
+        6500.0,
+        6500.0
+      ],
+      "seed": 108800
+    },
+    {
+      "chunk_id": "R08_08_C0_1",
+      "bounds_xz": [
+        6500.0,
+        6000.0,
+        7000.0,
+        6500.0
+      ],
+      "seed": 108801
+    },
+    {
+      "chunk_id": "R08_08_C0_2",
+      "bounds_xz": [
+        7000.0,
+        6000.0,
+        7500.0,
+        6500.0
+      ],
+      "seed": 108802
+    },
+    {
+      "chunk_id": "R08_08_C0_3",
+      "bounds_xz": [
+        7500.0,
+        6000.0,
+        8000.0,
+        6500.0
+      ],
+      "seed": 108803
+    },
+    {
+      "chunk_id": "R08_08_C1_0",
+      "bounds_xz": [
+        6000.0,
+        6500.0,
+        6500.0,
+        7000.0
+      ],
+      "seed": 108810
+    },
+    {
+      "chunk_id": "R08_08_C1_1",
+      "bounds_xz": [
+        6500.0,
+        6500.0,
+        7000.0,
+        7000.0
+      ],
+      "seed": 108811
+    },
+    {
+      "chunk_id": "R08_08_C1_2",
+      "bounds_xz": [
+        7000.0,
+        6500.0,
+        7500.0,
+        7000.0
+      ],
+      "seed": 108812
+    },
+    {
+      "chunk_id": "R08_08_C1_3",
+      "bounds_xz": [
+        7500.0,
+        6500.0,
+        8000.0,
+        7000.0
+      ],
+      "seed": 108813
+    },
+    {
+      "chunk_id": "R08_08_C2_0",
+      "bounds_xz": [
+        6000.0,
+        7000.0,
+        6500.0,
+        7500.0
+      ],
+      "seed": 108820
+    },
+    {
+      "chunk_id": "R08_08_C2_1",
+      "bounds_xz": [
+        6500.0,
+        7000.0,
+        7000.0,
+        7500.0
+      ],
+      "seed": 108821
+    },
+    {
+      "chunk_id": "R08_08_C2_2",
+      "bounds_xz": [
+        7000.0,
+        7000.0,
+        7500.0,
+        7500.0
+      ],
+      "seed": 108822
+    },
+    {
+      "chunk_id": "R08_08_C2_3",
+      "bounds_xz": [
+        7500.0,
+        7000.0,
+        8000.0,
+        7500.0
+      ],
+      "seed": 108823
+    },
+    {
+      "chunk_id": "R08_08_C3_0",
+      "bounds_xz": [
+        6000.0,
+        7500.0,
+        6500.0,
+        8000.0
+      ],
+      "seed": 108830
+    },
+    {
+      "chunk_id": "R08_08_C3_1",
+      "bounds_xz": [
+        6500.0,
+        7500.0,
+        7000.0,
+        8000.0
+      ],
+      "seed": 108831
+    },
+    {
+      "chunk_id": "R08_08_C3_2",
+      "bounds_xz": [
+        7000.0,
+        7500.0,
+        7500.0,
+        8000.0
+      ],
+      "seed": 108832
+    },
+    {
+      "chunk_id": "R08_08_C3_3",
+      "bounds_xz": [
+        7500.0,
+        7500.0,
+        8000.0,
+        8000.0
+      ],
+      "seed": 108833
+    }
+  ],
+  "populated_objects": [
+    {
+      "uuid": "162b8c5f-9223-50df-8336-eca248b6aebd",
+      "category": "ancient",
+      "asset_id": "anc_thalassa_coastal_lighthouse",
+      "glb_path": "assets/anc/anc_thalassa_coastal_lighthouse.glb",
+      "world_pos_m": [
+        6862.54,
+        58.55,
+        6400.0
+      ],
+      "yaw_deg": 173.1,
+      "terrain_slope_deg": 1.6,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950620,
+        "plan_digest": "2323329d2e10d067",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "6e6e48bd-dc68-5363-987f-159bf3dc5ab5",
+      "category": "ancient",
+      "asset_id": "anc_bathhouse_vaulted",
+      "glb_path": "assets/anc/anc_bathhouse_vaulted.glb",
+      "world_pos_m": [
+        6720.13,
+        58.46,
+        6473.17
+      ],
+      "yaw_deg": 106.6,
+      "terrain_slope_deg": 4.0,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950621,
+        "plan_digest": "62e74c0f707dc87f",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ba131cea-6539-5b30-adf6-472d6383ec48",
+      "category": "ancient",
+      "asset_id": "anc_palace_colonade_hall_b",
+      "glb_path": "assets/anc/anc_palace_colonade_hall.glb",
+      "world_pos_m": [
+        6812.22,
+        65.75,
+        6260.69
+      ],
+      "yaw_deg": 192.2,
+      "terrain_slope_deg": 5.4,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950622,
+        "plan_digest": "36b1dc70a3828afc",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "d2e61a30-69ab-5700-bfe9-55a02ead5a11",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        6900.68,
+        55.05,
+        6531.31
+      ],
+      "yaw_deg": 166.3,
+      "terrain_slope_deg": 2.5,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "9d7f1226-7210-5c4b-b40e-a89a25c1f1e2",
+      "category": "ancient",
+      "asset_id": "anc_thalassa_coastal_lighthouse",
+      "glb_path": "assets/anc/anc_thalassa_coastal_lighthouse.glb",
+      "world_pos_m": [
+        6615.25,
+        66.41,
+        6367.32
+      ],
+      "yaw_deg": 4.0,
+      "terrain_slope_deg": 3.5,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950624,
+        "plan_digest": "77f2aa8eb648f1ca",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "c608ea90-cf51-5329-8fd1-0f09caa38563",
+      "category": "ancient",
+      "asset_id": "anc_bathhouse_vaulted",
+      "glb_path": "assets/anc/anc_bathhouse_vaulted.glb",
+      "world_pos_m": [
+        6975.01,
+        56.83,
+        6288.67
+      ],
+      "yaw_deg": 290.4,
+      "terrain_slope_deg": 0.7,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950625,
+        "plan_digest": "779cd59c7a59a91f",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ccdfc5ad-fe08-5924-bb07-a57dc58fb5f7",
+      "category": "ancient",
+      "asset_id": "anc_palace_colonade_hall_b",
+      "glb_path": "assets/anc/anc_palace_colonade_hall.glb",
+      "world_pos_m": [
+        6741.47,
+        52.84,
+        6617.76
+      ],
+      "yaw_deg": 123.2,
+      "terrain_slope_deg": 4.1,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950626,
+        "plan_digest": "c5b6bc0df5166bdf",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "d552c51b-fa33-5b2c-83df-65e103fc460d",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        6688.36,
+        75.22,
+        6185.05
+      ],
+      "yaw_deg": 6.4,
+      "terrain_slope_deg": 4.5,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "b4114b74-dc48-5614-97b2-ab6bca16e38c",
+      "category": "ancient",
+      "asset_id": "anc_thalassa_coastal_lighthouse",
+      "glb_path": "assets/anc/anc_thalassa_coastal_lighthouse.glb",
+      "world_pos_m": [
+        7042.21,
+        55.92,
+        6488.45
+      ],
+      "yaw_deg": 132.1,
+      "terrain_slope_deg": 2.3,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950628,
+        "plan_digest": "f758f7ab46fe36f0",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "b1dc9338-a4a2-56c2-b50f-d9901178805e",
+      "category": "ancient",
+      "asset_id": "anc_bathhouse_vaulted",
+      "glb_path": "assets/anc/anc_bathhouse_vaulted.glb",
+      "world_pos_m": [
+        6548.02,
+        52.88,
+        6504.02
+      ],
+      "yaw_deg": 125.6,
+      "terrain_slope_deg": 2.0,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950629,
+        "plan_digest": "f63a646c265614d5",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "3e193707-decb-5ce3-95d6-45855c3fcf6d",
+      "category": "ancient",
+      "asset_id": "anc_palace_colonade_hall_b",
+      "glb_path": "assets/anc/anc_palace_colonade_hall.glb",
+      "world_pos_m": [
+        6921.46,
+        60.19,
+        6140.42
+      ],
+      "yaw_deg": 99.0,
+      "terrain_slope_deg": 1.1,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950630,
+        "plan_digest": "b62054ea905c0ef8",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "dd0bb883-ee6e-5820-b5ad-8a682c4365cd",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        6889.77,
+        51.97,
+        6686.18
+      ],
+      "yaw_deg": 142.7,
+      "terrain_slope_deg": 1.0,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "e4faf17f-7447-5a2e-a93b-286a8ef3887f",
+      "category": "ancient",
+      "asset_id": "anc_thalassa_coastal_lighthouse",
+      "glb_path": "assets/anc/anc_thalassa_coastal_lighthouse.glb",
+      "world_pos_m": [
+        6529.45,
+        67.37,
+        6243.22
+      ],
+      "yaw_deg": 29.6,
+      "terrain_slope_deg": 1.9,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950632,
+        "plan_digest": "eade4432b29f6233",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "9ff2c340-b651-5605-b7ea-1f82c8fcbc52",
+      "category": "ancient",
+      "asset_id": "anc_bathhouse_vaulted",
+      "glb_path": "assets/anc/anc_bathhouse_vaulted.glb",
+      "world_pos_m": [
+        7117.38,
+        56.69,
+        6330.21
+      ],
+      "yaw_deg": 275.2,
+      "terrain_slope_deg": 1.8,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950633,
+        "plan_digest": "fb72a7eef9acf966",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "bcadc5f8-73d1-5ff7-b331-748c370e8d25",
+      "category": "ancient",
+      "asset_id": "anc_palace_colonade_hall_b",
+      "glb_path": "assets/anc/anc_palace_colonade_hall.glb",
+      "world_pos_m": [
+        6606.32,
+        49.02,
+        6675.52
+      ],
+      "yaw_deg": 19.4,
+      "terrain_slope_deg": 0.4,
+      "settlement_id": "thalassa_old_port",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950634,
+        "plan_digest": "547f5d925dd136ac",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "977c2825-12fc-5d1b-bde5-388160d5703e",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        6755.24,
+        67.68,
+        6054.69
+      ],
+      "yaw_deg": 107.1,
+      "terrain_slope_deg": 0.9,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "d131420e-1d8f-5f88-8fdb-ad80416b2aa0",
+      "category": "ancient",
+      "asset_id": "anc_thalassa_coastal_lighthouse",
+      "glb_path": "assets/anc/anc_thalassa_coastal_lighthouse.glb",
+      "world_pos_m": [
+        7074.72,
+        52.46,
+        6631.51
+      ],
+      "yaw_deg": 219.1,
+      "terrain_slope_deg": 2.3,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "c16daba3-fa42-5512-94ce-9b0122277a95",
+      "category": "ancient",
+      "asset_id": "anc_bathhouse_vaulted",
+      "glb_path": "assets/anc/anc_bathhouse_vaulted.glb",
+      "world_pos_m": [
+        6430.33,
+        52.9,
+        6415.31
+      ],
+      "yaw_deg": 33.4,
+      "terrain_slope_deg": 5.2,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "b9335f25-7392-5520-99ac-6f1cbd870a92",
+      "category": "ancient",
+      "asset_id": "anc_palace_colonade_hall_b",
+      "glb_path": "assets/anc/anc_palace_colonade_hall.glb",
+      "world_pos_m": [
+        7069.63,
+        54.28,
+        6131.65
+      ],
+      "yaw_deg": 131.3,
+      "terrain_slope_deg": 7.5,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "77721c22-892a-5e25-b1d3-488ba35fb818",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        6781.98,
+        53.51,
+        6790.14
+      ],
+      "yaw_deg": 4.9,
+      "terrain_slope_deg": 3.2,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "a02ed3e1-9469-5b25-9216-4d84ab349d84",
+      "category": "ancient",
+      "asset_id": "anc_thalassa_coastal_lighthouse",
+      "glb_path": "assets/anc/anc_thalassa_coastal_lighthouse.glb",
+      "world_pos_m": [
+        6543.41,
+        67.88,
+        6092.56
+      ],
+      "yaw_deg": 191.8,
+      "terrain_slope_deg": 4.3,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "c4777f58-b2a1-52e8-a04d-1819967a4b01",
+      "category": "ancient",
+      "asset_id": "anc_bathhouse_vaulted",
+      "glb_path": "assets/anc/anc_bathhouse_vaulted.glb",
+      "world_pos_m": [
+        7206.44,
+        47.89,
+        6454.66
+      ],
+      "yaw_deg": 329.2,
+      "terrain_slope_deg": 5.7,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "f5648a89-4658-5938-b97e-c8a9229a22ed",
+      "category": "ancient",
+      "asset_id": "anc_palace_colonade_hall_b",
+      "glb_path": "assets/anc/anc_palace_colonade_hall.glb",
+      "world_pos_m": [
+        6455.65,
+        51.58,
+        6639.63
+      ],
+      "yaw_deg": 246.2,
+      "terrain_slope_deg": 2.0,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "f713a4cf-505d-555f-b006-1532cca31354",
+      "category": "ancient",
+      "asset_id": "anc_thalassa_coastal_lighthouse",
+      "glb_path": "assets/anc/anc_thalassa_coastal_lighthouse.glb",
+      "world_pos_m": [
+        7017.68,
+        45.36,
+        6779.82
+      ],
+      "yaw_deg": 8.0,
+      "terrain_slope_deg": 2.7,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "fb0b9ef3-0351-563f-ae22-5498c16d8cc3",
+      "category": "ancient",
+      "asset_id": "anc_bathhouse_vaulted",
+      "glb_path": "assets/anc/anc_bathhouse_vaulted.glb",
+      "world_pos_m": [
+        6374.5,
+        70.46,
+        6264.29
+      ],
+      "yaw_deg": 216.4,
+      "terrain_slope_deg": 3.0,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "99a1ebf8-f705-5540-a967-8080eea98beb",
+      "category": "ancient",
+      "asset_id": "anc_palace_colonade_hall_b",
+      "glb_path": "assets/anc/anc_palace_colonade_hall.glb",
+      "world_pos_m": [
+        7213.29,
+        59.94,
+        6209.01
+      ],
+      "yaw_deg": 87.2,
+      "terrain_slope_deg": 5.3,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "b6b10008-4ec2-54aa-8e0e-46009e25f787",
+      "category": "ruins",
+      "asset_id": "ruin_broken_columns_and_masonry",
+      "glb_path": "assets/ruin/ruin_broken_columns_and_masonry.glb",
+      "world_pos_m": [
+        6620.98,
+        52.23,
+        6827.86
+      ],
+      "yaw_deg": 342.9,
+      "terrain_slope_deg": 6.1,
+      "settlement_id": "thalassa_old_port",
+      "enterable": false,
+      "interior_plan": null
+    }
+  ],
+  "transport_nodes": [
+    {
+      "kind": "rural_highway",
+      "route": "east_headland_coastal_road",
+      "pos_xz": [
+        6476.5,
+        6076.5
+      ],
+      "yaw_deg": 45.0
+    },
+    {
+      "kind": "rural_highway",
+      "route": "east_headland_coastal_road",
+      "pos_xz": [
+        6605.9,
+        6205.9
+      ],
+      "yaw_deg": 45.0
+    },
+    {
+      "kind": "rural_highway",
+      "route": "east_headland_coastal_road",
+      "pos_xz": [
+        6735.3,
+        6335.3
+      ],
+      "yaw_deg": 45.0
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        6123.1,
+        43.41,
+        6824.0
+      ],
+      "yaw_deg": 297.6,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        6700.5,
+        32.84,
+        7336.4
+      ],
+      "yaw_deg": 169.2,
+      "scale": 0.89
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        7554.1,
+        20.82,
+        7103.7
+      ],
+      "yaw_deg": 94.2,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        6632.8,
+        18.93,
+        7651.0
+      ],
+      "yaw_deg": 350.9,
+      "scale": 0.91
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        7630.9,
+        24.45,
+        6953.1
+      ],
+      "yaw_deg": 298.3,
+      "scale": 1.1
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        6850.3,
+        13.94,
+        7916.6
+      ],
+      "yaw_deg": 343.0,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        6476.4,
+        32.38,
+        7336.4
+      ],
+      "yaw_deg": 99.3,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        7060.0,
+        51.04,
+        7166.8
+      ],
+      "yaw_deg": 286.3,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        7179.0,
+        24.93,
+        7719.0
+      ],
+      "yaw_deg": 240.0,
+      "scale": 1.06
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        6228.6,
+        50.58,
+        6526.7
+      ],
+      "yaw_deg": 295.3,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        6244.8,
+        45.85,
+        7038.3
+      ],
+      "yaw_deg": 122.1,
+      "scale": 1.02
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        7479.1,
+        44.33,
+        6631.8
+      ],
+      "yaw_deg": 313.3,
+      "scale": 0.94
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        7721.3,
+        17.51,
+        7917.1
+      ],
+      "yaw_deg": 187.8,
+      "scale": 1.0
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        7479.7,
+        50.75,
+        6227.7
+      ],
+      "yaw_deg": 79.0,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        6629.1,
+        50.31,
+        6644.6
+      ],
+      "yaw_deg": 123.3,
+      "scale": 0.94
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        6614.0,
+        40.71,
+        7276.0
+      ],
+      "yaw_deg": 352.9,
+      "scale": 0.9
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        6524.5,
+        43.38,
+        7134.1
+      ],
+      "yaw_deg": 315.0,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        6898.8,
+        33.43,
+        7516.3
+      ],
+      "yaw_deg": 297.7,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        6525.5,
+        35.09,
+        7546.9
+      ],
+      "yaw_deg": 261.4,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        6230.5,
+        44.58,
+        6870.3
+      ],
+      "yaw_deg": 279.8,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        7173.5,
+        16.06,
+        7826.0
+      ],
+      "yaw_deg": 270.5,
+      "scale": 0.96
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        6441.1,
+        29.73,
+        7354.9
+      ],
+      "yaw_deg": 321.3,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        7716.3,
+        39.36,
+        6411.7
+      ],
+      "yaw_deg": 337.7,
+      "scale": 0.87
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        7273.5,
+        54.12,
+        6384.2
+      ],
+      "yaw_deg": 68.1,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        7077.9,
+        33.79,
+        7349.0
+      ],
+      "yaw_deg": 104.3,
+      "scale": 1.06
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        7555.0,
+        45.73,
+        6305.3
+      ],
+      "yaw_deg": 25.2,
+      "scale": 1.09
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        7166.8,
+        47.39,
+        7102.5
+      ],
+      "yaw_deg": 194.7,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        6296.0,
+        21.89,
+        7540.3
+      ],
+      "yaw_deg": 119.1,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        7086.4,
+        44.97,
+        7051.8
+      ],
+      "yaw_deg": 179.9,
+      "scale": 1.08
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        7769.2,
+        29.15,
+        6905.2
+      ],
+      "yaw_deg": 54.6,
+      "scale": 0.91
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        6834.9,
+        12.84,
+        7908.6
+      ],
+      "yaw_deg": 177.9,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        6290.9,
+        50.56,
+        6525.2
+      ],
+      "yaw_deg": 246.8,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        6909.0,
+        49.91,
+        6747.0
+      ],
+      "yaw_deg": 86.6,
+      "scale": 1.0
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        7481.4,
+        55.32,
+        6171.6
+      ],
+      "yaw_deg": 3.0,
+      "scale": 0.95
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        7799.9,
+        11.74,
+        7447.0
+      ],
+      "yaw_deg": 114.9,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        6458.4,
+        59.27,
+        6881.3
+      ],
+      "yaw_deg": 16.2,
+      "scale": 1.15
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_red_stag",
+      "pos_m": [
+        6128.1,
+        43.41,
+        6829.0
+      ],
+      "yaw_deg": 27.7
+    }
+  ],
+  "world_version": "1.0"
+}

@@ -1,0 +1,359 @@
+{
+  "region_id": "R00_05",
+  "row": 0,
+  "col": 5,
+  "bounds_xz_m": [
+    0.0,
+    -10000.0,
+    2000.0,
+    -8000.0
+  ],
+  "center_xz_m": [
+    1000.0,
+    -9000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R00_05_lod1.glb",
+  "terrain_lod0_glb": null,
+  "elevation_and_biome": {
+    "min_y_m": 189.89,
+    "max_y_m": 698.98,
+    "mean_y_m": 408.17,
+    "mean_moisture": 0.32,
+    "urban_fraction": 0.0,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172612
+  },
+  "districts": [],
+  "settlements": [],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R00_05_C0_0",
+      "bounds_xz": [
+        0.0,
+        -10000.0,
+        500.0,
+        -9500.0
+      ],
+      "seed": 100500
+    },
+    {
+      "chunk_id": "R00_05_C0_1",
+      "bounds_xz": [
+        500.0,
+        -10000.0,
+        1000.0,
+        -9500.0
+      ],
+      "seed": 100501
+    },
+    {
+      "chunk_id": "R00_05_C0_2",
+      "bounds_xz": [
+        1000.0,
+        -10000.0,
+        1500.0,
+        -9500.0
+      ],
+      "seed": 100502
+    },
+    {
+      "chunk_id": "R00_05_C0_3",
+      "bounds_xz": [
+        1500.0,
+        -10000.0,
+        2000.0,
+        -9500.0
+      ],
+      "seed": 100503
+    },
+    {
+      "chunk_id": "R00_05_C1_0",
+      "bounds_xz": [
+        0.0,
+        -9500.0,
+        500.0,
+        -9000.0
+      ],
+      "seed": 100510
+    },
+    {
+      "chunk_id": "R00_05_C1_1",
+      "bounds_xz": [
+        500.0,
+        -9500.0,
+        1000.0,
+        -9000.0
+      ],
+      "seed": 100511
+    },
+    {
+      "chunk_id": "R00_05_C1_2",
+      "bounds_xz": [
+        1000.0,
+        -9500.0,
+        1500.0,
+        -9000.0
+      ],
+      "seed": 100512
+    },
+    {
+      "chunk_id": "R00_05_C1_3",
+      "bounds_xz": [
+        1500.0,
+        -9500.0,
+        2000.0,
+        -9000.0
+      ],
+      "seed": 100513
+    },
+    {
+      "chunk_id": "R00_05_C2_0",
+      "bounds_xz": [
+        0.0,
+        -9000.0,
+        500.0,
+        -8500.0
+      ],
+      "seed": 100520
+    },
+    {
+      "chunk_id": "R00_05_C2_1",
+      "bounds_xz": [
+        500.0,
+        -9000.0,
+        1000.0,
+        -8500.0
+      ],
+      "seed": 100521
+    },
+    {
+      "chunk_id": "R00_05_C2_2",
+      "bounds_xz": [
+        1000.0,
+        -9000.0,
+        1500.0,
+        -8500.0
+      ],
+      "seed": 100522
+    },
+    {
+      "chunk_id": "R00_05_C2_3",
+      "bounds_xz": [
+        1500.0,
+        -9000.0,
+        2000.0,
+        -8500.0
+      ],
+      "seed": 100523
+    },
+    {
+      "chunk_id": "R00_05_C3_0",
+      "bounds_xz": [
+        0.0,
+        -8500.0,
+        500.0,
+        -8000.0
+      ],
+      "seed": 100530
+    },
+    {
+      "chunk_id": "R00_05_C3_1",
+      "bounds_xz": [
+        500.0,
+        -8500.0,
+        1000.0,
+        -8000.0
+      ],
+      "seed": 100531
+    },
+    {
+      "chunk_id": "R00_05_C3_2",
+      "bounds_xz": [
+        1000.0,
+        -8500.0,
+        1500.0,
+        -8000.0
+      ],
+      "seed": 100532
+    },
+    {
+      "chunk_id": "R00_05_C3_3",
+      "bounds_xz": [
+        1500.0,
+        -8500.0,
+        2000.0,
+        -8000.0
+      ],
+      "seed": 100533
+    }
+  ],
+  "populated_objects": [],
+  "transport_nodes": [],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        1907.9,
+        371.14,
+        -9246.2
+      ],
+      "yaw_deg": 170.3,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        846.1,
+        396.98,
+        -9399.4
+      ],
+      "yaw_deg": 318.7,
+      "scale": 0.89
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        468.5,
+        320.15,
+        -9484.9
+      ],
+      "yaw_deg": 353.0,
+      "scale": 0.95
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        778.4,
+        363.58,
+        -9874.6
+      ],
+      "yaw_deg": 144.6,
+      "scale": 0.88
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        1649.0,
+        327.34,
+        -8788.5
+      ],
+      "yaw_deg": 19.5,
+      "scale": 0.89
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        908.7,
+        428.37,
+        -9847.7
+      ],
+      "yaw_deg": 14.2,
+      "scale": 0.87
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        721.5,
+        282.14,
+        -8825.9
+      ],
+      "yaw_deg": 352.1,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        278.9,
+        264.56,
+        -8578.2
+      ],
+      "yaw_deg": 156.7,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        1168.5,
+        350.72,
+        -8205.5
+      ],
+      "yaw_deg": 331.0,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        1520.0,
+        419.16,
+        -8419.9
+      ],
+      "yaw_deg": 324.3,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        101.1,
+        366.64,
+        -8140.7
+      ],
+      "yaw_deg": 175.6,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        1828.5,
+        656.56,
+        -9674.6
+      ],
+      "yaw_deg": 274.7,
+      "scale": 1.15
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        92.4,
+        228.98,
+        -8604.1
+      ],
+      "yaw_deg": 81.9,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        874.6,
+        358.77,
+        -9341.9
+      ],
+      "yaw_deg": 63.2,
+      "scale": 1.09
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        431.9,
+        214.42,
+        -8894.4
+      ],
+      "yaw_deg": 276.6,
+      "scale": 0.9
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_mountain_ibex",
+      "pos_m": [
+        1912.9,
+        371.14,
+        -9241.2
+      ],
+      "yaw_deg": 269.5
+    }
+  ],
+  "world_version": "1.0"
+}

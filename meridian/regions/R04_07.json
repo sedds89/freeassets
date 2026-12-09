@@ -1,0 +1,2122 @@
+{
+  "region_id": "R04_07",
+  "row": 4,
+  "col": 7,
+  "bounds_xz_m": [
+    4000.0,
+    -2000.0,
+    6000.0,
+    0.0
+  ],
+  "center_xz_m": [
+    5000.0,
+    -1000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R04_07_lod1.glb",
+  "terrain_lod0_glb": null,
+  "elevation_and_biome": {
+    "min_y_m": 15.31,
+    "max_y_m": 65.55,
+    "mean_y_m": 39.06,
+    "mean_moisture": 0.341,
+    "urban_fraction": 0.49,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172616
+  },
+  "districts": [],
+  "settlements": [
+    "oakhaven"
+  ],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R04_07_C0_0",
+      "bounds_xz": [
+        4000.0,
+        -2000.0,
+        4500.0,
+        -1500.0
+      ],
+      "seed": 104700
+    },
+    {
+      "chunk_id": "R04_07_C0_1",
+      "bounds_xz": [
+        4500.0,
+        -2000.0,
+        5000.0,
+        -1500.0
+      ],
+      "seed": 104701
+    },
+    {
+      "chunk_id": "R04_07_C0_2",
+      "bounds_xz": [
+        5000.0,
+        -2000.0,
+        5500.0,
+        -1500.0
+      ],
+      "seed": 104702
+    },
+    {
+      "chunk_id": "R04_07_C0_3",
+      "bounds_xz": [
+        5500.0,
+        -2000.0,
+        6000.0,
+        -1500.0
+      ],
+      "seed": 104703
+    },
+    {
+      "chunk_id": "R04_07_C1_0",
+      "bounds_xz": [
+        4000.0,
+        -1500.0,
+        4500.0,
+        -1000.0
+      ],
+      "seed": 104710
+    },
+    {
+      "chunk_id": "R04_07_C1_1",
+      "bounds_xz": [
+        4500.0,
+        -1500.0,
+        5000.0,
+        -1000.0
+      ],
+      "seed": 104711
+    },
+    {
+      "chunk_id": "R04_07_C1_2",
+      "bounds_xz": [
+        5000.0,
+        -1500.0,
+        5500.0,
+        -1000.0
+      ],
+      "seed": 104712
+    },
+    {
+      "chunk_id": "R04_07_C1_3",
+      "bounds_xz": [
+        5500.0,
+        -1500.0,
+        6000.0,
+        -1000.0
+      ],
+      "seed": 104713
+    },
+    {
+      "chunk_id": "R04_07_C2_0",
+      "bounds_xz": [
+        4000.0,
+        -1000.0,
+        4500.0,
+        -500.0
+      ],
+      "seed": 104720
+    },
+    {
+      "chunk_id": "R04_07_C2_1",
+      "bounds_xz": [
+        4500.0,
+        -1000.0,
+        5000.0,
+        -500.0
+      ],
+      "seed": 104721
+    },
+    {
+      "chunk_id": "R04_07_C2_2",
+      "bounds_xz": [
+        5000.0,
+        -1000.0,
+        5500.0,
+        -500.0
+      ],
+      "seed": 104722
+    },
+    {
+      "chunk_id": "R04_07_C2_3",
+      "bounds_xz": [
+        5500.0,
+        -1000.0,
+        6000.0,
+        -500.0
+      ],
+      "seed": 104723
+    },
+    {
+      "chunk_id": "R04_07_C3_0",
+      "bounds_xz": [
+        4000.0,
+        -500.0,
+        4500.0,
+        0.0
+      ],
+      "seed": 104730
+    },
+    {
+      "chunk_id": "R04_07_C3_1",
+      "bounds_xz": [
+        4500.0,
+        -500.0,
+        5000.0,
+        0.0
+      ],
+      "seed": 104731
+    },
+    {
+      "chunk_id": "R04_07_C3_2",
+      "bounds_xz": [
+        5000.0,
+        -500.0,
+        5500.0,
+        0.0
+      ],
+      "seed": 104732
+    },
+    {
+      "chunk_id": "R04_07_C3_3",
+      "bounds_xz": [
+        5500.0,
+        -500.0,
+        6000.0,
+        0.0
+      ],
+      "seed": 104733
+    }
+  ],
+  "populated_objects": [
+    {
+      "uuid": "7dbf7fb7-acf5-5455-bbfb-546caa43a47f",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4858.65,
+        47.99,
+        -1200.0
+      ],
+      "yaw_deg": 307.2,
+      "terrain_slope_deg": 0.0,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950510,
+        "plan_digest": "eff1a174717f47b5",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "400791e4-caaf-5a92-a5c9-6e03c3270ae4",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4725.09,
+        48.01,
+        -1131.38
+      ],
+      "yaw_deg": 309.5,
+      "terrain_slope_deg": 0.0,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950511,
+        "plan_digest": "d454cd16ae181dbf",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "5bdf23da-1b0b-5640-956e-e9ec8021b7f8",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4811.47,
+        47.97,
+        -1330.65
+      ],
+      "yaw_deg": 87.4,
+      "terrain_slope_deg": 0.1,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950512,
+        "plan_digest": "3d88c76a876b9cec",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "11970b97-59dc-50a9-a4cd-779d31ea9fc1",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4894.42,
+        47.82,
+        -1076.85
+      ],
+      "yaw_deg": 271.6,
+      "terrain_slope_deg": 0.1,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950513,
+        "plan_digest": "388199a581566a6c",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "90101bba-e95a-525c-8a12-6ff81800d3e0",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4626.73,
+        48.02,
+        -1230.65
+      ],
+      "yaw_deg": 112.4,
+      "terrain_slope_deg": 0.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950514,
+        "plan_digest": "6ed1703f347a8232",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "238b89ab-e026-5d6a-9f8b-db243572cd23",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4964.13,
+        47.68,
+        -1304.41
+      ],
+      "yaw_deg": 62.1,
+      "terrain_slope_deg": 0.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950515,
+        "plan_digest": "821b7b73aaf1c185",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "a8d39559-ecfa-5a2e-b6de-e8310f277127",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4745.1,
+        47.75,
+        -995.77
+      ],
+      "yaw_deg": 90.1,
+      "terrain_slope_deg": 0.1,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950516,
+        "plan_digest": "32a50e1ce22541ba",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "bcf112c9-169a-5eab-9aa3-4dc25f231187",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4695.3,
+        47.78,
+        -1401.59
+      ],
+      "yaw_deg": 134.2,
+      "terrain_slope_deg": 0.6,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950517,
+        "plan_digest": "98507147c451b10f",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "fbed2c1b-d1e8-503d-8385-19794d1590e7",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        5027.16,
+        47.28,
+        -1117.05
+      ],
+      "yaw_deg": 271.0,
+      "terrain_slope_deg": 0.3,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950518,
+        "plan_digest": "83a1dc00206b8cdb",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "3e6cb959-e97e-541a-a78d-e9486f131618",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4563.68,
+        48.4,
+        -1102.44
+      ],
+      "yaw_deg": 311.0,
+      "terrain_slope_deg": 0.2,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950519,
+        "plan_digest": "49c911295f85e91c",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "e2e34b36-0156-5b74-8ebc-bfea3c3570f0",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4913.91,
+        47.8,
+        -1443.45
+      ],
+      "yaw_deg": 17.7,
+      "terrain_slope_deg": 0.1,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950520,
+        "plan_digest": "51ddce9a612164d4",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "c5cf8283-c605-5d09-80f6-678ed6e5a4a2",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4884.19,
+        47.06,
+        -931.61
+      ],
+      "yaw_deg": 319.0,
+      "terrain_slope_deg": 0.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950521,
+        "plan_digest": "f8076aec777a579c",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "4a620718-3e88-5be5-891c-2c5e5e8fcc96",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4546.26,
+        47.18,
+        -1347.03
+      ],
+      "yaw_deg": 304.9,
+      "terrain_slope_deg": 0.9,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950522,
+        "plan_digest": "0b78c41ffdd20453",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "d5fcab3f-5182-5bb6-840b-4720eb11df39",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        5097.66,
+        46.98,
+        -1265.45
+      ],
+      "yaw_deg": 15.6,
+      "terrain_slope_deg": 0.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950523,
+        "plan_digest": "ccb2b4dc3c0b9b1c",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "217ec7da-0a23-566b-8660-de3a862a8ab4",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4618.36,
+        47.58,
+        -941.6
+      ],
+      "yaw_deg": 353.8,
+      "terrain_slope_deg": 0.3,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950524,
+        "plan_digest": "f2d0174b577067f0",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ce708f08-d9b1-5e24-8269-7085c63f7034",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4758.02,
+        47.37,
+        -1523.85
+      ],
+      "yaw_deg": 243.9,
+      "terrain_slope_deg": 1.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950525,
+        "plan_digest": "af8dd9288160c809",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "36a7bc00-ad3a-5753-bae0-f6261a5dac1f",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        5057.65,
+        46.53,
+        -982.88
+      ],
+      "yaw_deg": 297.2,
+      "terrain_slope_deg": 0.5,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950526,
+        "plan_digest": "c3ccede01cbc420b",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "93e2704e-9480-5594-9663-f601d577e856",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4453.3,
+        47.55,
+        -1185.64
+      ],
+      "yaw_deg": 102.7,
+      "terrain_slope_deg": 0.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950527,
+        "plan_digest": "4f7d39645dd3a168",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "9b6a635d-52d6-5c9f-9eb1-04bbe274f829",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        5052.87,
+        45.8,
+        -1451.67
+      ],
+      "yaw_deg": 82.9,
+      "terrain_slope_deg": 1.1,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950528,
+        "plan_digest": "01249ded33915e26",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "e4e5ec37-5b56-5b9b-9b1f-9215770de474",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4783.1,
+        45.75,
+        -834.11
+      ],
+      "yaw_deg": 44.8,
+      "terrain_slope_deg": 1.0,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950529,
+        "plan_digest": "f87914f4d9f4c29b",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "c758b8fc-8a2a-5cc1-a43b-7400cc7e6361",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4559.36,
+        46.22,
+        -1488.33
+      ],
+      "yaw_deg": 82.1,
+      "terrain_slope_deg": 1.1,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950530,
+        "plan_digest": "8677dd395a7c7b81",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "defcfb6d-d66b-5c50-b10f-36fd4db0dd01",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        5181.18,
+        45.62,
+        -1148.74
+      ],
+      "yaw_deg": 157.5,
+      "terrain_slope_deg": 0.7,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950531,
+        "plan_digest": "819f3509fcd40c7d",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "93977ef6-00e8-5016-8cde-eca6100ff3bd",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4477.05,
+        47.23,
+        -975.26
+      ],
+      "yaw_deg": 102.5,
+      "terrain_slope_deg": 0.7,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950532,
+        "plan_digest": "08b579a65d11a7cd",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "5093c6a3-5dee-5e78-87a6-073eb8fc1b28",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4888.22,
+        47.6,
+        -1592.3
+      ],
+      "yaw_deg": 78.9,
+      "terrain_slope_deg": 0.9,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950533,
+        "plan_digest": "9912f4aa7858cb5c",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "9aa8d42c-66ed-5fce-8a9a-c7620ef6d821",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        5004.15,
+        45.5,
+        -843.79
+      ],
+      "yaw_deg": 270.1,
+      "terrain_slope_deg": 0.7,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950534,
+        "plan_digest": "07bb4e4360bb1043",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "d96c694a-d952-5319-912c-1366ca60832d",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4400.94,
+        45.79,
+        -1327.27
+      ],
+      "yaw_deg": 238.3,
+      "terrain_slope_deg": 1.2,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950535,
+        "plan_digest": "f7a3ca869a07a16c",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "e86c0307-3ec2-5c1f-bd09-772541c9810c",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        5187.61,
+        43.9,
+        -1379.12
+      ],
+      "yaw_deg": 57.0,
+      "terrain_slope_deg": 1.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950536,
+        "plan_digest": "559e3963e565318a",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "b56d8152-a3ac-5d53-bf8a-d7838594df0b",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4632.11,
+        46.31,
+        -798.73
+      ],
+      "yaw_deg": 64.8,
+      "terrain_slope_deg": 1.9,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950537,
+        "plan_digest": "c8d6a6d95138cc5f",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "00b91d7e-d9af-51d7-ad8f-44496d850f4b",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4650.09,
+        45.17,
+        -1616.67
+      ],
+      "yaw_deg": 51.6,
+      "terrain_slope_deg": 1.2,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950538,
+        "plan_digest": "54c40986034b3ea6",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "9cdbf663-eeb9-5dde-a95a-8ddad9898f72",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        5198.81,
+        44.75,
+        -990.44
+      ],
+      "yaw_deg": 55.6,
+      "terrain_slope_deg": 0.8,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950539,
+        "plan_digest": "ce46b55122e57a70",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "086d053c-5ee9-5af8-b859-fe85eb9ca278",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4357.05,
+        49.0,
+        -1083.19
+      ],
+      "yaw_deg": 107.6,
+      "terrain_slope_deg": 0.7,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950540,
+        "plan_digest": "a0ec34d33df7bccd",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "1f44e428-62a7-5d06-a2ba-af7fa4b0125a",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        5051.74,
+        45.69,
+        -1591.6
+      ],
+      "yaw_deg": 138.3,
+      "terrain_slope_deg": 0.8,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950541,
+        "plan_digest": "00e060cb6fcaa40f",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "2fb33c20-0978-5d57-af68-1b06f5770004",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4880.14,
+        47.96,
+        -733.97
+      ],
+      "yaw_deg": 191.1,
+      "terrain_slope_deg": 0.6,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950542,
+        "plan_digest": "c5c264569c4287cc",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "6f5d87bd-ffa0-5532-9508-bcc76cdfa4ac",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4420.4,
+        44.65,
+        -1493.92
+      ],
+      "yaw_deg": 261.9,
+      "terrain_slope_deg": 0.5,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950543,
+        "plan_digest": "29336405f61f6d4a",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "a73577d9-9698-5292-ae96-bd50dc8e5059",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        5285.54,
+        44.97,
+        -1240.28
+      ],
+      "yaw_deg": 158.3,
+      "terrain_slope_deg": 1.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950544,
+        "plan_digest": "af7ae37c16013606",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "8cb094f5-dae8-585d-b9fd-b593f2c95319",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4464.43,
+        45.78,
+        -837.18
+      ],
+      "yaw_deg": 25.0,
+      "terrain_slope_deg": 1.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950545,
+        "plan_digest": "eeddd714990322bd",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "b8f48345-de5a-5619-b832-2e529ef910a9",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4802.39,
+        45.66,
+        -1701.12
+      ],
+      "yaw_deg": 320.0,
+      "terrain_slope_deg": 3.3,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950546,
+        "plan_digest": "460d26b10a6bd631",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "c3231118-d128-5f2c-8bdd-f29e926ffbb5",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        5141.33,
+        43.62,
+        -823.83
+      ],
+      "yaw_deg": 8.4,
+      "terrain_slope_deg": 1.0,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950547,
+        "plan_digest": "d102b003ecae2c8e",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "a21adbed-203e-50ed-8273-5b937f1915ae",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4287.52,
+        46.77,
+        -1247.43
+      ],
+      "yaw_deg": 273.7,
+      "terrain_slope_deg": 0.3,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950548,
+        "plan_digest": "90cf3b44bdfbaea4",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "4ec455b6-e899-5bd9-9071-21376784de76",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        5215.22,
+        42.18,
+        -1515.22
+      ],
+      "yaw_deg": 296.5,
+      "terrain_slope_deg": 1.2,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950549,
+        "plan_digest": "20c574c6030c014c",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "821ca94f-cb8e-55a2-940a-ca160f835276",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4705.59,
+        42.36,
+        -680.64
+      ],
+      "yaw_deg": 161.0,
+      "terrain_slope_deg": 2.5,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950550,
+        "plan_digest": "9a30bf2a49daa890",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "ab7387a4-2653-52ad-a292-534d60376cfe",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4515.34,
+        43.21,
+        -1652.22
+      ],
+      "yaw_deg": 188.3,
+      "terrain_slope_deg": 1.2,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950551,
+        "plan_digest": "ceb683e88daf6f16",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "be2386c5-1e95-5f57-bf1b-b93b66f3226a",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        5321.54,
+        43.53,
+        -1057.14
+      ],
+      "yaw_deg": 304.9,
+      "terrain_slope_deg": 0.9,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950552,
+        "plan_digest": "74354007937d7b9b",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "78e318ea-5e75-55aa-9851-b80e69665767",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4313.31,
+        47.86,
+        -950.15
+      ],
+      "yaw_deg": 269.9,
+      "terrain_slope_deg": 1.6,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950553,
+        "plan_digest": "19575a0975baf6e8",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "1d4acb1d-6bc0-5b20-94b6-d4941067ee51",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4992.27,
+        43.93,
+        -1718.85
+      ],
+      "yaw_deg": 239.0,
+      "terrain_slope_deg": 3.5,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950554,
+        "plan_digest": "4d145cc85f20f708",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "b8c41115-0464-52aa-8373-e42a629180b7",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        5011.03,
+        44.12,
+        -681.82
+      ],
+      "yaw_deg": 269.3,
+      "terrain_slope_deg": 1.2,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950555,
+        "plan_digest": "f8964c8848657bd0",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "e000eb3d-25fc-5142-8795-6e78bf185fcb",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4288.83,
+        45.67,
+        -1442.16
+      ],
+      "yaw_deg": 306.7,
+      "terrain_slope_deg": 3.3,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950556,
+        "plan_digest": "99424e91b154fb4b",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "4833d300-076d-5554-bdd0-44d5d9deb89c",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        5346.27,
+        39.79,
+        -1368.51
+      ],
+      "yaw_deg": 318.5,
+      "terrain_slope_deg": 0.4,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950557,
+        "plan_digest": "d95a5881db9135cb",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "85a5b897-9103-5155-b2bd-1a3133a75a05",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4508.0,
+        42.51,
+        -701.58
+      ],
+      "yaw_deg": 250.2,
+      "terrain_slope_deg": 2.0,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950558,
+        "plan_digest": "ceb3ecdaba76001f",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "8775e9a6-487e-59fe-821e-e39c807c104a",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4677.38,
+        43.18,
+        -1770.56
+      ],
+      "yaw_deg": 249.0,
+      "terrain_slope_deg": 1.3,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950559,
+        "plan_digest": "cf9a43bb6515c3fc",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "0d89a36d-93d3-5ed3-9623-cdaa65b7428d",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        5280.6,
+        41.42,
+        -858.72
+      ],
+      "yaw_deg": 140.3,
+      "terrain_slope_deg": 2.3,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950560,
+        "plan_digest": "1872fcb3935bd9c5",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "05a68341-b8a9-5e4e-99d1-2823815e9e69",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4209.32,
+        45.8,
+        -1126.29
+      ],
+      "yaw_deg": 162.4,
+      "terrain_slope_deg": 0.6,
+      "settlement_id": "oakhaven",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950561,
+        "plan_digest": "c33cf4fe5aab7f2e",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_04_meridian_hospital_ward.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "fa4d61d2-5c5e-5a91-b36f-5ac832a1f010",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        5189.48,
+        42.19,
+        -1657.73
+      ],
+      "yaw_deg": 228.2,
+      "terrain_slope_deg": 2.0,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "bf8dcd1c-5936-5e4a-a7c6-73d61ca1cbea",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4822.21,
+        42.83,
+        -593.7
+      ],
+      "yaw_deg": 56.1,
+      "terrain_slope_deg": 2.1,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "9e480a2e-1d9f-5531-8cc2-461cd3c3f8e8",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4370.11,
+        45.49,
+        -1636.08
+      ],
+      "yaw_deg": 63.8,
+      "terrain_slope_deg": 2.9,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "24c10354-dda0-59cd-b4f3-b07f113def4b",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        5417.14,
+        46.57,
+        -1168.56
+      ],
+      "yaw_deg": 177.5,
+      "terrain_slope_deg": 1.0,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "4b867a56-b0e4-594f-a964-7af08974d20e",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4319.43,
+        42.35,
+        -802.78
+      ],
+      "yaw_deg": 24.6,
+      "terrain_slope_deg": 0.6,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "ee3192fa-4ee8-50ef-b2e4-01551e76bb6d",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4886.8,
+        36.84,
+        -1822.96
+      ],
+      "yaw_deg": 244.0,
+      "terrain_slope_deg": 3.1,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "4e748172-5120-5de1-8bb0-de470d1eaf2a",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        5159.89,
+        40.61,
+        -677.53
+      ],
+      "yaw_deg": 39.3,
+      "terrain_slope_deg": 2.3,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "ffeba2bc-ea83-5f5d-a4eb-0a2e88d18408",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4176.44,
+        46.08,
+        -1343.35
+      ],
+      "yaw_deg": 307.2,
+      "terrain_slope_deg": 2.6,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "c8e92c47-e6fe-50b7-af2d-b2e026e7a746",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        5361.28,
+        38.79,
+        -1518.14
+      ],
+      "yaw_deg": 333.3,
+      "terrain_slope_deg": 2.6,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "c4a97175-42dd-5fc9-833c-3bd72e2e6de2",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        4599.4,
+        36.26,
+        -581.22
+      ],
+      "yaw_deg": 112.9,
+      "terrain_slope_deg": 3.0,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "76c8f816-10af-54da-a863-df4cb2fb7d10",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4527.75,
+        42.61,
+        -1796.57
+      ],
+      "yaw_deg": 289.2,
+      "terrain_slope_deg": 1.9,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "954e4848-e2b0-5896-a917-6e6a106c1907",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        5408.54,
+        38.7,
+        -941.97
+      ],
+      "yaw_deg": 181.4,
+      "terrain_slope_deg": 2.1,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "34ea7505-15c7-51ec-ba25-28a001430a32",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        4172.1,
+        45.83,
+        -977.47
+      ],
+      "yaw_deg": 80.4,
+      "terrain_slope_deg": 0.5,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "f5b078d8-a215-56d8-b97b-c727f9ca3891",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        5115.08,
+        47.56,
+        -1792.77
+      ],
+      "yaw_deg": 225.0,
+      "terrain_slope_deg": 5.1,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "5a983162-c6f3-5e5f-a61c-60ea2bcfe8d7",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        4969.36,
+        34.82,
+        -545.13
+      ],
+      "yaw_deg": 309.0,
+      "terrain_slope_deg": 4.9,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "73731ab9-3bc2-50b3-8c98-7f8304f6f8a7",
+      "category": "buildings",
+      "asset_id": "bld_meridian_hospital",
+      "glb_path": "assets/bld/bld_meridian_hospital.glb",
+      "world_pos_m": [
+        4228.51,
+        39.91,
+        -1571.24
+      ],
+      "yaw_deg": 189.1,
+      "terrain_slope_deg": 2.3,
+      "settlement_id": "oakhaven",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "e443247c-dd15-5cc9-af14-6a3a83b17d41",
+      "category": "infrastructure",
+      "asset_id": "inf_highway_interchange_roundabout",
+      "glb_path": "assets/inf/inf_highway_interchange_roundabout.glb",
+      "world_pos_m": [
+        4800,
+        48.0,
+        -1200
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    }
+  ],
+  "transport_nodes": [
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4005.6,
+        -261.1
+      ],
+      "yaw_deg": 139.8
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4127.8,
+        -405.6
+      ],
+      "yaw_deg": 139.8
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4250.0,
+        -550.0
+      ],
+      "yaw_deg": 139.8
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4372.2,
+        -694.4
+      ],
+      "yaw_deg": 139.8
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4494.4,
+        -838.9
+      ],
+      "yaw_deg": 139.8
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4616.7,
+        -983.3
+      ],
+      "yaw_deg": 139.8
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4738.9,
+        -1127.8
+      ],
+      "yaw_deg": 139.8
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4746.7,
+        -1273.3
+      ],
+      "yaw_deg": -144.0
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4640.0,
+        -1420.0
+      ],
+      "yaw_deg": -144.0
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4533.3,
+        -1566.7
+      ],
+      "yaw_deg": -144.0
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4426.7,
+        -1713.3
+      ],
+      "yaw_deg": -144.0
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        4320.0,
+        -1860.0
+      ],
+      "yaw_deg": -144.0
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        4485.0,
+        -1965.0
+      ],
+      "yaw_deg": 22.4
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        4555.0,
+        -1795.0
+      ],
+      "yaw_deg": 22.4
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        4625.0,
+        -1625.0
+      ],
+      "yaw_deg": 22.4
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        4695.0,
+        -1455.0
+      ],
+      "yaw_deg": 22.4
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        4765.0,
+        -1285.0
+      ],
+      "yaw_deg": 22.4
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        4171.0,
+        -1938.7
+      ],
+      "yaw_deg": 36.9
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        4267.7,
+        -1809.7
+      ],
+      "yaw_deg": 36.9
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        4364.5,
+        -1680.6
+      ],
+      "yaw_deg": 36.9
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        4461.3,
+        -1551.6
+      ],
+      "yaw_deg": 36.9
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        4558.1,
+        -1422.6
+      ],
+      "yaw_deg": 36.9
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        4654.8,
+        -1293.5
+      ],
+      "yaw_deg": 36.9
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        4751.6,
+        -1164.5
+      ],
+      "yaw_deg": 36.9
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        5480.9,
+        42.11,
+        -1465.1
+      ],
+      "yaw_deg": 51.2,
+      "scale": 0.94
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        5458.9,
+        28.28,
+        -134.3
+      ],
+      "yaw_deg": 13.4,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        5644.7,
+        34.22,
+        -1779.6
+      ],
+      "yaw_deg": 104.0,
+      "scale": 0.9
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        5274.1,
+        40.38,
+        -1764.6
+      ],
+      "yaw_deg": 264.8,
+      "scale": 0.89
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        5182.8,
+        32.92,
+        -73.9
+      ],
+      "yaw_deg": 147.8,
+      "scale": 1.04
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        4270.6,
+        39.69,
+        -382.6
+      ],
+      "yaw_deg": 142.0,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        4326.0,
+        27.66,
+        -188.9
+      ],
+      "yaw_deg": 231.9,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        4080.9,
+        45.13,
+        -1037.3
+      ],
+      "yaw_deg": 36.7,
+      "scale": 1.18
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        5099.7,
+        31.82,
+        -517.5
+      ],
+      "yaw_deg": 288.1,
+      "scale": 1.1
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        4836.5,
+        36.04,
+        -1850.5
+      ],
+      "yaw_deg": 197.4,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        4995.2,
+        40.78,
+        -70.4
+      ],
+      "yaw_deg": 53.0,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        4759.7,
+        36.5,
+        -1917.1
+      ],
+      "yaw_deg": 8.6,
+      "scale": 0.95
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        4470.6,
+        44.81,
+        -1750.8
+      ],
+      "yaw_deg": 313.3,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        5574.0,
+        36.46,
+        -1530.2
+      ],
+      "yaw_deg": 0.1,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        4114.6,
+        45.66,
+        -960.9
+      ],
+      "yaw_deg": 230.9,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        4816.7,
+        38.61,
+        -493.0
+      ],
+      "yaw_deg": 100.2,
+      "scale": 1.1
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        4133.6,
+        40.45,
+        -275.2
+      ],
+      "yaw_deg": 206.8,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        5517.8,
+        27.42,
+        -511.5
+      ],
+      "yaw_deg": 224.3,
+      "scale": 1.02
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        5700.2,
+        29.46,
+        -1746.2
+      ],
+      "yaw_deg": 205.2,
+      "scale": 0.86
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        5211.0,
+        30.87,
+        -81.0
+      ],
+      "yaw_deg": 321.3,
+      "scale": 0.88
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        5865.2,
+        19.1,
+        -125.2
+      ],
+      "yaw_deg": 59.4,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        4127.5,
+        48.59,
+        -1330.0
+      ],
+      "yaw_deg": 58.7,
+      "scale": 1.1
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        5466.7,
+        33.44,
+        -373.3
+      ],
+      "yaw_deg": 309.8,
+      "scale": 0.89
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        4746.7,
+        33.85,
+        -340.7
+      ],
+      "yaw_deg": 15.5,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        4587.0,
+        26.52,
+        -298.7
+      ],
+      "yaw_deg": 194.1,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        4840.6,
+        36.98,
+        -376.0
+      ],
+      "yaw_deg": 272.8,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        5446.5,
+        45.67,
+        -1206.7
+      ],
+      "yaw_deg": 77.0,
+      "scale": 0.9
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        4542.5,
+        42.81,
+        -1845.0
+      ],
+      "yaw_deg": 293.8,
+      "scale": 1.11
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_red_stag",
+      "pos_m": [
+        5485.9,
+        42.11,
+        -1460.1
+      ],
+      "yaw_deg": 58.5
+    }
+  ],
+  "world_version": "1.0"
+}

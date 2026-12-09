@@ -1,0 +1,25 @@
+MERIDIAN OPEN WORLD
+
+Meridian is a 20 km x 20 km (400 km^2) original open-world environment and modular glTF 2.0 (.glb) asset library.
+
+CONVENTIONS
+- Format: self-contained glTF 2.0 binary (.glb) with embedded textures
+- Units: metres, Y up
+- PBR Textures: BaseColor (sRGB), Normal, Occlusion/Roughness/Metallic, and material extensions where used (anisotropy, clearcoat, transmission, volume, sheen, emissive strength)
+
+INCLUDED IN THIS REPOSITORY
+- maps/        2048 x 2048 topographic, district/infrastructure, and underground maps
+- regions/     100 2 km x 2 km grid manifests (R00_00 to R09_09)
+- views/       Rendered environment, time-of-day, furnished interior, and fracture previews
+- audio/       14 material impact and modal resonance WAV files
+- Asset index.json, world-manifest.json, fracture-manifest.json, Verification.json
+
+DOWNLOADABLE GLB COLLECTIONS (GitHub Release meridian-v1)
+1. Meridian-Architecture-and-Infrastructure.zip (66 standalone GLBs)
+2. Meridian-Interiors-and-Props.zip (36 standalone GLBs)
+3. Meridian-Characters-Wildlife-Vehicles-and-Foliage.zip (51 standalone GLBs)
+4. Meridian-Showcase-Assemblies.zip (6 regional & underground showcase GLBs)
+5. Meridian-Furnished-Interiors.zip (15 furnished room & hall GLBs + previews)
+6. Meridian-World-Environments-Harbor-and-Valleys.zip (3 regional world GLBs + previews)
+7. Meridian-World-Environments-Preserve-Coast-and-Towns.zip (4 regional world GLBs + previews)
+8. Meridian-Fracture-and-Acoustics.zip (14 fracture & baseline GLBs + 14 WAVs + previews)

@@ -1,0 +1,207 @@
+{
+  "world_name": "Meridian",
+  "area_km2": 400.0,
+  "bounds_m": {
+    "min": [
+      -10000.0,
+      -10000.0
+    ],
+    "max": [
+      10000.0,
+      10000.0
+    ]
+  },
+  "total_standalone_assets": 153,
+  "total_regions": 100,
+  "total_enterable_buildings": 536,
+  "total_instanced_placements": 4895,
+  "regional_environments": [
+    "environments/01_port_meridian_harbor.glb",
+    "environments/02_solis_aurelia_valley.glb",
+    "environments/03_vespera_rural_river.glb",
+    "environments/04_meridian_zoo_savanna.glb",
+    "environments/05_kestrel_coastal_headland.glb",
+    "environments/06_oakhaven_town.glb",
+    "environments/07_port_meridian_residential.glb"
+  ],
+  "assemblies": [
+    {
+      "file": "assemblies/scene_03_underground_karst_vault_metro.glb",
+      "meshes": 351,
+      "materials": 85,
+      "triangles": 344412,
+      "size_bytes": 53567968
+    },
+    {
+      "file": "assemblies/scene_01_port_meridian_downtown_harbor.glb",
+      "meshes": 531,
+      "materials": 115,
+      "triangles": 369140,
+      "size_bytes": 29002404
+    },
+    {
+      "file": "assemblies/scene_02_solis_aurelia_forum_ruins.glb",
+      "meshes": 473,
+      "materials": 54,
+      "triangles": 496522,
+      "size_bytes": 31315012
+    },
+    {
+      "file": "assemblies/scene_04_vespera_rural_rail_viaduct.glb",
+      "meshes": 370,
+      "materials": 70,
+      "triangles": 297084,
+      "size_bytes": 31782904
+    },
+    {
+      "file": "assemblies/scene_05_meridian_zoo_preserve.glb",
+      "meshes": 334,
+      "materials": 63,
+      "triangles": 574808,
+      "size_bytes": 39238600
+    },
+    {
+      "file": "assemblies/scene_06_kestrel_headland_highway.glb",
+      "meshes": 371,
+      "materials": 50,
+      "triangles": 66920,
+      "size_bytes": 9880224
+    }
+  ],
+  "interiors": [
+    {
+      "file": "interiors/interior_01_residence_living.glb",
+      "title": "Detached Residence Living & Dining Room",
+      "prop_count": 15,
+      "meshes": 362,
+      "materials": 260,
+      "triangles": 146404,
+      "size_bytes": 116315180
+    },
+    {
+      "file": "interiors/interior_02_cafe_espresso.glb",
+      "title": "Historic Downtown Espresso Cafe",
+      "prop_count": 15,
+      "meshes": 482,
+      "materials": 139,
+      "triangles": 324280,
+      "size_bytes": 57849128
+    },
+    {
+      "file": "interiors/interior_03_hospital_ward.glb",
+      "title": "Meridian Hospital Acute Care & Diagnostics Suite",
+      "prop_count": 9,
+      "meshes": 198,
+      "materials": 127,
+      "triangles": 296776,
+      "size_bytes": 61240812
+    },
+    {
+      "file": "interiors/interior_04_industrial_workshop.glb",
+      "title": "Harbor Industrial Machine Shop & Logistics Bay",
+      "prop_count": 6,
+      "meshes": 175,
+      "materials": 105,
+      "triangles": 276244,
+      "size_bytes": 61202488
+    },
+    {
+      "file": "interiors/interior_05_ancient_temple_sanctum.glb",
+      "title": "Solis Aurelia Temple Sanctum & Oracle Vault",
+      "prop_count": 5,
+      "meshes": 88,
+      "materials": 45,
+      "triangles": 250438,
+      "size_bytes": 30903000
+    },
+    {
+      "file": "interiors/interior_06_retail_bookshop.glb",
+      "title": "Old Quarter Bookshop & Reading Lounge",
+      "prop_count": 10,
+      "meshes": 382,
+      "materials": 162,
+      "triangles": 70680,
+      "size_bytes": 64387552
+    },
+    {
+      "file": "interiors/interior_07_highrise_apartment.glb",
+      "title": "Skyline High-Rise Apartment Studio",
+      "prop_count": 9,
+      "meshes": 201,
+      "materials": 125,
+      "triangles": 105368,
+      "size_bytes": 81768052
+    },
+    {
+      "file": "interiors/interior_08_civic_museum_hall.glb",
+      "title": "Civic Municipal Archive & Antiquities Exhibition Hall",
+      "prop_count": 7,
+      "meshes": 299,
+      "materials": 69,
+      "triangles": 93914,
+      "size_bytes": 34225708
+    },
+    {
+      "file": "interiors/interior_09_waterfront_villa_salon.glb",
+      "title": "Luxury Waterfront Villa Terrace Salon",
+      "prop_count": 9,
+      "meshes": 301,
+      "materials": 212,
+      "triangles": 121844,
+      "size_bytes": 87575312
+    },
+    {
+      "file": "interiors/interior_10_farmhouse_kitchen.glb",
+      "title": "Bridleford Timber Farmhouse Hearth & Kitchen",
+      "prop_count": 10,
+      "meshes": 176,
+      "materials": 136,
+      "triangles": 278060,
+      "size_bytes": 78994456
+    },
+    {
+      "file": "interiors/interior_11_zoo_vet_clinic.glb",
+      "title": "Meridian Preserve Veterinary Care Clinic",
+      "prop_count": 7,
+      "meshes": 193,
+      "materials": 119,
+      "triangles": 239504,
+      "size_bytes": 59764772
+    },
+    {
+      "file": "interiors/interior_12_grand_central_cafe.glb",
+      "title": "Grand Central Station Concourse & Cafe",
+      "prop_count": 8,
+      "meshes": 281,
+      "materials": 122,
+      "triangles": 494996,
+      "size_bytes": 55196352
+    },
+    {
+      "file": "interiors/room_R03_04_oakhaven.glb",
+      "title": "Oakhaven Regional Townhouse Room",
+      "meshes": 145,
+      "materials": 24,
+      "triangles": 86636,
+      "size_bytes": 27085488
+    },
+    {
+      "file": "interiors/room_R06_04_residential.glb",
+      "title": "Port Meridian Residential Interior",
+      "meshes": 356,
+      "materials": 117,
+      "triangles": 113244,
+      "size_bytes": 74424852
+    },
+    {
+      "file": "interiors/room_R07_04_harbor.glb",
+      "title": "Port Meridian Harbor Quarters",
+      "meshes": 379,
+      "materials": 81,
+      "triangles": 83768,
+      "size_bytes": 48609416
+    }
+  ],
+  "fracture_samples": 14,
+  "audio_clips": 14
+}

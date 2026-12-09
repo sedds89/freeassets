@@ -1,0 +1,1481 @@
+{
+  "region_id": "R04_02",
+  "row": 4,
+  "col": 2,
+  "bounds_xz_m": [
+    -6000.0,
+    -2000.0,
+    -4000.0,
+    0.0
+  ],
+  "center_xz_m": [
+    -5000.0,
+    -1000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R04_02_lod1.glb",
+  "terrain_lod0_glb": "R04_02_lod0.glb",
+  "elevation_and_biome": {
+    "min_y_m": 17.37,
+    "max_y_m": 140.41,
+    "mean_y_m": 43.79,
+    "mean_moisture": 0.357,
+    "urban_fraction": 0.263,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172616
+  },
+  "districts": [],
+  "settlements": [
+    "bridleford"
+  ],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R04_02_C0_0",
+      "bounds_xz": [
+        -6000.0,
+        -2000.0,
+        -5500.0,
+        -1500.0
+      ],
+      "seed": 104200
+    },
+    {
+      "chunk_id": "R04_02_C0_1",
+      "bounds_xz": [
+        -5500.0,
+        -2000.0,
+        -5000.0,
+        -1500.0
+      ],
+      "seed": 104201
+    },
+    {
+      "chunk_id": "R04_02_C0_2",
+      "bounds_xz": [
+        -5000.0,
+        -2000.0,
+        -4500.0,
+        -1500.0
+      ],
+      "seed": 104202
+    },
+    {
+      "chunk_id": "R04_02_C0_3",
+      "bounds_xz": [
+        -4500.0,
+        -2000.0,
+        -4000.0,
+        -1500.0
+      ],
+      "seed": 104203
+    },
+    {
+      "chunk_id": "R04_02_C1_0",
+      "bounds_xz": [
+        -6000.0,
+        -1500.0,
+        -5500.0,
+        -1000.0
+      ],
+      "seed": 104210
+    },
+    {
+      "chunk_id": "R04_02_C1_1",
+      "bounds_xz": [
+        -5500.0,
+        -1500.0,
+        -5000.0,
+        -1000.0
+      ],
+      "seed": 104211
+    },
+    {
+      "chunk_id": "R04_02_C1_2",
+      "bounds_xz": [
+        -5000.0,
+        -1500.0,
+        -4500.0,
+        -1000.0
+      ],
+      "seed": 104212
+    },
+    {
+      "chunk_id": "R04_02_C1_3",
+      "bounds_xz": [
+        -4500.0,
+        -1500.0,
+        -4000.0,
+        -1000.0
+      ],
+      "seed": 104213
+    },
+    {
+      "chunk_id": "R04_02_C2_0",
+      "bounds_xz": [
+        -6000.0,
+        -1000.0,
+        -5500.0,
+        -500.0
+      ],
+      "seed": 104220
+    },
+    {
+      "chunk_id": "R04_02_C2_1",
+      "bounds_xz": [
+        -5500.0,
+        -1000.0,
+        -5000.0,
+        -500.0
+      ],
+      "seed": 104221
+    },
+    {
+      "chunk_id": "R04_02_C2_2",
+      "bounds_xz": [
+        -5000.0,
+        -1000.0,
+        -4500.0,
+        -500.0
+      ],
+      "seed": 104222
+    },
+    {
+      "chunk_id": "R04_02_C2_3",
+      "bounds_xz": [
+        -4500.0,
+        -1000.0,
+        -4000.0,
+        -500.0
+      ],
+      "seed": 104223
+    },
+    {
+      "chunk_id": "R04_02_C3_0",
+      "bounds_xz": [
+        -6000.0,
+        -500.0,
+        -5500.0,
+        0.0
+      ],
+      "seed": 104230
+    },
+    {
+      "chunk_id": "R04_02_C3_1",
+      "bounds_xz": [
+        -5500.0,
+        -500.0,
+        -5000.0,
+        0.0
+      ],
+      "seed": 104231
+    },
+    {
+      "chunk_id": "R04_02_C3_2",
+      "bounds_xz": [
+        -5000.0,
+        -500.0,
+        -4500.0,
+        0.0
+      ],
+      "seed": 104232
+    },
+    {
+      "chunk_id": "R04_02_C3_3",
+      "bounds_xz": [
+        -4500.0,
+        -500.0,
+        -4000.0,
+        0.0
+      ],
+      "seed": 104233
+    }
+  ],
+  "populated_objects": [
+    {
+      "uuid": "d523be39-d5ff-5283-a908-9483d4cf4833",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -5137.0,
+        61.92,
+        -600.0
+      ],
+      "yaw_deg": 198.7,
+      "terrain_slope_deg": 0.1,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950670,
+        "plan_digest": "8896d68f569b1265",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "3c4cec77-a285-5c90-8bc6-6fd096c60073",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -5280.46,
+        61.66,
+        -526.29
+      ],
+      "yaw_deg": 40.0,
+      "terrain_slope_deg": 0.9,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950671,
+        "plan_digest": "54b6e2ac796e475e",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ebc9302c-0aeb-55c0-908a-ce54b1be62c3",
+      "category": "rural",
+      "asset_id": "rur_grain_silo_and_mill",
+      "glb_path": "assets/rur/rur_grain_silo_and_mill.glb",
+      "world_pos_m": [
+        -5187.69,
+        61.47,
+        -740.33
+      ],
+      "yaw_deg": 244.5,
+      "terrain_slope_deg": 1.2,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950672,
+        "plan_digest": "cdb546cde1df10b1",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "d81c0a12-60f9-56f7-92e5-5a8ee27be034",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -5098.58,
+        61.14,
+        -467.72
+      ],
+      "yaw_deg": 140.8,
+      "terrain_slope_deg": 0.7,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950673,
+        "plan_digest": "f568cbdd3a9e9681",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "c082572a-7839-5f84-9a96-735ed73095b7",
+      "category": "rural",
+      "asset_id": "rur_waterwheel_well_sluice",
+      "glb_path": "assets/rur/rur_waterwheel_well_sluice.glb",
+      "world_pos_m": [
+        -5386.11,
+        60.8,
+        -632.92
+      ],
+      "yaw_deg": 242.7,
+      "terrain_slope_deg": 0.6,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950674,
+        "plan_digest": "85e75d845688a83f",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "dd743808-ce0c-5534-ba9b-4ebfa9632958",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -5023.7,
+        60.48,
+        -712.15
+      ],
+      "yaw_deg": 300.4,
+      "terrain_slope_deg": 1.1,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950675,
+        "plan_digest": "30de281a104183b1",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "85ed6726-ea37-53a4-a930-84876a9f8881",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -5258.96,
+        59.25,
+        -380.64
+      ],
+      "yaw_deg": 217.1,
+      "terrain_slope_deg": 1.7,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950676,
+        "plan_digest": "10e4bf55a151ee96",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "bd44d11a-c164-5ad8-bde5-66c8e471156e",
+      "category": "rural",
+      "asset_id": "rur_grain_silo_and_mill",
+      "glb_path": "assets/rur/rur_grain_silo_and_mill.glb",
+      "world_pos_m": [
+        -5312.47,
+        59.44,
+        -816.53
+      ],
+      "yaw_deg": 322.3,
+      "terrain_slope_deg": 2.4,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950677,
+        "plan_digest": "f8809358848c412e",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "a3ecbef7-5304-5f8c-b8fe-fe0321b50184",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -4956.0,
+        59.69,
+        -510.9
+      ],
+      "yaw_deg": 179.1,
+      "terrain_slope_deg": 1.5,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950678,
+        "plan_digest": "38d91fdee91ea886",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "6e402573-314b-5210-82d2-37ed09ae2049",
+      "category": "rural",
+      "asset_id": "rur_waterwheel_well_sluice",
+      "glb_path": "assets/rur/rur_waterwheel_well_sluice.glb",
+      "world_pos_m": [
+        -5453.83,
+        58.13,
+        -495.21
+      ],
+      "yaw_deg": 291.8,
+      "terrain_slope_deg": 2.1,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950679,
+        "plan_digest": "baf58af3d9d96dfa",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "c60a5868-9143-57c4-b3aa-22a5994e7d77",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -5077.64,
+        60.69,
+        -861.49
+      ],
+      "yaw_deg": 337.6,
+      "terrain_slope_deg": 2.5,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950680,
+        "plan_digest": "48120d3daa4a93e9",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "d19f7bc7-3981-5dda-95aa-61ee1bc23a01",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -5109.56,
+        56.4,
+        -311.71
+      ],
+      "yaw_deg": 240.6,
+      "terrain_slope_deg": 2.6,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950681,
+        "plan_digest": "ad02f06a0059ae62",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "58712658-8838-580d-aa4f-aac1f09fef90",
+      "category": "rural",
+      "asset_id": "rur_grain_silo_and_mill",
+      "glb_path": "assets/rur/rur_grain_silo_and_mill.glb",
+      "world_pos_m": [
+        -5472.55,
+        60.59,
+        -757.93
+      ],
+      "yaw_deg": 30.3,
+      "terrain_slope_deg": 1.0,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950682,
+        "plan_digest": "0bbc7683638dc04f",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "cea7cc0d-fa91-5324-9923-95649f1dc6f7",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -4880.28,
+        57.71,
+        -670.3
+      ],
+      "yaw_deg": 235.0,
+      "terrain_slope_deg": 0.7,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950683,
+        "plan_digest": "442d8652f09481ba",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "6c087ad6-a004-53da-a7fe-121757b5f226",
+      "category": "rural",
+      "asset_id": "rur_waterwheel_well_sluice",
+      "glb_path": "assets/rur/rur_waterwheel_well_sluice.glb",
+      "world_pos_m": [
+        -5395.11,
+        54.28,
+        -322.45
+      ],
+      "yaw_deg": 213.4,
+      "terrain_slope_deg": 2.7,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950684,
+        "plan_digest": "007dfa603d49cc85",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "0200428b-754c-5d7c-96a9-e3ea171ce474",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -5245.09,
+        55.31,
+        -947.86
+      ],
+      "yaw_deg": 279.5,
+      "terrain_slope_deg": 1.7,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950685,
+        "plan_digest": "ceb2df09c1232821",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "2f96e9e0-b895-557a-8e43-2d91a27f794b",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -4923.26,
+        54.27,
+        -366.78
+      ],
+      "yaw_deg": 310.6,
+      "terrain_slope_deg": 2.8,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950686,
+        "plan_digest": "aaf064718abaf1ed",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "d2087d2a-3f64-5c49-84dd-51b5acf390f6",
+      "category": "rural",
+      "asset_id": "rur_grain_silo_and_mill",
+      "glb_path": "assets/rur/rur_grain_silo_and_mill.glb",
+      "world_pos_m": [
+        -5572.39,
+        56.42,
+        -584.58
+      ],
+      "yaw_deg": 351.8,
+      "terrain_slope_deg": 3.2,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950687,
+        "plan_digest": "3d84d8e1b50efc59",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ff6955f0-431f-5e07-86d3-c23cc7028428",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -4928.38,
+        61.87,
+        -870.33
+      ],
+      "yaw_deg": 86.7,
+      "terrain_slope_deg": 3.2,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950688,
+        "plan_digest": "e895e8d3e3203725",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "b7c6ba24-b9a8-56df-9a51-6457c0e7d00c",
+      "category": "rural",
+      "asset_id": "rur_waterwheel_well_sluice",
+      "glb_path": "assets/rur/rur_waterwheel_well_sluice.glb",
+      "world_pos_m": [
+        -5218.15,
+        50.41,
+        -206.98
+      ],
+      "yaw_deg": 237.6,
+      "terrain_slope_deg": 3.8,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950689,
+        "plan_digest": "bb47f9f931a11332",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "5a833c1e-0e78-503f-9ffc-8cadeabcd74f",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -5458.48,
+        56.45,
+        -909.7
+      ],
+      "yaw_deg": 69.1,
+      "terrain_slope_deg": 6.0,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950690,
+        "plan_digest": "c8e3091b49c3e1d0",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "7011902c-d345-5307-9b3b-d3ff53be15e7",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -4790.57,
+        52.55,
+        -544.94
+      ],
+      "yaw_deg": 110.6,
+      "terrain_slope_deg": 2.3,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950691,
+        "plan_digest": "06d8899e5b06d83e",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "89a8b5a0-0e6a-54e3-8d8b-59d265932537",
+      "category": "rural",
+      "asset_id": "rur_grain_silo_and_mill",
+      "glb_path": "assets/rur/rur_grain_silo_and_mill.glb",
+      "world_pos_m": [
+        -5546.89,
+        49.93,
+        -358.61
+      ],
+      "yaw_deg": 244.5,
+      "terrain_slope_deg": 3.0,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950692,
+        "plan_digest": "9499158f6a9061a5",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "0c707799-56ae-5e91-9e36-38cb59ce5399",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -5105.24,
+        59.5,
+        -1021.38
+      ],
+      "yaw_deg": 121.5,
+      "terrain_slope_deg": 7.8,
+      "settlement_id": "bridleford",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950693,
+        "plan_digest": "f93cca4edd758a2f",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ba1e614d-d378-5482-a230-81fab755262d",
+      "category": "rural",
+      "asset_id": "rur_waterwheel_well_sluice",
+      "glb_path": "assets/rur/rur_waterwheel_well_sluice.glb",
+      "world_pos_m": [
+        -4980.71,
+        51.8,
+        -217.38
+      ],
+      "yaw_deg": 235.5,
+      "terrain_slope_deg": 2.4,
+      "settlement_id": "bridleford",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "f3f327e9-2b88-501f-8c87-4dca10093c5e",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -5628.64,
+        56.96,
+        -736.71
+      ],
+      "yaw_deg": 256.5,
+      "terrain_slope_deg": 5.9,
+      "settlement_id": "bridleford",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "8a97b015-c69a-5ac1-b837-78456d48b21f",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -4783.66,
+        53.14,
+        -792.4
+      ],
+      "yaw_deg": 119.6,
+      "terrain_slope_deg": 10.0,
+      "settlement_id": "bridleford",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "8df10949-441d-5529-a579-aaddd0f3a0e3",
+      "category": "rural",
+      "asset_id": "rur_grain_silo_and_mill",
+      "glb_path": "assets/rur/rur_grain_silo_and_mill.glb",
+      "world_pos_m": [
+        -5380.34,
+        45.65,
+        -168.99
+      ],
+      "yaw_deg": 30.2,
+      "terrain_slope_deg": 3.9,
+      "settlement_id": "bridleford",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "eb89b87b-f27b-58ed-99b5-f3ea017e48ff",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -5361.02,
+        50.86,
+        -1047.55
+      ],
+      "yaw_deg": 324.6,
+      "terrain_slope_deg": 4.2,
+      "settlement_id": "bridleford",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "0f4920fd-20e0-5d64-994e-f67cb55a4a99",
+      "category": "rural",
+      "asset_id": "rur_waterwheel_well_sluice",
+      "glb_path": "assets/rur/rur_waterwheel_well_sluice.glb",
+      "world_pos_m": [
+        -4771.62,
+        49.7,
+        -374.91
+      ],
+      "yaw_deg": 355.5,
+      "terrain_slope_deg": 2.8,
+      "settlement_id": "bridleford",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "bb69e998-f05f-5142-8a33-7dcfa494b345",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -5675.78,
+        52.63,
+        -474.54
+      ],
+      "yaw_deg": 315.7,
+      "terrain_slope_deg": 2.4,
+      "settlement_id": "bridleford",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "1fb4f95c-d260-5f1d-85c0-1d9ead1a2982",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -4929.6,
+        56.17,
+        -1020.63
+      ],
+      "yaw_deg": 147.3,
+      "terrain_slope_deg": 2.8,
+      "settlement_id": "bridleford",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "e5509a2b-76ca-5c48-8bb0-3098916f242d",
+      "category": "rural",
+      "asset_id": "rur_tractor_and_market",
+      "glb_path": "assets/rur/rur_tractor_and_market.glb",
+      "world_pos_m": [
+        -5178.0,
+        61.96,
+        -586.0
+      ],
+      "yaw_deg": 45.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "acda0b92-740c-56a9-9321-e8c4dfb9af1a",
+      "category": "characters",
+      "asset_id": "char_rural_farmer",
+      "glb_path": "assets/char/char_rural_farmer.glb",
+      "world_pos_m": [
+        -5182.0,
+        61.97,
+        -590.0
+      ],
+      "yaw_deg": 120.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "6c1211ac-5687-5e71-bba3-b9b6f63822ef",
+      "category": "infrastructure",
+      "asset_id": "inf_highway_interchange_roundabout",
+      "glb_path": "assets/inf/inf_highway_interchange_roundabout.glb",
+      "world_pos_m": [
+        -5200,
+        61.99,
+        -600
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "93fa8e8d-0630-5619-8d98-c86ac40c986a",
+      "category": "infrastructure",
+      "asset_id": "inf_mountain_rail_viaduct",
+      "glb_path": "assets/inf/inf_mountain_rail_viaduct.glb",
+      "world_pos_m": [
+        -4175.0,
+        28.06,
+        -820.83
+      ],
+      "yaw_deg": -68.7,
+      "terrain_slope_deg": 13.0
+    }
+  ],
+  "transport_nodes": [
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4040.9,
+        -1604.5
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4177.3,
+        -1486.4
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4313.6,
+        -1368.2
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4450.0,
+        -1250.0
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4586.4,
+        -1131.8
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4722.7,
+        -1013.6
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4859.1,
+        -895.5
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4995.5,
+        -777.3
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -5131.8,
+        -659.1
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -5231.2,
+        -512.5
+      ],
+      "yaw_deg": -19.7
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -5293.8,
+        -337.5
+      ],
+      "yaw_deg": -19.7
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -5356.2,
+        -162.5
+      ],
+      "yaw_deg": -19.7
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4025.0,
+        -879.2
+      ],
+      "yaw_deg": -68.7
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4175.0,
+        -820.8
+      ],
+      "yaw_deg": -68.7
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4325.0,
+        -762.5
+      ],
+      "yaw_deg": -68.7
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4475.0,
+        -704.2
+      ],
+      "yaw_deg": -68.7
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4625.0,
+        -645.8
+      ],
+      "yaw_deg": -68.7
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4775.0,
+        -587.5
+      ],
+      "yaw_deg": -68.7
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4925.0,
+        -529.2
+      ],
+      "yaw_deg": -68.7
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4962.1,
+        -570.7
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4886.2,
+        -712.1
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4810.3,
+        -853.4
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4734.5,
+        -994.8
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4658.6,
+        -1136.2
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4582.8,
+        -1277.6
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4506.9,
+        -1419.0
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4431.0,
+        -1560.3
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4355.2,
+        -1701.7
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4279.3,
+        -1843.1
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4203.4,
+        -1984.5
+      ],
+      "yaw_deg": 151.8
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -4839.2,
+        37.94,
+        -1384.7
+      ],
+      "yaw_deg": 281.4,
+      "scale": 0.96
+    },
+    {
+      "asset_id": "veg_wetland_cattail_reeds",
+      "pos_m": [
+        -5726.0,
+        82.59,
+        -1510.6
+      ],
+      "yaw_deg": 330.8,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -5639.1,
+        55.91,
+        -809.5
+      ],
+      "yaw_deg": 199.8,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -5926.4,
+        34.88,
+        -223.0
+      ],
+      "yaw_deg": 97.4,
+      "scale": 1.06
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -5689.0,
+        49.21,
+        -1124.6
+      ],
+      "yaw_deg": 112.6,
+      "scale": 0.95
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -4127.3,
+        38.68,
+        -613.0
+      ],
+      "yaw_deg": 127.2,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4249.6,
+        46.27,
+        -1837.3
+      ],
+      "yaw_deg": 349.2,
+      "scale": 1.15
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -4380.7,
+        37.37,
+        -112.7
+      ],
+      "yaw_deg": 53.3,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4271.4,
+        34.17,
+        -1936.2
+      ],
+      "yaw_deg": 313.6,
+      "scale": 0.97
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -4957.6,
+        40.97,
+        -1388.4
+      ],
+      "yaw_deg": 8.2,
+      "scale": 1.0
+    },
+    {
+      "asset_id": "veg_wetland_cattail_reeds",
+      "pos_m": [
+        -5416.5,
+        62.79,
+        -1210.1
+      ],
+      "yaw_deg": 78.2,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -5120.8,
+        50.34,
+        -1404.2
+      ],
+      "yaw_deg": 190.0,
+      "scale": 0.96
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -4389.1,
+        47.03,
+        -479.5
+      ],
+      "yaw_deg": 168.0,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -4975.0,
+        32.68,
+        -1878.3
+      ],
+      "yaw_deg": 98.0,
+      "scale": 0.95
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4707.5,
+        45.13,
+        -875.4
+      ],
+      "yaw_deg": 185.0,
+      "scale": 0.89
+    },
+    {
+      "asset_id": "veg_river_willow",
+      "pos_m": [
+        -4501.9,
+        62.73,
+        -396.7
+      ],
+      "yaw_deg": 103.4,
+      "scale": 0.94
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -4686.8,
+        47.39,
+        -1284.2
+      ],
+      "yaw_deg": 48.6,
+      "scale": 0.9
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        -5904.3,
+        64.82,
+        -1623.0
+      ],
+      "yaw_deg": 135.0,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -5666.3,
+        54.45,
+        -558.0
+      ],
+      "yaw_deg": 166.5,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -5880.6,
+        43.93,
+        -304.1
+      ],
+      "yaw_deg": 43.5,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -5227.0,
+        49.77,
+        -1938.3
+      ],
+      "yaw_deg": 32.0,
+      "scale": 0.88
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4272.7,
+        38.36,
+        -648.5
+      ],
+      "yaw_deg": 7.7,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -4655.1,
+        58.1,
+        -507.1
+      ],
+      "yaw_deg": 259.6,
+      "scale": 1.06
+    },
+    {
+      "asset_id": "veg_wetland_cattail_reeds",
+      "pos_m": [
+        -4594.6,
+        66.53,
+        -527.6
+      ],
+      "yaw_deg": 311.7,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4403.3,
+        45.75,
+        -1282.1
+      ],
+      "yaw_deg": 290.0,
+      "scale": 0.99
+    },
+    {
+      "asset_id": "veg_river_willow",
+      "pos_m": [
+        -4452.6,
+        62.06,
+        -485.5
+      ],
+      "yaw_deg": 186.9,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -4139.2,
+        37.97,
+        -607.7
+      ],
+      "yaw_deg": 141.4,
+      "scale": 0.96
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -5345.4,
+        39.27,
+        -66.8
+      ],
+      "yaw_deg": 35.9,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4414.8,
+        41.69,
+        -750.5
+      ],
+      "yaw_deg": 58.4,
+      "scale": 1.0
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_red_stag",
+      "pos_m": [
+        -4834.2,
+        37.94,
+        -1379.7
+      ],
+      "yaw_deg": 129.9
+    }
+  ],
+  "world_version": "1.0"
+}

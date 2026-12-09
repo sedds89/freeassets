@@ -1,0 +1,2172 @@
+{
+  "region_id": "R06_02",
+  "row": 6,
+  "col": 2,
+  "bounds_xz_m": [
+    -6000.0,
+    2000.0,
+    -4000.0,
+    4000.0
+  ],
+  "center_xz_m": [
+    -5000.0,
+    3000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R06_02_lod1.glb",
+  "terrain_lod0_glb": null,
+  "elevation_and_biome": {
+    "min_y_m": 11.75,
+    "max_y_m": 57.36,
+    "mean_y_m": 25.06,
+    "mean_moisture": 0.324,
+    "urban_fraction": 0.562,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172616
+  },
+  "districts": [
+    "entertainment_district",
+    "industrial_district"
+  ],
+  "settlements": [],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R06_02_C0_0",
+      "bounds_xz": [
+        -6000.0,
+        2000.0,
+        -5500.0,
+        2500.0
+      ],
+      "seed": 106200
+    },
+    {
+      "chunk_id": "R06_02_C0_1",
+      "bounds_xz": [
+        -5500.0,
+        2000.0,
+        -5000.0,
+        2500.0
+      ],
+      "seed": 106201
+    },
+    {
+      "chunk_id": "R06_02_C0_2",
+      "bounds_xz": [
+        -5000.0,
+        2000.0,
+        -4500.0,
+        2500.0
+      ],
+      "seed": 106202
+    },
+    {
+      "chunk_id": "R06_02_C0_3",
+      "bounds_xz": [
+        -4500.0,
+        2000.0,
+        -4000.0,
+        2500.0
+      ],
+      "seed": 106203
+    },
+    {
+      "chunk_id": "R06_02_C1_0",
+      "bounds_xz": [
+        -6000.0,
+        2500.0,
+        -5500.0,
+        3000.0
+      ],
+      "seed": 106210
+    },
+    {
+      "chunk_id": "R06_02_C1_1",
+      "bounds_xz": [
+        -5500.0,
+        2500.0,
+        -5000.0,
+        3000.0
+      ],
+      "seed": 106211
+    },
+    {
+      "chunk_id": "R06_02_C1_2",
+      "bounds_xz": [
+        -5000.0,
+        2500.0,
+        -4500.0,
+        3000.0
+      ],
+      "seed": 106212
+    },
+    {
+      "chunk_id": "R06_02_C1_3",
+      "bounds_xz": [
+        -4500.0,
+        2500.0,
+        -4000.0,
+        3000.0
+      ],
+      "seed": 106213
+    },
+    {
+      "chunk_id": "R06_02_C2_0",
+      "bounds_xz": [
+        -6000.0,
+        3000.0,
+        -5500.0,
+        3500.0
+      ],
+      "seed": 106220
+    },
+    {
+      "chunk_id": "R06_02_C2_1",
+      "bounds_xz": [
+        -5500.0,
+        3000.0,
+        -5000.0,
+        3500.0
+      ],
+      "seed": 106221
+    },
+    {
+      "chunk_id": "R06_02_C2_2",
+      "bounds_xz": [
+        -5000.0,
+        3000.0,
+        -4500.0,
+        3500.0
+      ],
+      "seed": 106222
+    },
+    {
+      "chunk_id": "R06_02_C2_3",
+      "bounds_xz": [
+        -4500.0,
+        3000.0,
+        -4000.0,
+        3500.0
+      ],
+      "seed": 106223
+    },
+    {
+      "chunk_id": "R06_02_C3_0",
+      "bounds_xz": [
+        -6000.0,
+        3500.0,
+        -5500.0,
+        4000.0
+      ],
+      "seed": 106230
+    },
+    {
+      "chunk_id": "R06_02_C3_1",
+      "bounds_xz": [
+        -5500.0,
+        3500.0,
+        -5000.0,
+        4000.0
+      ],
+      "seed": 106231
+    },
+    {
+      "chunk_id": "R06_02_C3_2",
+      "bounds_xz": [
+        -5000.0,
+        3500.0,
+        -4500.0,
+        4000.0
+      ],
+      "seed": 106232
+    },
+    {
+      "chunk_id": "R06_02_C3_3",
+      "bounds_xz": [
+        -4500.0,
+        3500.0,
+        -4000.0,
+        4000.0
+      ],
+      "seed": 106233
+    }
+  ],
+  "populated_objects": [
+    {
+      "uuid": "076cf01c-2fee-5c08-bb1c-a4404f8abb32",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -4085.82,
+        10.0,
+        3893.39
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.2,
+      "district_id": "entertainment_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900224,
+        "plan_digest": "16ec4ffdc4ed6f0b",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "bcc0edaf-38c3-599c-9aca-fa2764c65fc3",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4071.82,
+        10.0,
+        3904.39
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "425cd32b-a1b4-531c-aeb7-7982eab35d8a",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -4097.82,
+        10.0,
+        3907.39
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.2
+    },
+    {
+      "uuid": "02b258fe-2f94-5a31-aa72-82e17cd45dff",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -4074.82,
+        10.0,
+        3880.39
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "4384431d-31f9-5544-9ee1-b5a83f6774f8",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -4069.82,
+        10.0,
+        3897.39
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "a6c585db-1778-5342-bb50-59a1734ad459",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -4076.82,
+        10.0,
+        3902.89
+      ],
+      "yaw_deg": 305.5,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "53166ef8-13e2-5123-93fa-1b0be894832e",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5277.75,
+        18.0,
+        2679.72
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.9,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900466,
+        "plan_digest": "da2f676014f48d0f",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "5fa76779-4a46-55ea-a9fa-f86e15d8dac9",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -5263.75,
+        18.0,
+        2690.72
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.9
+    },
+    {
+      "uuid": "53263fc3-6df5-56c1-b42a-8845c11e0014",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -5289.75,
+        18.0,
+        2693.72
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 2.4
+    },
+    {
+      "uuid": "8d59e28d-780c-50e1-a45e-00aafe6fe705",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -5266.75,
+        18.0,
+        2666.72
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.9
+    },
+    {
+      "uuid": "6cf31624-3631-5208-bda3-a0985e9e021b",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -5261.75,
+        18.0,
+        2683.72
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.9
+    },
+    {
+      "uuid": "aad9345e-4a52-5847-a761-2898d52463ad",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -5268.75,
+        18.0,
+        2689.22
+      ],
+      "yaw_deg": 86.9,
+      "terrain_slope_deg": 1.9
+    },
+    {
+      "uuid": "6236ba16-e123-5839-a19e-112bb491237f",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5062.47,
+        18.0,
+        2690.43
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.4,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900467,
+        "plan_digest": "48c6e1284954e084",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "b4d73a56-6a7e-5953-bdae-a8e0fc40dd35",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4827.38,
+        18.0,
+        2691.23
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.5,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900468,
+        "plan_digest": "1bb75087539a48a6",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "11d062c5-3172-518a-b441-03d8d4254b46",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4813.38,
+        18.0,
+        2702.23
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.5
+    },
+    {
+      "uuid": "22ffb02b-1af9-5730-a121-4f4a2f6d0f8c",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4596.17,
+        18.0,
+        2681.14
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 2.4,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900469,
+        "plan_digest": "fd8954f9df1a039c",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "c590640f-c163-59ff-9efa-d36f20380b21",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -4580.17,
+        18.0,
+        2685.14
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 2.4
+    },
+    {
+      "uuid": "2d1ce3aa-4439-50f5-b21e-733b374d9877",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4370.22,
+        18.0,
+        2692.61
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 3.9,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900470,
+        "plan_digest": "a71146d122bbbeba",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "81b4994e-0a4d-504c-bfe9-fee708193dd8",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4356.22,
+        18.0,
+        2703.61
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 3.9
+    },
+    {
+      "uuid": "24429219-b214-5689-826f-2c111a066dc5",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -4361.22,
+        18.0,
+        2702.11
+      ],
+      "yaw_deg": 6.5,
+      "terrain_slope_deg": 3.9
+    },
+    {
+      "uuid": "6534be7e-085f-5d3c-bc28-8b6c61b4c1a6",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4140.57,
+        18.0,
+        2692.9
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.1,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900471,
+        "plan_digest": "94300828992b2881",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "c1d3370b-2a07-571a-9b04-2dec64f6e03d",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -4152.57,
+        18.0,
+        2706.9
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.1
+    },
+    {
+      "uuid": "ea23ffb3-37f4-5981-92f9-28ee422af9e3",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5283.18,
+        18.0,
+        2861.72
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.7,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900473,
+        "plan_digest": "9d3210a7b66bc058",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "d9c8c6c3-5fe6-511a-bc69-546164562cdf",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5060.01,
+        18.0,
+        2856.92
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900474,
+        "plan_digest": "00c8ed7a90520fb5",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "74ce2756-1699-55de-abf9-54f63e2f047b",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -5046.01,
+        18.0,
+        2867.92
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6da02a28-d0e4-5178-bfa4-0674095c4eab",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -5051.01,
+        18.0,
+        2866.42
+      ],
+      "yaw_deg": 7.9,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "a1094055-dd82-5049-90df-8083264425f6",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4831.85,
+        18.0,
+        2854.8
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900475,
+        "plan_digest": "d6b6934fe8f05766",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "4b2f3fe3-8f0a-57b2-8260-f570100e550d",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -4815.85,
+        18.0,
+        2858.8
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "81cd5b7c-3f2a-533c-9b70-085175a536ca",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4603.12,
+        18.0,
+        2859.04
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900476,
+        "plan_digest": "de6966f9d62baa4c",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "4f7cca41-afd8-548e-ac09-45770deff178",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4589.12,
+        18.0,
+        2870.04
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "da0f442f-6f66-56a8-a624-f1bc8ffd885d",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -4615.12,
+        18.0,
+        2873.04
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "a512130b-34ec-51d1-8f34-48d2a0d87b3e",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4371.73,
+        18.0,
+        2857.92
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900477,
+        "plan_digest": "44347dd95c3bd463",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "cd8895e5-b89c-586d-ad24-c379b8394f6b",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4139.06,
+        18.0,
+        2853.76
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900478,
+        "plan_digest": "c7f142a4aac171a8",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "cfee4784-49e4-560d-8300-2cb536fdecc2",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4125.06,
+        18.0,
+        2864.76
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e69c53d1-8a7f-56ee-8078-ea4f8950d387",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -4128.06,
+        18.0,
+        2840.76
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "0a03c8b0-210e-5549-aaa3-b662c1ba290f",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -4123.06,
+        18.0,
+        2857.76
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "45cd9156-fd99-5ed7-8ca4-744f1891b97f",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -4130.06,
+        18.0,
+        2863.26
+      ],
+      "yaw_deg": 87.7,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "878cf851-cbc8-5d74-8710-9b681dac44da",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5289.65,
+        18.0,
+        3021.74
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.2,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900480,
+        "plan_digest": "dd8ac80ba756bc6f",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "55282b9e-0e1d-51f0-9ae6-d65a96da5375",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -5275.65,
+        18.0,
+        3032.74
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.9
+    },
+    {
+      "uuid": "d94e6139-f569-53bc-9d58-a390e34f3e89",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5050.21,
+        18.0,
+        3033.2
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900481,
+        "plan_digest": "6059058f722d57bd",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "c5c90dfa-fe2c-517b-a938-50bac7de36fb",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -5062.21,
+        18.0,
+        3047.2
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "a810dc3b-9020-59eb-958b-090edf602f61",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -5034.21,
+        18.0,
+        3037.2
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "a6904d14-2cde-5511-b547-d7b65fe4e434",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4828.35,
+        18.0,
+        3026.35
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900482,
+        "plan_digest": "6227be1e17336691",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "b03a60f4-90a2-5400-b648-9cba87d1b1bc",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4814.35,
+        18.0,
+        3037.35
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "abe8e446-ac58-5933-9a5c-f2916a367b54",
+      "category": "characters",
+      "asset_id": "char_shopkeeper_barista",
+      "glb_path": "assets/char/char_shopkeeper_barista.glb",
+      "world_pos_m": [
+        -4819.35,
+        18.0,
+        3035.85
+      ],
+      "yaw_deg": 236.9,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "8bc2c843-5951-59a0-9217-5bf720f0d929",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4599.45,
+        18.0,
+        3028.57
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900483,
+        "plan_digest": "73bfc0cb467c33a1",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "c2c38201-6f18-5369-843f-6246c80ab83f",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4377.4,
+        18.0,
+        3030.28
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900484,
+        "plan_digest": "1bc7a599972ce75e",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "33d63288-a95a-56ed-9779-927f9a12ce6c",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4363.4,
+        18.0,
+        3041.28
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "1f6c80a8-0d21-53ca-9acc-61457c3f6959",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -4366.4,
+        18.0,
+        3017.28
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "f5afe9d1-86a4-55aa-a2e0-eb8ce15c5f2a",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -4361.4,
+        18.0,
+        3034.28
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "97704a5c-d366-576a-a61a-a429dac04748",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4145.77,
+        18.0,
+        3036.1
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900485,
+        "plan_digest": "de25ec306c7996aa",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "2e112dc7-779d-5db2-9222-f98255b76fef",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5281.36,
+        18.0,
+        3206.66
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 4.1,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900487,
+        "plan_digest": "31987813cd68d2fa",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "8b572f76-2130-5e7d-be32-afd31dfbe92c",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -5265.36,
+        18.0,
+        3210.66
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.3
+    },
+    {
+      "uuid": "74e3d371-d599-5cf8-86a4-5f5f0593b339",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5050.54,
+        18.0,
+        3202.35
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900488,
+        "plan_digest": "b20c97917348127f",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "adc35266-6aee-54cb-9dab-4c1fc6ca49b1",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -5036.54,
+        18.0,
+        3213.35
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "230a1ae7-9555-5c04-8aad-c7f93b62d304",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4830.29,
+        18.0,
+        3199.97
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900489,
+        "plan_digest": "87f8d92841264ca0",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "29eb9fc7-61c0-53a7-8941-eba3738e492e",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4606.02,
+        18.0,
+        3201.28
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900490,
+        "plan_digest": "d84a52295fb66025",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "cefa8928-6feb-5471-810e-6b1597ea4872",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4592.02,
+        18.0,
+        3212.28
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "548ef20e-963a-5d3d-89ae-84accb59ec52",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -4595.02,
+        18.0,
+        3188.28
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "b7d8d280-b743-57b7-9e51-6713aabcac78",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -4590.02,
+        18.0,
+        3205.28
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "07673cf7-19a8-5c95-adce-dea2954926b7",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -4597.02,
+        18.0,
+        3210.78
+      ],
+      "yaw_deg": 65.1,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6a5d4891-2bde-5d73-83dd-cdcdffbf280f",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4374.08,
+        18.0,
+        3200.09
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900491,
+        "plan_digest": "20607306f5664f13",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "f6925b9d-1c45-5b77-82db-cd7b78803b9c",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -4386.08,
+        18.0,
+        3214.09
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "05714172-eb3d-5452-9f86-62456c81c721",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4145.9,
+        18.0,
+        3207.29
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900492,
+        "plan_digest": "75ad6db29f96a1df",
+        "room_count": 2,
+        "room_ids": [
+          "warehouse_main_floor",
+          "steel_catwalk_mezzanine"
+        ],
+        "realized_glb_path": "interiors/interior_05_industrial_warehouse_workshop.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "be6626b0-7d14-55f9-9a99-9070da068e37",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4131.9,
+        18.0,
+        3218.29
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "a9cab513-ebf1-5d38-ae09-2cbd3a1fa198",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5285.39,
+        18.0,
+        3370.11
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.9,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "d20392cc-3f87-52f6-83d2-271f1d64dd5b",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -5271.39,
+        18.0,
+        3381.11
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.0
+    },
+    {
+      "uuid": "5a5d3493-3833-515e-8807-5056616246ae",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -5276.39,
+        18.0,
+        3379.61
+      ],
+      "yaw_deg": 210.8,
+      "terrain_slope_deg": 1.0
+    },
+    {
+      "uuid": "ddc73587-9eb5-58e7-b056-178f349428b3",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5054.34,
+        18.0,
+        3370.64
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "6851234f-3b3f-553f-991d-41cd7486baac",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4834.65,
+        18.0,
+        3368.28
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "5ce18472-460d-5d0d-add6-1483f8758565",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4820.65,
+        18.0,
+        3379.28
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "0389babe-7613-50b5-badb-9a570bc5558c",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -4846.65,
+        18.0,
+        3382.28
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "50e7fd24-5768-54c1-8d6f-47fd74b87fdd",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -4823.65,
+        18.0,
+        3355.28
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "fc62a330-e279-563b-8b60-94ab77e8068a",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -4818.65,
+        18.0,
+        3372.28
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "fc611cbd-e154-5805-9bb1-f0610765c62d",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4606.14,
+        18.0,
+        3366.93
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "b67a3526-a0b1-53fa-83c2-6ee6c865d437",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4366.11,
+        18.0,
+        3366.95
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "0c3c345a-447b-5b4d-bb00-d9bb223c6ff4",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4352.11,
+        18.0,
+        3377.95
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "45137b85-5a6c-5f98-a0c9-83047a46afa6",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -4357.11,
+        18.0,
+        3376.45
+      ],
+      "yaw_deg": 169.8,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "189fc044-3dad-5d0c-8af3-e4a86c1bb448",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4148.04,
+        18.0,
+        3374.03
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "1e67f7d6-1687-5737-8e15-e2bc044860c9",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -4132.04,
+        18.0,
+        3378.03
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "aa4b214c-b0b9-5ab9-a6b1-068b625a8968",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5284.04,
+        18.0,
+        3549.35
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 3.5,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "d5838820-17a8-5831-841d-cc656a3619dc",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -5296.04,
+        18.0,
+        3563.35
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 3.5
+    },
+    {
+      "uuid": "5e9289f5-ab5e-5e07-bee5-0d4cc15c9f2c",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5059.0,
+        18.0,
+        3550.84
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "44a41ea4-03ed-5ca2-9506-f5879b6d7622",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -5045.0,
+        18.0,
+        3561.84
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "cb1262ad-1b73-5fcd-91c8-3554409ff410",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -5048.0,
+        18.0,
+        3537.84
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "d3ddf64a-5fea-56a7-b277-c50b7e73eaba",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -5043.0,
+        18.0,
+        3554.84
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "466ef488-acb3-5e3b-8f54-714e19ffd972",
+      "category": "characters",
+      "asset_id": "char_shopkeeper_barista",
+      "glb_path": "assets/char/char_shopkeeper_barista.glb",
+      "world_pos_m": [
+        -5050.0,
+        18.0,
+        3560.34
+      ],
+      "yaw_deg": 277.3,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "5afa01d7-b18d-5c1c-93f7-cb75bd309848",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4826.01,
+        18.0,
+        3550.73
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "aed39189-9193-5ca7-86e5-6647fedee3b8",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4605.36,
+        18.0,
+        3540.15
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "c4b9dbb4-044d-573c-92dc-92340c2dbb4e",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4591.36,
+        18.0,
+        3551.15
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "b4db36a4-9c8a-5022-9b36-23f3cbbf6cea",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4367.18,
+        18.0,
+        3535.58
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "f32e48d0-ce52-5d9c-aa25-9149a16b6a01",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -4351.18,
+        18.0,
+        3539.58
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6632b801-ec2a-5a41-8996-25a328cead71",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -4138.81,
+        18.0,
+        3547.33
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "941e767b-14a1-53ff-bca2-c4742f2037c8",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -4124.81,
+        18.0,
+        3558.33
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "9f53d58b-1493-53db-abcc-1c095fc582e7",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -4150.81,
+        18.0,
+        3561.33
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "b9c94589-6ab5-5024-b69f-25d7f3dd54c1",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -4129.81,
+        18.0,
+        3556.83
+      ],
+      "yaw_deg": 356.9,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "62ae1b69-517a-5423-a7e1-275228e04779",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5285.33,
+        18.0,
+        3711.22
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 4.0,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "a6d04aa3-9535-5872-89b2-14696daab575",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -5271.33,
+        18.0,
+        3722.22
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.7
+    },
+    {
+      "uuid": "857c309b-6e0a-55fb-9383-1c3ca5516115",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -5274.33,
+        18.0,
+        3698.22
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.7
+    },
+    {
+      "uuid": "5010a8ce-e0f9-5ab5-b20b-6a6e77533ee0",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -5269.33,
+        18.0,
+        3715.22
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.7
+    },
+    {
+      "uuid": "fffaf26a-5abd-5016-b3af-2bafd6883fe5",
+      "category": "buildings",
+      "asset_id": "bld_industrial_warehouse",
+      "glb_path": "assets/bld/bld_industrial_warehouse.glb",
+      "world_pos_m": [
+        -5050.77,
+        18.0,
+        3709.91
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "industrial_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "e9a7f3be-3990-5d78-b176-ee666436ab39",
+      "category": "infrastructure",
+      "asset_id": "inf_rail_track_switch",
+      "glb_path": "assets/inf/inf_rail_track_switch.glb",
+      "world_pos_m": [
+        -4600.0,
+        18.0,
+        3400.0
+      ],
+      "yaw_deg": 15.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "ee839e21-1a07-5bdf-8aeb-2110312a3778",
+      "category": "vehicles",
+      "asset_id": "veh_freight_flatcar_container",
+      "glb_path": "assets/veh/veh_freight_flatcar_container.glb",
+      "world_pos_m": [
+        -4600.0,
+        18.0,
+        3380.0
+      ],
+      "yaw_deg": 15.0,
+      "terrain_slope_deg": 0.0
+    }
+  ],
+  "transport_nodes": [
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4412.5,
+        3975.0
+      ],
+      "yaw_deg": 140.2
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4287.5,
+        3825.0
+      ],
+      "yaw_deg": 140.2
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4162.5,
+        3675.0
+      ],
+      "yaw_deg": 140.2
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -4037.5,
+        3525.0
+      ],
+      "yaw_deg": 140.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4521.4,
+        3423.2
+      ],
+      "yaw_deg": 73.5
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4364.3,
+        3469.6
+      ],
+      "yaw_deg": 73.5
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4207.1,
+        3516.1
+      ],
+      "yaw_deg": 73.5
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -4050.0,
+        3562.5
+      ],
+      "yaw_deg": 73.5
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -5857.5,
+        28.02,
+        3548.3
+      ],
+      "yaw_deg": 262.3,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        -4234.7,
+        23.58,
+        2485.5
+      ],
+      "yaw_deg": 14.5,
+      "scale": 0.86
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        -4812.1,
+        26.96,
+        2183.6
+      ],
+      "yaw_deg": 97.4,
+      "scale": 1.08
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        -5627.3,
+        23.95,
+        2698.3
+      ],
+      "yaw_deg": 52.6,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -5748.4,
+        20.79,
+        2891.2
+      ],
+      "yaw_deg": 299.2,
+      "scale": 0.91
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4617.2,
+        32.72,
+        2468.7
+      ],
+      "yaw_deg": 331.5,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        -5610.4,
+        46.08,
+        2062.3
+      ],
+      "yaw_deg": 289.1,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        -4638.1,
+        29.93,
+        2175.1
+      ],
+      "yaw_deg": 169.6,
+      "scale": 0.86
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -5716.2,
+        35.32,
+        3602.6
+      ],
+      "yaw_deg": 142.1,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        -5548.4,
+        37.3,
+        3253.1
+      ],
+      "yaw_deg": 140.3,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4562.2,
+        39.22,
+        2424.5
+      ],
+      "yaw_deg": 310.9,
+      "scale": 1.1
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        -5834.5,
+        27.59,
+        3349.8
+      ],
+      "yaw_deg": 257.8,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        -5614.8,
+        41.22,
+        2338.4
+      ],
+      "yaw_deg": 231.4,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        -5639.3,
+        28.82,
+        2653.0
+      ],
+      "yaw_deg": 247.2,
+      "scale": 1.04
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4201.5,
+        32.04,
+        2413.1
+      ],
+      "yaw_deg": 264.6,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4385.3,
+        52.02,
+        2317.9
+      ],
+      "yaw_deg": 29.7,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        -5575.2,
+        43.2,
+        2256.3
+      ],
+      "yaw_deg": 315.4,
+      "scale": 1.09
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        -5030.1,
+        28.4,
+        3935.0
+      ],
+      "yaw_deg": 121.4,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -4090.0,
+        22.05,
+        2425.4
+      ],
+      "yaw_deg": 186.0,
+      "scale": 1.13
+    }
+  ],
+  "population_and_wildlife": [],
+  "world_version": "1.0"
+}

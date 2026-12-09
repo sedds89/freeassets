@@ -1,0 +1,519 @@
+{
+  "region_id": "R08_06",
+  "row": 8,
+  "col": 6,
+  "bounds_xz_m": [
+    2000.0,
+    6000.0,
+    4000.0,
+    8000.0
+  ],
+  "center_xz_m": [
+    3000.0,
+    7000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R08_06_lod1.glb",
+  "terrain_lod0_glb": null,
+  "elevation_and_biome": {
+    "min_y_m": -13.65,
+    "max_y_m": 43.29,
+    "mean_y_m": 6.88,
+    "mean_moisture": 0.336,
+    "urban_fraction": 0.0,
+    "water_fraction": 0.237,
+    "triangles": 4092,
+    "glb_bytes": 172616
+  },
+  "districts": [],
+  "settlements": [],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R08_06_C0_0",
+      "bounds_xz": [
+        2000.0,
+        6000.0,
+        2500.0,
+        6500.0
+      ],
+      "seed": 108600
+    },
+    {
+      "chunk_id": "R08_06_C0_1",
+      "bounds_xz": [
+        2500.0,
+        6000.0,
+        3000.0,
+        6500.0
+      ],
+      "seed": 108601
+    },
+    {
+      "chunk_id": "R08_06_C0_2",
+      "bounds_xz": [
+        3000.0,
+        6000.0,
+        3500.0,
+        6500.0
+      ],
+      "seed": 108602
+    },
+    {
+      "chunk_id": "R08_06_C0_3",
+      "bounds_xz": [
+        3500.0,
+        6000.0,
+        4000.0,
+        6500.0
+      ],
+      "seed": 108603
+    },
+    {
+      "chunk_id": "R08_06_C1_0",
+      "bounds_xz": [
+        2000.0,
+        6500.0,
+        2500.0,
+        7000.0
+      ],
+      "seed": 108610
+    },
+    {
+      "chunk_id": "R08_06_C1_1",
+      "bounds_xz": [
+        2500.0,
+        6500.0,
+        3000.0,
+        7000.0
+      ],
+      "seed": 108611
+    },
+    {
+      "chunk_id": "R08_06_C1_2",
+      "bounds_xz": [
+        3000.0,
+        6500.0,
+        3500.0,
+        7000.0
+      ],
+      "seed": 108612
+    },
+    {
+      "chunk_id": "R08_06_C1_3",
+      "bounds_xz": [
+        3500.0,
+        6500.0,
+        4000.0,
+        7000.0
+      ],
+      "seed": 108613
+    },
+    {
+      "chunk_id": "R08_06_C2_0",
+      "bounds_xz": [
+        2000.0,
+        7000.0,
+        2500.0,
+        7500.0
+      ],
+      "seed": 108620
+    },
+    {
+      "chunk_id": "R08_06_C2_1",
+      "bounds_xz": [
+        2500.0,
+        7000.0,
+        3000.0,
+        7500.0
+      ],
+      "seed": 108621
+    },
+    {
+      "chunk_id": "R08_06_C2_2",
+      "bounds_xz": [
+        3000.0,
+        7000.0,
+        3500.0,
+        7500.0
+      ],
+      "seed": 108622
+    },
+    {
+      "chunk_id": "R08_06_C2_3",
+      "bounds_xz": [
+        3500.0,
+        7000.0,
+        4000.0,
+        7500.0
+      ],
+      "seed": 108623
+    },
+    {
+      "chunk_id": "R08_06_C3_0",
+      "bounds_xz": [
+        2000.0,
+        7500.0,
+        2500.0,
+        8000.0
+      ],
+      "seed": 108630
+    },
+    {
+      "chunk_id": "R08_06_C3_1",
+      "bounds_xz": [
+        2500.0,
+        7500.0,
+        3000.0,
+        8000.0
+      ],
+      "seed": 108631
+    },
+    {
+      "chunk_id": "R08_06_C3_2",
+      "bounds_xz": [
+        3000.0,
+        7500.0,
+        3500.0,
+        8000.0
+      ],
+      "seed": 108632
+    },
+    {
+      "chunk_id": "R08_06_C3_3",
+      "bounds_xz": [
+        3500.0,
+        7500.0,
+        4000.0,
+        8000.0
+      ],
+      "seed": 108633
+    }
+  ],
+  "populated_objects": [],
+  "transport_nodes": [],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        3313.7,
+        29.81,
+        6123.9
+      ],
+      "yaw_deg": 153.5,
+      "scale": 0.87
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        2585.2,
+        2.75,
+        7091.3
+      ],
+      "yaw_deg": 105.4,
+      "scale": 0.89
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        2375.9,
+        6.47,
+        7298.8
+      ],
+      "yaw_deg": 214.6,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        3734.7,
+        5.69,
+        6392.7
+      ],
+      "yaw_deg": 60.8,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        3757.7,
+        13.81,
+        7495.1
+      ],
+      "yaw_deg": 151.9,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        2682.8,
+        6.52,
+        7086.9
+      ],
+      "yaw_deg": 46.6,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        3549.6,
+        9.86,
+        7007.5
+      ],
+      "yaw_deg": 16.2,
+      "scale": 1.18
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        3699.0,
+        8.57,
+        6314.8
+      ],
+      "yaw_deg": 318.7,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        3723.3,
+        1.91,
+        6498.0
+      ],
+      "yaw_deg": 339.3,
+      "scale": 1.0
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        3880.2,
+        2.76,
+        6371.0
+      ],
+      "yaw_deg": 38.5,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        2130.5,
+        7.98,
+        6959.2
+      ],
+      "yaw_deg": 194.1,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        2724.6,
+        8.4,
+        7603.8
+      ],
+      "yaw_deg": 251.5,
+      "scale": 1.18
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        2277.6,
+        1.7,
+        7099.9
+      ],
+      "yaw_deg": 71.5,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        3870.8,
+        8.51,
+        7761.9
+      ],
+      "yaw_deg": 62.0,
+      "scale": 0.97
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        3188.7,
+        21.31,
+        6240.5
+      ],
+      "yaw_deg": 73.1,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        3639.8,
+        6.5,
+        7308.0
+      ],
+      "yaw_deg": 343.0,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        3467.0,
+        5.9,
+        7367.2
+      ],
+      "yaw_deg": 206.2,
+      "scale": 1.04
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        3658.5,
+        5.24,
+        7843.5
+      ],
+      "yaw_deg": 90.4,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        2776.8,
+        13.76,
+        7105.2
+      ],
+      "yaw_deg": 198.1,
+      "scale": 0.97
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        2410.8,
+        5.39,
+        7301.0
+      ],
+      "yaw_deg": 172.1,
+      "scale": 1.15
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        3642.8,
+        13.78,
+        7045.6
+      ],
+      "yaw_deg": 4.6,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        2451.5,
+        9.57,
+        6800.7
+      ],
+      "yaw_deg": 54.8,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        3233.6,
+        5.26,
+        7484.5
+      ],
+      "yaw_deg": 346.4,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        3289.7,
+        22.27,
+        6199.1
+      ],
+      "yaw_deg": 211.8,
+      "scale": 1.15
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        2598.1,
+        4.51,
+        7407.5
+      ],
+      "yaw_deg": 327.3,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        3242.5,
+        7.0,
+        7933.8
+      ],
+      "yaw_deg": 19.7,
+      "scale": 1.08
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        3652.7,
+        7.01,
+        7719.4
+      ],
+      "yaw_deg": 108.9,
+      "scale": 0.87
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        3264.3,
+        14.51,
+        7798.2
+      ],
+      "yaw_deg": 100.2,
+      "scale": 1.04
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        3915.6,
+        16.88,
+        6155.4
+      ],
+      "yaw_deg": 158.9,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_coastal_palm_a",
+      "pos_m": [
+        3831.7,
+        2.92,
+        7711.0
+      ],
+      "yaw_deg": 205.9,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_coastal_palm_b",
+      "pos_m": [
+        3259.3,
+        5.64,
+        6528.6
+      ],
+      "yaw_deg": 276.8,
+      "scale": 0.98
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_red_stag",
+      "pos_m": [
+        3318.7,
+        29.81,
+        6128.9
+      ],
+      "yaw_deg": 272.3
+    }
+  ],
+  "world_version": "1.0"
+}

@@ -1,0 +1,34 @@
+{
+  "collection": "Meridian Open World",
+  "totalModels": 195,
+  "modelsByPack": {
+    "assets": 153,
+    "assemblies": 6,
+    "interiors": 15,
+    "environments": 7,
+    "fracture_samples": 14
+  },
+  "standaloneAssetsByCategory": {
+    "anc": 12,
+    "anim": 8,
+    "bld": 12,
+    "cav": 8,
+    "char": 10,
+    "eco": 6,
+    "inf": 8,
+    "int": 26,
+    "mat": 1,
+    "prop": 9,
+    "ruin": 5,
+    "rur": 6,
+    "urb": 10,
+    "veg": 14,
+    "veh": 13,
+    "zoo": 5
+  },
+  "structuralErrors": 0,
+  "binaryChunkIntegrityPassed": true,
+  "glTFVersion": "2.0",
+  "units": "metres",
+  "upAxis": "Y"
+}

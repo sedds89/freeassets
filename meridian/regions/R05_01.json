@@ -1,0 +1,588 @@
+{
+  "region_id": "R05_01",
+  "row": 5,
+  "col": 1,
+  "bounds_xz_m": [
+    -8000.0,
+    0.0,
+    -6000.0,
+    2000.0
+  ],
+  "center_xz_m": [
+    -7000.0,
+    1000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R05_01_lod1.glb",
+  "terrain_lod0_glb": null,
+  "elevation_and_biome": {
+    "min_y_m": 13.35,
+    "max_y_m": 64.58,
+    "mean_y_m": 33.84,
+    "mean_moisture": 0.32,
+    "urban_fraction": 0.0,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172616
+  },
+  "districts": [],
+  "settlements": [],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R05_01_C0_0",
+      "bounds_xz": [
+        -8000.0,
+        0.0,
+        -7500.0,
+        500.0
+      ],
+      "seed": 105100
+    },
+    {
+      "chunk_id": "R05_01_C0_1",
+      "bounds_xz": [
+        -7500.0,
+        0.0,
+        -7000.0,
+        500.0
+      ],
+      "seed": 105101
+    },
+    {
+      "chunk_id": "R05_01_C0_2",
+      "bounds_xz": [
+        -7000.0,
+        0.0,
+        -6500.0,
+        500.0
+      ],
+      "seed": 105102
+    },
+    {
+      "chunk_id": "R05_01_C0_3",
+      "bounds_xz": [
+        -6500.0,
+        0.0,
+        -6000.0,
+        500.0
+      ],
+      "seed": 105103
+    },
+    {
+      "chunk_id": "R05_01_C1_0",
+      "bounds_xz": [
+        -8000.0,
+        500.0,
+        -7500.0,
+        1000.0
+      ],
+      "seed": 105110
+    },
+    {
+      "chunk_id": "R05_01_C1_1",
+      "bounds_xz": [
+        -7500.0,
+        500.0,
+        -7000.0,
+        1000.0
+      ],
+      "seed": 105111
+    },
+    {
+      "chunk_id": "R05_01_C1_2",
+      "bounds_xz": [
+        -7000.0,
+        500.0,
+        -6500.0,
+        1000.0
+      ],
+      "seed": 105112
+    },
+    {
+      "chunk_id": "R05_01_C1_3",
+      "bounds_xz": [
+        -6500.0,
+        500.0,
+        -6000.0,
+        1000.0
+      ],
+      "seed": 105113
+    },
+    {
+      "chunk_id": "R05_01_C2_0",
+      "bounds_xz": [
+        -8000.0,
+        1000.0,
+        -7500.0,
+        1500.0
+      ],
+      "seed": 105120
+    },
+    {
+      "chunk_id": "R05_01_C2_1",
+      "bounds_xz": [
+        -7500.0,
+        1000.0,
+        -7000.0,
+        1500.0
+      ],
+      "seed": 105121
+    },
+    {
+      "chunk_id": "R05_01_C2_2",
+      "bounds_xz": [
+        -7000.0,
+        1000.0,
+        -6500.0,
+        1500.0
+      ],
+      "seed": 105122
+    },
+    {
+      "chunk_id": "R05_01_C2_3",
+      "bounds_xz": [
+        -6500.0,
+        1000.0,
+        -6000.0,
+        1500.0
+      ],
+      "seed": 105123
+    },
+    {
+      "chunk_id": "R05_01_C3_0",
+      "bounds_xz": [
+        -8000.0,
+        1500.0,
+        -7500.0,
+        2000.0
+      ],
+      "seed": 105130
+    },
+    {
+      "chunk_id": "R05_01_C3_1",
+      "bounds_xz": [
+        -7500.0,
+        1500.0,
+        -7000.0,
+        2000.0
+      ],
+      "seed": 105131
+    },
+    {
+      "chunk_id": "R05_01_C3_2",
+      "bounds_xz": [
+        -7000.0,
+        1500.0,
+        -6500.0,
+        2000.0
+      ],
+      "seed": 105132
+    },
+    {
+      "chunk_id": "R05_01_C3_3",
+      "bounds_xz": [
+        -6500.0,
+        1500.0,
+        -6000.0,
+        2000.0
+      ],
+      "seed": 105133
+    }
+  ],
+  "populated_objects": [],
+  "transport_nodes": [
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -6043.8,
+        1762.5
+      ],
+      "yaw_deg": -19.7
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -6106.2,
+        1937.5
+      ],
+      "yaw_deg": -19.7
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -7706.1,
+        36.4,
+        1486.7
+      ],
+      "yaw_deg": 299.7,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -6151.6,
+        20.73,
+        645.2
+      ],
+      "yaw_deg": 1.1,
+      "scale": 1.15
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -6460.5,
+        33.07,
+        156.6
+      ],
+      "yaw_deg": 311.6,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -6079.2,
+        28.35,
+        1155.0
+      ],
+      "yaw_deg": 347.9,
+      "scale": 1.18
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -7407.0,
+        32.55,
+        487.5
+      ],
+      "yaw_deg": 59.5,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -6585.6,
+        29.44,
+        897.2
+      ],
+      "yaw_deg": 51.5,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -7311.8,
+        33.67,
+        639.9
+      ],
+      "yaw_deg": 72.5,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -7136.2,
+        36.76,
+        845.2
+      ],
+      "yaw_deg": 324.3,
+      "scale": 0.99
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -7479.7,
+        32.81,
+        1057.8
+      ],
+      "yaw_deg": 289.5,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -6252.2,
+        22.76,
+        646.5
+      ],
+      "yaw_deg": 241.8,
+      "scale": 0.97
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -6118.6,
+        25.73,
+        1587.7
+      ],
+      "yaw_deg": 190.0,
+      "scale": 1.02
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -7338.9,
+        23.19,
+        884.7
+      ],
+      "yaw_deg": 200.4,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -7027.9,
+        45.01,
+        479.7
+      ],
+      "yaw_deg": 308.9,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -6863.0,
+        39.61,
+        1185.3
+      ],
+      "yaw_deg": 80.5,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        -6881.9,
+        47.32,
+        1668.1
+      ],
+      "yaw_deg": 328.9,
+      "scale": 1.1
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -6372.2,
+        31.71,
+        704.6
+      ],
+      "yaw_deg": 3.7,
+      "scale": 0.9
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        -6600.2,
+        41.38,
+        1417.4
+      ],
+      "yaw_deg": 339.0,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        -6648.0,
+        32.28,
+        1926.5
+      ],
+      "yaw_deg": 35.3,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -7326.3,
+        34.4,
+        1796.9
+      ],
+      "yaw_deg": 202.1,
+      "scale": 1.12
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -6270.3,
+        41.99,
+        959.9
+      ],
+      "yaw_deg": 142.2,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -7706.4,
+        45.75,
+        339.1
+      ],
+      "yaw_deg": 119.4,
+      "scale": 1.08
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -7175.3,
+        44.28,
+        1194.9
+      ],
+      "yaw_deg": 115.6,
+      "scale": 1.11
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -7131.8,
+        60.98,
+        1042.3
+      ],
+      "yaw_deg": 22.4,
+      "scale": 0.86
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -6887.5,
+        37.5,
+        543.3
+      ],
+      "yaw_deg": 251.7,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -7127.1,
+        25.29,
+        295.1
+      ],
+      "yaw_deg": 147.4,
+      "scale": 0.86
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -7232.3,
+        34.19,
+        1869.8
+      ],
+      "yaw_deg": 192.1,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        -7038.1,
+        17.6,
+        1448.0
+      ],
+      "yaw_deg": 179.9,
+      "scale": 1.08
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -6546.7,
+        33.03,
+        684.2
+      ],
+      "yaw_deg": 266.7,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -7262.0,
+        37.79,
+        1533.1
+      ],
+      "yaw_deg": 297.6,
+      "scale": 0.96
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -6674.5,
+        33.08,
+        916.9
+      ],
+      "yaw_deg": 211.8,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -7415.7,
+        27.77,
+        1912.0
+      ],
+      "yaw_deg": 71.5,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -7828.9,
+        33.64,
+        526.2
+      ],
+      "yaw_deg": 338.5,
+      "scale": 0.86
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -6149.6,
+        21.61,
+        613.2
+      ],
+      "yaw_deg": 75.4,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -6340.3,
+        32.55,
+        1521.7
+      ],
+      "yaw_deg": 234.0,
+      "scale": 0.91
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -7891.3,
+        36.06,
+        571.0
+      ],
+      "yaw_deg": 286.4,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -6458.6,
+        29.27,
+        1887.0
+      ],
+      "yaw_deg": 0.3,
+      "scale": 1.04
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_red_stag",
+      "pos_m": [
+        -7701.1,
+        36.4,
+        1491.7
+      ],
+      "yaw_deg": 155.3
+    }
+  ],
+  "world_version": "1.0"
+}

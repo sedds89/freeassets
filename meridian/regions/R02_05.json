@@ -1,0 +1,1064 @@
+{
+  "region_id": "R02_05",
+  "row": 2,
+  "col": 5,
+  "bounds_xz_m": [
+    0.0,
+    -6000.0,
+    2000.0,
+    -4000.0
+  ],
+  "center_xz_m": [
+    1000.0,
+    -5000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R02_05_lod1.glb",
+  "terrain_lod0_glb": "R02_05_lod0.glb",
+  "elevation_and_biome": {
+    "min_y_m": 65.68,
+    "max_y_m": 514.35,
+    "mean_y_m": 240.78,
+    "mean_moisture": 0.32,
+    "urban_fraction": 0.0,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172612
+  },
+  "districts": [],
+  "settlements": [
+    "kestrel_watch"
+  ],
+  "underground_portals": [
+    "UG03_cindercrest_ironstone_mine"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "R02_05_C0_0",
+      "bounds_xz": [
+        0.0,
+        -6000.0,
+        500.0,
+        -5500.0
+      ],
+      "seed": 102500
+    },
+    {
+      "chunk_id": "R02_05_C0_1",
+      "bounds_xz": [
+        500.0,
+        -6000.0,
+        1000.0,
+        -5500.0
+      ],
+      "seed": 102501
+    },
+    {
+      "chunk_id": "R02_05_C0_2",
+      "bounds_xz": [
+        1000.0,
+        -6000.0,
+        1500.0,
+        -5500.0
+      ],
+      "seed": 102502
+    },
+    {
+      "chunk_id": "R02_05_C0_3",
+      "bounds_xz": [
+        1500.0,
+        -6000.0,
+        2000.0,
+        -5500.0
+      ],
+      "seed": 102503
+    },
+    {
+      "chunk_id": "R02_05_C1_0",
+      "bounds_xz": [
+        0.0,
+        -5500.0,
+        500.0,
+        -5000.0
+      ],
+      "seed": 102510
+    },
+    {
+      "chunk_id": "R02_05_C1_1",
+      "bounds_xz": [
+        500.0,
+        -5500.0,
+        1000.0,
+        -5000.0
+      ],
+      "seed": 102511
+    },
+    {
+      "chunk_id": "R02_05_C1_2",
+      "bounds_xz": [
+        1000.0,
+        -5500.0,
+        1500.0,
+        -5000.0
+      ],
+      "seed": 102512
+    },
+    {
+      "chunk_id": "R02_05_C1_3",
+      "bounds_xz": [
+        1500.0,
+        -5500.0,
+        2000.0,
+        -5000.0
+      ],
+      "seed": 102513
+    },
+    {
+      "chunk_id": "R02_05_C2_0",
+      "bounds_xz": [
+        0.0,
+        -5000.0,
+        500.0,
+        -4500.0
+      ],
+      "seed": 102520
+    },
+    {
+      "chunk_id": "R02_05_C2_1",
+      "bounds_xz": [
+        500.0,
+        -5000.0,
+        1000.0,
+        -4500.0
+      ],
+      "seed": 102521
+    },
+    {
+      "chunk_id": "R02_05_C2_2",
+      "bounds_xz": [
+        1000.0,
+        -5000.0,
+        1500.0,
+        -4500.0
+      ],
+      "seed": 102522
+    },
+    {
+      "chunk_id": "R02_05_C2_3",
+      "bounds_xz": [
+        1500.0,
+        -5000.0,
+        2000.0,
+        -4500.0
+      ],
+      "seed": 102523
+    },
+    {
+      "chunk_id": "R02_05_C3_0",
+      "bounds_xz": [
+        0.0,
+        -4500.0,
+        500.0,
+        -4000.0
+      ],
+      "seed": 102530
+    },
+    {
+      "chunk_id": "R02_05_C3_1",
+      "bounds_xz": [
+        500.0,
+        -4500.0,
+        1000.0,
+        -4000.0
+      ],
+      "seed": 102531
+    },
+    {
+      "chunk_id": "R02_05_C3_2",
+      "bounds_xz": [
+        1000.0,
+        -4500.0,
+        1500.0,
+        -4000.0
+      ],
+      "seed": 102532
+    },
+    {
+      "chunk_id": "R02_05_C3_3",
+      "bounds_xz": [
+        1500.0,
+        -4500.0,
+        2000.0,
+        -4000.0
+      ],
+      "seed": 102533
+    }
+  ],
+  "populated_objects": [
+    {
+      "uuid": "d891bcfe-e743-5907-8453-76610803e660",
+      "category": "ancient",
+      "asset_id": "anc_kestrel_citadel_tower",
+      "glb_path": "assets/anc/anc_kestrel_citadel_tower.glb",
+      "world_pos_m": [
+        1859.7,
+        440.24,
+        -5600.0
+      ],
+      "yaw_deg": 318.6,
+      "terrain_slope_deg": 21.0,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950648,
+        "plan_digest": "c8fd89ecd71e63e0",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "405e3112-b3f3-558a-b551-9659c5d31b6c",
+      "category": "ancient",
+      "asset_id": "anc_aqueduct_arcade",
+      "glb_path": "assets/anc/anc_aqueduct_arcade.glb",
+      "world_pos_m": [
+        1723.75,
+        405.19,
+        -5530.15
+      ],
+      "yaw_deg": 310.5,
+      "terrain_slope_deg": 22.0,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950649,
+        "plan_digest": "64b396374a0ccc4a",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "5de18ef0-04e1-5090-9f16-337d7316cf4d",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        1811.67,
+        486.28,
+        -5732.98
+      ],
+      "yaw_deg": 261.5,
+      "terrain_slope_deg": 16.4,
+      "settlement_id": "kestrel_watch",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "9f923082-294e-5d7c-9f58-0d57a2afffa0",
+      "category": "ancient",
+      "asset_id": "anc_kestrel_citadel_tower",
+      "glb_path": "assets/anc/anc_kestrel_citadel_tower.glb",
+      "world_pos_m": [
+        1896.1,
+        457.04,
+        -5474.65
+      ],
+      "yaw_deg": 172.4,
+      "terrain_slope_deg": 9.4,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950651,
+        "plan_digest": "00259ee951436149",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "28c4b8e4-a755-5b3d-88a3-d39dbb970290",
+      "category": "ancient",
+      "asset_id": "anc_aqueduct_arcade",
+      "glb_path": "assets/anc/anc_aqueduct_arcade.glb",
+      "world_pos_m": [
+        1623.64,
+        419.49,
+        -5631.19
+      ],
+      "yaw_deg": 175.9,
+      "terrain_slope_deg": 14.9,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950652,
+        "plan_digest": "74715b86125ca380",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "fb4694bf-5f5d-5d71-a9d9-982233575cb9",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        1967.06,
+        476.3,
+        -5706.27
+      ],
+      "yaw_deg": 50.2,
+      "terrain_slope_deg": 3.2,
+      "settlement_id": "kestrel_watch",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "1bc78892-a2d6-5e68-8e50-28bb702041a5",
+      "category": "ancient",
+      "asset_id": "anc_kestrel_citadel_tower",
+      "glb_path": "assets/anc/anc_kestrel_citadel_tower.glb",
+      "world_pos_m": [
+        1744.12,
+        433.61,
+        -5392.13
+      ],
+      "yaw_deg": 10.1,
+      "terrain_slope_deg": 12.3,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950654,
+        "plan_digest": "71b4536205d6a1d7",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "65417c05-8603-5dea-b432-154403c1ac34",
+      "category": "ancient",
+      "asset_id": "anc_aqueduct_arcade",
+      "glb_path": "assets/anc/anc_aqueduct_arcade.glb",
+      "world_pos_m": [
+        1693.43,
+        442.56,
+        -5805.19
+      ],
+      "yaw_deg": 76.4,
+      "terrain_slope_deg": 16.2,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950655,
+        "plan_digest": "f36a843473e6caac",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "e8323abc-8ba6-544b-b1c3-74d2efd69a10",
+      "category": "ancient",
+      "asset_id": "anc_kestrel_citadel_tower",
+      "glb_path": "assets/anc/anc_kestrel_citadel_tower.glb",
+      "world_pos_m": [
+        1559.47,
+        389.74,
+        -5500.7
+      ],
+      "yaw_deg": 108.6,
+      "terrain_slope_deg": 31.4,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950657,
+        "plan_digest": "33eb567525f01c58",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "827aa5d7-02b8-55a0-a291-199a0626673c",
+      "category": "ancient",
+      "asset_id": "anc_aqueduct_arcade",
+      "glb_path": "assets/anc/anc_aqueduct_arcade.glb",
+      "world_pos_m": [
+        1915.95,
+        483.82,
+        -5847.79
+      ],
+      "yaw_deg": 293.3,
+      "terrain_slope_deg": 29.4,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950658,
+        "plan_digest": "33adace278397d8f",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "33b72b6d-a011-524d-9b86-01dbb5b08a30",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        1885.7,
+        470.79,
+        -5326.82
+      ],
+      "yaw_deg": 109.6,
+      "terrain_slope_deg": 12.5,
+      "settlement_id": "kestrel_watch",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "8266d86b-e543-5134-a189-ceb0bcba20e3",
+      "category": "ancient",
+      "asset_id": "anc_kestrel_citadel_tower",
+      "glb_path": "assets/anc/anc_kestrel_citadel_tower.glb",
+      "world_pos_m": [
+        1541.73,
+        444.63,
+        -5749.66
+      ],
+      "yaw_deg": 300.2,
+      "terrain_slope_deg": 16.3,
+      "settlement_id": "kestrel_watch",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950660,
+        "plan_digest": "2af2415798649a4a",
+        "room_count": 2,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "e4ac2433-9088-515e-9090-e786da071454",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        1615.11,
+        420.69,
+        -5336.99
+      ],
+      "yaw_deg": 113.6,
+      "terrain_slope_deg": 12.4,
+      "settlement_id": "kestrel_watch",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "53a8cfe4-fa66-5a3b-877e-eb371f2f2830",
+      "category": "ancient",
+      "asset_id": "anc_kestrel_citadel_tower",
+      "glb_path": "assets/anc/anc_kestrel_citadel_tower.glb",
+      "world_pos_m": [
+        1757.27,
+        410.09,
+        -5929.63
+      ],
+      "yaw_deg": 347.9,
+      "terrain_slope_deg": 9.0,
+      "settlement_id": "kestrel_watch",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "e467ffc5-b45f-53ff-b2f6-bd08c26b2f95",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        1447.12,
+        486.15,
+        -5585.39
+      ],
+      "yaw_deg": 28.1,
+      "terrain_slope_deg": 15.4,
+      "settlement_id": "kestrel_watch",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "e70825bf-fc10-5bf8-93f1-eb468f6a0654",
+      "category": "ancient",
+      "asset_id": "anc_aqueduct_arcade",
+      "glb_path": "assets/anc/anc_aqueduct_arcade.glb",
+      "world_pos_m": [
+        1782.8,
+        406.83,
+        -5227.58
+      ],
+      "yaw_deg": 47.8,
+      "terrain_slope_deg": 24.6,
+      "settlement_id": "kestrel_watch",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "37749626-1fc6-5ea7-a73b-aafe82ec54e0",
+      "category": "ruins",
+      "asset_id": "ruin_collapsed_archway",
+      "glb_path": "assets/ruin/ruin_collapsed_archway.glb",
+      "world_pos_m": [
+        1555.06,
+        414.41,
+        -5893.48
+      ],
+      "yaw_deg": 298.6,
+      "terrain_slope_deg": 6.6,
+      "settlement_id": "kestrel_watch",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "17038335-a249-5517-85f3-11d199875f4d",
+      "category": "infrastructure",
+      "asset_id": "inf_highway_interchange_roundabout",
+      "glb_path": "assets/inf/inf_highway_interchange_roundabout.glb",
+      "world_pos_m": [
+        1800,
+        434.52,
+        -5600
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 24.1
+    }
+  ],
+  "transport_nodes": [
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        829.4,
+        -5988.2
+      ],
+      "yaw_deg": 68.2
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        1005.9,
+        -5917.6
+      ],
+      "yaw_deg": 68.2
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        1182.4,
+        -5847.1
+      ],
+      "yaw_deg": 68.2
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        1358.8,
+        -5776.5
+      ],
+      "yaw_deg": 68.2
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        1535.3,
+        -5705.9
+      ],
+      "yaw_deg": 68.2
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        1711.8,
+        -5635.3
+      ],
+      "yaw_deg": 68.2
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        1880.0,
+        -5550.0
+      ],
+      "yaw_deg": 58.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        75.0,
+        -4912.5
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        239.3,
+        -4930.4
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        403.6,
+        -4948.2
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        567.9,
+        -4966.1
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        732.1,
+        -4983.9
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        896.4,
+        -5001.8
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        1060.7,
+        -5019.6
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        1225.0,
+        -5037.5
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        1389.3,
+        -5055.4
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        1553.6,
+        -5073.2
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        1717.9,
+        -5091.1
+      ],
+      "yaw_deg": 96.2
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        1848.4,
+        -5035.5
+      ],
+      "yaw_deg": 36.9
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        1945.2,
+        -4906.5
+      ],
+      "yaw_deg": 36.9
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        1327.6,
+        169.36,
+        -4648.3
+      ],
+      "yaw_deg": 153.9,
+      "scale": 1.08
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        1184.8,
+        127.18,
+        -4408.9
+      ],
+      "yaw_deg": 99.8,
+      "scale": 0.86
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        1246.5,
+        305.18,
+        -5288.7
+      ],
+      "yaw_deg": 1.7,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        469.6,
+        284.06,
+        -5186.6
+      ],
+      "yaw_deg": 6.8,
+      "scale": 1.0
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        221.8,
+        102.52,
+        -4454.2
+      ],
+      "yaw_deg": 21.2,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        1318.2,
+        138.14,
+        -4391.8
+      ],
+      "yaw_deg": 246.8,
+      "scale": 1.1
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        831.1,
+        310.4,
+        -5820.9
+      ],
+      "yaw_deg": 328.0,
+      "scale": 0.86
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        170.0,
+        98.0,
+        -4566.1
+      ],
+      "yaw_deg": 284.9,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        893.8,
+        171.16,
+        -4721.9
+      ],
+      "yaw_deg": 271.6,
+      "scale": 0.87
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        563.1,
+        225.57,
+        -5020.5
+      ],
+      "yaw_deg": 309.6,
+      "scale": 1.08
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        1625.6,
+        236.67,
+        -4899.5
+      ],
+      "yaw_deg": 153.4,
+      "scale": 0.96
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        664.1,
+        107.06,
+        -4211.6
+      ],
+      "yaw_deg": 137.3,
+      "scale": 1.06
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        62.6,
+        128.32,
+        -4324.0
+      ],
+      "yaw_deg": 286.2,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        1748.9,
+        304.17,
+        -5032.4
+      ],
+      "yaw_deg": 126.3,
+      "scale": 0.88
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        327.6,
+        259.13,
+        -5316.0
+      ],
+      "yaw_deg": 246.9,
+      "scale": 1.05
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        1112.7,
+        134.76,
+        -4422.2
+      ],
+      "yaw_deg": 18.0,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        1475.6,
+        373.31,
+        -5238.4
+      ],
+      "yaw_deg": 290.8,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        1551.9,
+        131.08,
+        -4344.4
+      ],
+      "yaw_deg": 6.4,
+      "scale": 1.07
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        1520.1,
+        126.2,
+        -4337.2
+      ],
+      "yaw_deg": 318.7,
+      "scale": 1.16
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        540.3,
+        134.96,
+        -4577.4
+      ],
+      "yaw_deg": 139.5,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_oak_young_b",
+      "pos_m": [
+        1367.8,
+        102.68,
+        -4101.2
+      ],
+      "yaw_deg": 253.1,
+      "scale": 0.99
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        541.9,
+        120.33,
+        -4091.7
+      ],
+      "yaw_deg": 289.4,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_alpine_pine_b",
+      "pos_m": [
+        1351.4,
+        461.14,
+        -5818.0
+      ],
+      "yaw_deg": 55.2,
+      "scale": 1.03
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        1288.0,
+        178.31,
+        -4779.9
+      ],
+      "yaw_deg": 238.1,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        466.1,
+        334.54,
+        -5386.6
+      ],
+      "yaw_deg": 239.1,
+      "scale": 0.95
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        972.9,
+        128.62,
+        -4205.0
+      ],
+      "yaw_deg": 252.9,
+      "scale": 0.88
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        332.8,
+        235.36,
+        -5268.2
+      ],
+      "yaw_deg": 329.1,
+      "scale": 0.99
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        703.7,
+        299.82,
+        -5679.8
+      ],
+      "yaw_deg": 12.6,
+      "scale": 1.04
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        1432.6,
+        234.38,
+        -4728.9
+      ],
+      "yaw_deg": 209.0,
+      "scale": 1.0
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        1858.0,
+        404.34,
+        -5204.7
+      ],
+      "yaw_deg": 98.6,
+      "scale": 1.08
+    },
+    {
+      "asset_id": "veg_beech_autumn",
+      "pos_m": [
+        402.7,
+        121.29,
+        -4235.4
+      ],
+      "yaw_deg": 321.6,
+      "scale": 0.91
+    },
+    {
+      "asset_id": "veg_forest_fern_and_moss_rock",
+      "pos_m": [
+        1389.2,
+        249.69,
+        -4887.3
+      ],
+      "yaw_deg": 17.9,
+      "scale": 0.91
+    },
+    {
+      "asset_id": "veg_alpine_conifer_a",
+      "pos_m": [
+        1705.5,
+        428.53,
+        -5352.3
+      ],
+      "yaw_deg": 59.0,
+      "scale": 1.03
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_red_stag",
+      "pos_m": [
+        1332.6,
+        169.36,
+        -4643.3
+      ],
+      "yaw_deg": 169.7
+    }
+  ],
+  "world_version": "1.0"
+}

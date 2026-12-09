@@ -1,0 +1,7070 @@
+{
+  "region_id": "R06_04",
+  "row": 6,
+  "col": 4,
+  "bounds_xz_m": [
+    -2000.0,
+    2000.0,
+    0.0,
+    4000.0
+  ],
+  "center_xz_m": [
+    -1000.0,
+    3000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R06_04_lod1.glb",
+  "terrain_lod0_glb": "R06_04_lod0.glb",
+  "elevation_and_biome": {
+    "min_y_m": 16.89,
+    "max_y_m": 44.94,
+    "mean_y_m": 25.88,
+    "mean_moisture": 0.589,
+    "urban_fraction": 0.98,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172616
+  },
+  "districts": [
+    "financial_district",
+    "downtown_commercial",
+    "historic_downtown",
+    "municipal_district",
+    "shopping_district",
+    "residential_neighborhoods",
+    "public_parks"
+  ],
+  "settlements": [],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R06_04_C0_0",
+      "bounds_xz": [
+        -2000.0,
+        2000.0,
+        -1500.0,
+        2500.0
+      ],
+      "seed": 106400
+    },
+    {
+      "chunk_id": "R06_04_C0_1",
+      "bounds_xz": [
+        -1500.0,
+        2000.0,
+        -1000.0,
+        2500.0
+      ],
+      "seed": 106401
+    },
+    {
+      "chunk_id": "R06_04_C0_2",
+      "bounds_xz": [
+        -1000.0,
+        2000.0,
+        -500.0,
+        2500.0
+      ],
+      "seed": 106402
+    },
+    {
+      "chunk_id": "R06_04_C0_3",
+      "bounds_xz": [
+        -500.0,
+        2000.0,
+        0.0,
+        2500.0
+      ],
+      "seed": 106403
+    },
+    {
+      "chunk_id": "R06_04_C1_0",
+      "bounds_xz": [
+        -2000.0,
+        2500.0,
+        -1500.0,
+        3000.0
+      ],
+      "seed": 106410
+    },
+    {
+      "chunk_id": "R06_04_C1_1",
+      "bounds_xz": [
+        -1500.0,
+        2500.0,
+        -1000.0,
+        3000.0
+      ],
+      "seed": 106411
+    },
+    {
+      "chunk_id": "R06_04_C1_2",
+      "bounds_xz": [
+        -1000.0,
+        2500.0,
+        -500.0,
+        3000.0
+      ],
+      "seed": 106412
+    },
+    {
+      "chunk_id": "R06_04_C1_3",
+      "bounds_xz": [
+        -500.0,
+        2500.0,
+        0.0,
+        3000.0
+      ],
+      "seed": 106413
+    },
+    {
+      "chunk_id": "R06_04_C2_0",
+      "bounds_xz": [
+        -2000.0,
+        3000.0,
+        -1500.0,
+        3500.0
+      ],
+      "seed": 106420
+    },
+    {
+      "chunk_id": "R06_04_C2_1",
+      "bounds_xz": [
+        -1500.0,
+        3000.0,
+        -1000.0,
+        3500.0
+      ],
+      "seed": 106421
+    },
+    {
+      "chunk_id": "R06_04_C2_2",
+      "bounds_xz": [
+        -1000.0,
+        3000.0,
+        -500.0,
+        3500.0
+      ],
+      "seed": 106422
+    },
+    {
+      "chunk_id": "R06_04_C2_3",
+      "bounds_xz": [
+        -500.0,
+        3000.0,
+        0.0,
+        3500.0
+      ],
+      "seed": 106423
+    },
+    {
+      "chunk_id": "R06_04_C3_0",
+      "bounds_xz": [
+        -2000.0,
+        3500.0,
+        -1500.0,
+        4000.0
+      ],
+      "seed": 106430
+    },
+    {
+      "chunk_id": "R06_04_C3_1",
+      "bounds_xz": [
+        -1500.0,
+        3500.0,
+        -1000.0,
+        4000.0
+      ],
+      "seed": 106431
+    },
+    {
+      "chunk_id": "R06_04_C3_2",
+      "bounds_xz": [
+        -1000.0,
+        3500.0,
+        -500.0,
+        4000.0
+      ],
+      "seed": 106432
+    },
+    {
+      "chunk_id": "R06_04_C3_3",
+      "bounds_xz": [
+        -500.0,
+        3500.0,
+        0.0,
+        4000.0
+      ],
+      "seed": 106433
+    }
+  ],
+  "populated_objects": [
+    {
+      "uuid": "e4761fe3-49cb-5748-8179-9f1eb37bd01b",
+      "category": "buildings",
+      "asset_id": "bld_financial_tower",
+      "glb_path": "assets/bld/bld_financial_tower.glb",
+      "world_pos_m": [
+        -1995.35,
+        16.0,
+        3701.21
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "financial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900041,
+        "plan_digest": "a0818d42fba42f4b",
+        "room_count": 3,
+        "room_ids": [
+          "lobby_atrium",
+          "mezzanine_gallery",
+          "executive_floors"
+        ],
+        "realized_glb_path": "interiors/interior_03_financial_office_suite.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "1bfb7440-646e-5c44-b6dd-306e185e2f7f",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1979.35,
+        16.0,
+        3705.21
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "07b5da6f-e996-5319-86a1-c9a7d59af9ce",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1768.79,
+        16.0,
+        3696.32
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "financial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900042,
+        "plan_digest": "e98280f51bfbec41",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ac87202c-4f83-59d6-ac0b-5e6f2a56a8e4",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1754.79,
+        16.0,
+        3707.32
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "2cdef24e-a4dc-586b-a1ba-c5beb86dc782",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -1759.79,
+        16.0,
+        3705.82
+      ],
+      "yaw_deg": 84.4,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "53861346-53c7-598f-b92b-2cff1b8d8a55",
+      "category": "buildings",
+      "asset_id": "bld_highrise_apartment",
+      "glb_path": "assets/bld/bld_highrise_apartment.glb",
+      "world_pos_m": [
+        -1548.21,
+        16.0,
+        3693.81
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "financial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900043,
+        "plan_digest": "148cbbad604e4793",
+        "room_count": 3,
+        "room_ids": [
+          "apartment_lobby",
+          "residential_floors_1_6",
+          "penthouse_suite"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "1af3756a-1bff-506e-ba0c-83a014804980",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1560.21,
+        16.0,
+        3707.81
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "9c2867d5-1d08-5577-8f92-ae8a61c96305",
+      "category": "buildings",
+      "asset_id": "bld_financial_tower",
+      "glb_path": "assets/bld/bld_financial_tower.glb",
+      "world_pos_m": [
+        -1312.7,
+        16.0,
+        3693.77
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.9,
+      "district_id": "financial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900044,
+        "plan_digest": "766b4112cbb0cb33",
+        "room_count": 3,
+        "room_ids": [
+          "lobby_atrium",
+          "mezzanine_gallery",
+          "executive_floors"
+        ],
+        "realized_glb_path": "interiors/interior_03_financial_office_suite.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "889c6a5c-e98d-5d40-917d-724fd8c00a1b",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1298.7,
+        16.0,
+        3704.77
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.9
+    },
+    {
+      "uuid": "e6e461fb-39be-58b1-89eb-c057925759de",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1301.7,
+        16.0,
+        3680.77
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.9
+    },
+    {
+      "uuid": "6863a93c-9fe5-549f-b96d-1c642f297169",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1296.7,
+        16.0,
+        3697.77
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.9
+    },
+    {
+      "uuid": "8587cc29-3828-5121-8e7e-447231a10e49",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1994.2,
+        16.0,
+        3905.96
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "financial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900048,
+        "plan_digest": "d1994e9742b5eed3",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "c177dda2-664b-563b-bafd-ceaacf21d954",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1980.2,
+        16.0,
+        3916.96
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "2bc8f148-dcee-5fba-9122-c456efaab122",
+      "category": "buildings",
+      "asset_id": "bld_highrise_apartment",
+      "glb_path": "assets/bld/bld_highrise_apartment.glb",
+      "world_pos_m": [
+        -1769.83,
+        16.0,
+        3894.71
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "financial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900049,
+        "plan_digest": "752212c8af948592",
+        "room_count": 3,
+        "room_ids": [
+          "apartment_lobby",
+          "residential_floors_1_6",
+          "penthouse_suite"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "4570bee9-1902-55dd-8ba5-09e32a77cca2",
+      "category": "buildings",
+      "asset_id": "bld_financial_tower",
+      "glb_path": "assets/bld/bld_financial_tower.glb",
+      "world_pos_m": [
+        -1539.3,
+        16.0,
+        3901.73
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "financial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900050,
+        "plan_digest": "084335d31b91c04d",
+        "room_count": 3,
+        "room_ids": [
+          "lobby_atrium",
+          "mezzanine_gallery",
+          "executive_floors"
+        ],
+        "realized_glb_path": "interiors/interior_03_financial_office_suite.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "1dcd3e66-0a58-540f-a316-db909e83aed3",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1525.3,
+        16.0,
+        3912.73
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "00ea436b-0629-5219-a3ce-66bfe194bce0",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1528.3,
+        16.0,
+        3888.73
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6c280853-a7b3-5887-9196-964863b70d3c",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1523.3,
+        16.0,
+        3905.73
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "b412fdc0-d0c4-536e-b0a6-b2f3c9fb30c3",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -1530.3,
+        16.0,
+        3911.23
+      ],
+      "yaw_deg": 240.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "bf99d2e7-b3e0-5a17-882f-50cc2f266ae9",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1316.87,
+        16.0,
+        3903.12
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "financial_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900051,
+        "plan_digest": "26fd7918aa42f781",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "25ca83ba-05fb-5b4d-ab8d-4aa10f2c9356",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -933.76,
+        18.0,
+        3677.64
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.8,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900073,
+        "plan_digest": "6a229ee345151e8d",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "854339a3-1358-5324-bedd-96bc07a0b974",
+      "category": "buildings",
+      "asset_id": "bld_grand_central_station",
+      "glb_path": "assets/bld/bld_grand_central_station.glb",
+      "world_pos_m": [
+        -761.74,
+        18.0,
+        3689.77
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.2,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900074,
+        "plan_digest": "dfd67dba4b8ef7ed",
+        "room_count": 2,
+        "room_ids": [
+          "ticket_concourse_hall",
+          "vaulted_train_shed"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "921ee9a1-cd0c-5b29-b073-1230ee644b6e",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -747.74,
+        18.0,
+        3700.77
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.2
+    },
+    {
+      "uuid": "4acf435b-8f84-594b-822a-d60db17f95cf",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -587.09,
+        18.0,
+        3682.75
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.1,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900075,
+        "plan_digest": "1ac86959e73a3604",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "9df66ef0-66fb-534c-9d5a-2b23bb06ee25",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -571.09,
+        18.0,
+        3686.75
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.1
+    },
+    {
+      "uuid": "372714f2-de93-593e-b39d-675ae263419d",
+      "category": "buildings",
+      "asset_id": "bld_financial_tower",
+      "glb_path": "assets/bld/bld_financial_tower.glb",
+      "world_pos_m": [
+        -408.57,
+        18.0,
+        3690.05
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.6,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900076,
+        "plan_digest": "776611b60be3c66b",
+        "room_count": 3,
+        "room_ids": [
+          "lobby_atrium",
+          "mezzanine_gallery",
+          "executive_floors"
+        ],
+        "realized_glb_path": "interiors/interior_03_financial_office_suite.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "30cc8fc0-70ab-5bb3-99f8-7279bb249bca",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -394.57,
+        18.0,
+        3701.05
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.5
+    },
+    {
+      "uuid": "641f57af-acde-528b-a176-386fa640dc4e",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -399.57,
+        18.0,
+        3699.55
+      ],
+      "yaw_deg": 272.1,
+      "terrain_slope_deg": 0.5
+    },
+    {
+      "uuid": "1b324524-9f86-59fb-a719-b1fdf600f155",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -245.11,
+        18.0,
+        3678.71
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900077,
+        "plan_digest": "51a0de42597e8186",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "a3d8b32d-ec5e-5e5a-b048-d13c23f807a0",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -257.11,
+        18.0,
+        3692.71
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "a3abb365-b976-5baa-839e-ef7f08926615",
+      "category": "buildings",
+      "asset_id": "bld_grand_central_station",
+      "glb_path": "assets/bld/bld_grand_central_station.glb",
+      "world_pos_m": [
+        -55.43,
+        18.0,
+        3685.34
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.4,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900078,
+        "plan_digest": "c37b37c83b88951a",
+        "room_count": 2,
+        "room_ids": [
+          "ticket_concourse_hall",
+          "vaulted_train_shed"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "44ee0486-2424-5ac1-a4b7-263948de3768",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -41.43,
+        18.0,
+        3696.34
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "d35f54f7-b162-5b71-a34c-75ad57fa533d",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -44.43,
+        18.0,
+        3672.34
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "0de854f3-2fda-5e91-91e7-56cd3b14d494",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -39.43,
+        18.0,
+        3689.34
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "b8cbfeaf-7d55-5924-8fed-0c4648f65193",
+      "category": "buildings",
+      "asset_id": "bld_financial_tower",
+      "glb_path": "assets/bld/bld_financial_tower.glb",
+      "world_pos_m": [
+        -1106.62,
+        18.0,
+        3846.99
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.6,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900080,
+        "plan_digest": "e060e02843dcb7d5",
+        "room_count": 3,
+        "room_ids": [
+          "lobby_atrium",
+          "mezzanine_gallery",
+          "executive_floors"
+        ],
+        "realized_glb_path": "interiors/interior_03_financial_office_suite.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "00c008d6-9c4c-520b-be5f-2cdda420a9d6",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1092.62,
+        18.0,
+        3857.99
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "65cc499c-d062-5f37-8972-acb101f819c7",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -1097.62,
+        18.0,
+        3856.49
+      ],
+      "yaw_deg": 323.6,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "aae0be0a-474f-56ee-bbe1-42e4ca668734",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -939.23,
+        18.0,
+        3843.4
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.6,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900081,
+        "plan_digest": "fe0ca84cd345e45c",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "e92e4876-3243-5ec6-9bad-146066a517f7",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -923.23,
+        18.0,
+        3847.4
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "2a08e4e4-9892-5259-97d9-3c7b34b8d0b7",
+      "category": "buildings",
+      "asset_id": "bld_grand_central_station",
+      "glb_path": "assets/bld/bld_grand_central_station.glb",
+      "world_pos_m": [
+        -755.28,
+        18.0,
+        3848.27
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.6,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900082,
+        "plan_digest": "5d1c6d5a49fc8133",
+        "room_count": 2,
+        "room_ids": [
+          "ticket_concourse_hall",
+          "vaulted_train_shed"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "de747c1f-bfbf-55ee-9860-5e62f383cc56",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -741.28,
+        18.0,
+        3859.27
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "53b196b4-4dd1-5102-bc48-b2fa4dce2201",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -767.28,
+        18.0,
+        3862.27
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "97c03982-e62a-5a19-a04a-f80e5b74c92d",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -581.66,
+        18.0,
+        3845.77
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.6,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900083,
+        "plan_digest": "764455bb54501adb",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "d6243cd0-ab6b-5f9d-924a-80d1160b859e",
+      "category": "buildings",
+      "asset_id": "bld_financial_tower",
+      "glb_path": "assets/bld/bld_financial_tower.glb",
+      "world_pos_m": [
+        -409.06,
+        18.0,
+        3844.44
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.6,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900084,
+        "plan_digest": "200be5496fae1ee6",
+        "room_count": 3,
+        "room_ids": [
+          "lobby_atrium",
+          "mezzanine_gallery",
+          "executive_floors"
+        ],
+        "realized_glb_path": "interiors/interior_03_financial_office_suite.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "62b64187-3ffb-51e7-b394-01cc63b75c0f",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -395.06,
+        18.0,
+        3855.44
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.5
+    },
+    {
+      "uuid": "4e4c8856-e29a-50c7-a7b7-3710f4207607",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -398.06,
+        18.0,
+        3831.44
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "e8d8501e-fb50-51b5-abea-088a8d0910e0",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -393.06,
+        18.0,
+        3848.44
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.5
+    },
+    {
+      "uuid": "5373918f-453d-5cd2-88c3-9f672f8f5edc",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -400.06,
+        18.0,
+        3853.94
+      ],
+      "yaw_deg": 218.5,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "04d3688d-d867-5806-8567-711a5ab426a5",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -230.45,
+        18.0,
+        3855.78
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900085,
+        "plan_digest": "40a2c3c59a0a3509",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "97060654-eccc-5d45-b9aa-06b2707c998f",
+      "category": "buildings",
+      "asset_id": "bld_grand_central_station",
+      "glb_path": "assets/bld/bld_grand_central_station.glb",
+      "world_pos_m": [
+        -69.53,
+        18.0,
+        3853.13
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "downtown_commercial",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900086,
+        "plan_digest": "decb542c73b02b44",
+        "room_count": 2,
+        "room_ids": [
+          "ticket_concourse_hall",
+          "vaulted_train_shed"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "1635767d-0383-51b9-9248-7840754fba19",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -55.53,
+        18.0,
+        3864.13
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "57ed26a9-45af-5497-82f2-8e9bdf6f22e3",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -757.55,
+        18.0,
+        3995.99
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "635deb87-4101-5540-9165-4e3058a3c9df",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1712.36,
+        24.0,
+        2670.87
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.8,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900118,
+        "plan_digest": "ac83382fcaa4b821",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "af6ccac6-e66f-5b3b-a977-469b3f1f65ca",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1698.36,
+        24.0,
+        2681.87
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.8
+    },
+    {
+      "uuid": "04644198-38d1-51bd-966b-02d9cc760bb5",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1724.36,
+        24.0,
+        2684.87
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.8
+    },
+    {
+      "uuid": "2351edb0-97d6-505f-a873-ca927a998f3f",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1701.36,
+        24.0,
+        2657.87
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.8
+    },
+    {
+      "uuid": "f43c52ea-2242-5d07-a8e7-c85a7acde3a2",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1696.36,
+        24.0,
+        2674.87
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.8
+    },
+    {
+      "uuid": "0b1172b1-c30c-5cce-9218-9faa26e184e2",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -1703.36,
+        24.0,
+        2680.37
+      ],
+      "yaw_deg": 196.2,
+      "terrain_slope_deg": 1.8
+    },
+    {
+      "uuid": "8b347162-47f1-5378-8191-681adb0c758e",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1536.84,
+        24.0,
+        2666.55
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.8,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900119,
+        "plan_digest": "8836ee4646be6c5a",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ccef0b2d-46ae-5865-8c2e-89f9fa5ae6ee",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1364.28,
+        24.0,
+        2676.26
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.7,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900120,
+        "plan_digest": "8f89e74522a9f2d8",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "b13e64a3-7e4f-5e2b-a4ed-b0e5f1ced28f",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1350.28,
+        24.0,
+        2687.26
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "972d85ce-3170-51ab-b99b-28a9fd5a4698",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1193.98,
+        24.0,
+        2678.08
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.7,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900121,
+        "plan_digest": "637a761b915272aa",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "e8b5e695-eec6-5391-b062-07cb33e10fa5",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1177.98,
+        24.0,
+        2682.08
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "e1e4c320-b039-50d2-9d37-7227aabb50dd",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1014.04,
+        24.0,
+        2676.69
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.7,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900122,
+        "plan_digest": "65614527e6d4bb09",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "52a82d83-9de3-5161-afe5-cc7ef076ecce",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1000.04,
+        24.0,
+        2687.69
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "4c2d83df-8b1f-5219-b467-97601681e872",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -1005.04,
+        24.0,
+        2686.19
+      ],
+      "yaw_deg": 195.7,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "c65c34c5-59a7-517b-8a14-3e855d570956",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -843.96,
+        24.0,
+        2672.18
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.7,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900123,
+        "plan_digest": "f1586985987ecbe7",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "a30be339-f776-58d7-a0de-cce81c545640",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -855.96,
+        24.0,
+        2686.18
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "d5bf1af2-1141-5f40-a4ad-ba7d0d99b887",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -658.05,
+        24.0,
+        2664.7
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.7,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900124,
+        "plan_digest": "3281914301624ca5",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "0f0bb387-2b9e-58ea-b451-39f89a6af2ca",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -644.05,
+        24.0,
+        2675.7
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "b8cc6d80-f416-5be7-9f1d-ea44fae8e404",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -647.05,
+        24.0,
+        2651.7
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "8d2c8af3-8b42-5a86-beec-9ae47cfa2ed8",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -642.05,
+        24.0,
+        2668.7
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.7
+    },
+    {
+      "uuid": "d9f00301-b215-53d9-be6d-b3598b2fcf3f",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -486.19,
+        24.0,
+        2679.2
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.9,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900125,
+        "plan_digest": "4fc3e1a667263332",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "25dc99af-1ef0-5b28-b627-9bcfb005bd74",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1715.62,
+        24.0,
+        2807.73
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.9,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900126,
+        "plan_digest": "6eb445b49655d7cb",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "268227f7-c237-56c8-b570-85c46b0883de",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1701.62,
+        24.0,
+        2818.73
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.9
+    },
+    {
+      "uuid": "8a1ca016-336a-54db-9fef-7a8ac3a49174",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -1706.62,
+        24.0,
+        2817.23
+      ],
+      "yaw_deg": 261.6,
+      "terrain_slope_deg": 1.9
+    },
+    {
+      "uuid": "d27f06f3-d297-5185-97c0-27f0ca198b77",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1539.27,
+        24.0,
+        2807.79
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.6,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900127,
+        "plan_digest": "2d7cd66b4cdb7fc5",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "6efd9c0b-c0d2-5193-a228-fcfc09cd7f32",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1523.27,
+        24.0,
+        2811.79
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.6
+    },
+    {
+      "uuid": "9e265d4c-0b0e-5166-85f6-8759a0080cf3",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1357.37,
+        24.0,
+        2818.69
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.5,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900128,
+        "plan_digest": "e0ae31cc33e51fe9",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "da7a2127-0255-59f8-9ecf-87abac218e0c",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1343.37,
+        24.0,
+        2829.69
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.5
+    },
+    {
+      "uuid": "abf7ffb7-3f0d-51ba-bf30-4b7994423e44",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1369.37,
+        24.0,
+        2832.69
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.5
+    },
+    {
+      "uuid": "909cb77e-2945-5689-9d62-17e787f257eb",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1184.8,
+        24.0,
+        2820.26
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.5,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900129,
+        "plan_digest": "516959ca01f25a38",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "668779cd-d20a-5f0c-b91e-5c0ddadc49d9",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1011.16,
+        24.0,
+        2818.06
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.5,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900130,
+        "plan_digest": "1b51a5206cf3bda5",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "d5524d0f-a911-53f9-8934-2f0171480d3b",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -997.16,
+        24.0,
+        2829.06
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.5
+    },
+    {
+      "uuid": "e2a295af-a296-5e12-8d39-2e45059d6a7a",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1000.16,
+        24.0,
+        2805.06
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.5
+    },
+    {
+      "uuid": "27f3644a-e2e1-5e47-ac16-e4c665153a80",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -995.16,
+        24.0,
+        2822.06
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.5
+    },
+    {
+      "uuid": "16d02528-ac5c-587e-8b68-ea9b785ed9f7",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -1002.16,
+        24.0,
+        2827.56
+      ],
+      "yaw_deg": 26.8,
+      "terrain_slope_deg": 1.5
+    },
+    {
+      "uuid": "10766255-b43b-525c-aaa5-2a026cddbed6",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -831.63,
+        24.0,
+        2821.25
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.5,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900131,
+        "plan_digest": "701441d21a03d206",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "54dd0bc4-6e88-569f-ab85-be0d12ee69d6",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -656.17,
+        24.0,
+        2813.87
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.5,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900132,
+        "plan_digest": "2b3f5f8fdea15e64",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "11cc2001-b15b-5149-bc83-841b515f08b9",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -642.17,
+        24.0,
+        2824.87
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.5
+    },
+    {
+      "uuid": "dfcdad99-15bb-5c4c-9a50-bf0480e06808",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -487.94,
+        24.0,
+        2818.05
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.8,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900133,
+        "plan_digest": "a028204a4d4e9ac2",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "7329081c-3295-56e2-a292-c97390d712a1",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -499.94,
+        24.0,
+        2832.05
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.8
+    },
+    {
+      "uuid": "25197817-9883-5f75-b214-a18677bb8ae6",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -471.94,
+        24.0,
+        2822.05
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 2.1
+    },
+    {
+      "uuid": "ed85f92e-3e08-54b4-a276-6ffb58d60756",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1718.53,
+        24.0,
+        2949.24
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.9,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900134,
+        "plan_digest": "dc863a2b3ce4e341",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "755966f8-1b9f-5553-a68d-516f2ef24ce1",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1704.53,
+        24.0,
+        2960.24
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "8ef002dc-be18-56c1-8ffe-5601278c7d3b",
+      "category": "characters",
+      "asset_id": "char_shopkeeper_barista",
+      "glb_path": "assets/char/char_shopkeeper_barista.glb",
+      "world_pos_m": [
+        -1709.53,
+        24.0,
+        2958.74
+      ],
+      "yaw_deg": 37.0,
+      "terrain_slope_deg": 0.9
+    },
+    {
+      "uuid": "50bd1509-24fc-5eb0-94e4-0ab70d9478b7",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1539.4,
+        24.0,
+        2950.73
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.9,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900135,
+        "plan_digest": "c489cb1f3b565b7b",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "9dda2c1b-2e67-58fe-89ff-97b6930d1873",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1368.73,
+        24.0,
+        2964.34
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900136,
+        "plan_digest": "963b0c71c2d320b1",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "3f336cf9-0980-5c9f-ad22-1da55537436e",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1354.73,
+        24.0,
+        2975.34
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "ba0c82f4-35f9-5e44-a93f-68478b60ed0b",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1357.73,
+        24.0,
+        2951.34
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.8
+    },
+    {
+      "uuid": "d8622cb7-fcd2-5f8b-a26c-fd69cbfc9687",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1352.73,
+        24.0,
+        2968.34
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "5e05782d-4874-5e79-8cf6-ea316f234ea9",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1194.76,
+        24.0,
+        2961.87
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900137,
+        "plan_digest": "4cf547aa34b06162",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "4817a8e0-ced7-5ca9-a871-7836b4d053ee",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1005.3,
+        24.0,
+        2952.25
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.8,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900138,
+        "plan_digest": "bf613c889a32a129",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "15fa02d4-ed62-5c81-9dc0-2166fb9763ae",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -991.3,
+        24.0,
+        2963.25
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "256e686a-3752-5c44-86b4-e9281854d9b2",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1017.3,
+        24.0,
+        2966.25
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "9cfd8377-80c7-5203-ae1c-bf18785b35c5",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -996.3,
+        24.0,
+        2961.75
+      ],
+      "yaw_deg": 22.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "9c565bad-eb64-5550-8df7-0eb061cb2e23",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -844.92,
+        24.0,
+        2953.45
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.8,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900139,
+        "plan_digest": "7efca81ac04d21fb",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "493cbaff-d564-5be6-aa87-f3af32b845d4",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -828.92,
+        24.0,
+        2957.45
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.8
+    },
+    {
+      "uuid": "5fbcaa82-1ab7-5d2b-bc8d-a0a42b225c9a",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -659.75,
+        24.0,
+        2957.9
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.8,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900140,
+        "plan_digest": "55ba1397c748fe65",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "8dd0cfd3-e385-5f85-9515-f1845f2396f7",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -645.75,
+        24.0,
+        2968.9
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "577eb9a3-68f9-5a20-9e3b-f3d086c22961",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -481.44,
+        24.0,
+        2956.39
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.1,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900141,
+        "plan_digest": "1ec4d371c9110a99",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "8d4b7f16-8b2e-52a8-a995-63cc2c422a90",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1716.2,
+        24.0,
+        3102.44
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.4,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900142,
+        "plan_digest": "8691bb882ce59080",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "39fe7532-b647-5349-bdec-df9436889d0c",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1702.2,
+        24.0,
+        3113.44
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "ba0158ef-e620-5341-b9b6-2dcc95c99e3e",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1705.2,
+        24.0,
+        3089.44
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "89c26a3d-0e71-5f31-affd-20d81b69f416",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1700.2,
+        24.0,
+        3106.44
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "d08b8b83-9d54-5402-bc85-e3fe8b3ede2f",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -1707.2,
+        24.0,
+        3111.94
+      ],
+      "yaw_deg": 249.5,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "01e32a65-0ffe-5d85-8179-c026bef273e6",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1542.95,
+        24.0,
+        3101.82
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900143,
+        "plan_digest": "baa511c352917ad6",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "5e760920-902d-5ef1-aaac-1ec77813ae99",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1554.95,
+        24.0,
+        3115.82
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "bad1875f-153c-55be-81aa-b63f79360d87",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1361.81,
+        24.0,
+        3099.45
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900144,
+        "plan_digest": "415a6c79988fdda1",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "9a8eff72-ca36-5605-8402-0dea5fd2aee3",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1347.81,
+        24.0,
+        3110.45
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "88761085-9f58-5f63-84ec-399cde9de21c",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1191.52,
+        24.0,
+        3100.33
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900145,
+        "plan_digest": "cb8619c8985ceef2",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "247e5e9f-5a0c-5414-b466-306d6f5712fd",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1175.52,
+        24.0,
+        3104.33
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "09182c57-e11a-5c4c-9c34-1263fc4a5d65",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1015.84,
+        24.0,
+        3102.96
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900146,
+        "plan_digest": "17ff42faef7e5a89",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "0a55a999-312d-5d4e-a78e-d45c7b850b4f",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1001.84,
+        24.0,
+        3113.96
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "302f449c-994e-5baf-b771-b1e8cd3985ca",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -1006.84,
+        24.0,
+        3112.46
+      ],
+      "yaw_deg": 16.5,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "18f852b8-adcd-5abd-be20-e87d0e5bbf5a",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -831.61,
+        24.0,
+        3097.42
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900147,
+        "plan_digest": "f868aae058ec0042",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "6c1261ce-3d0a-532d-b9e2-e449b1235248",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -665.7,
+        24.0,
+        3104.39
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900148,
+        "plan_digest": "3198395d53e2d285",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "6d035cc1-1d27-5845-bd8c-a3ef6c53ac00",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -651.7,
+        24.0,
+        3115.39
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "b25ebb13-b9db-5846-b321-2a9b596af053",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -677.7,
+        24.0,
+        3118.39
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "c531f009-268b-55fc-a899-5f021fd3e5ef",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -654.7,
+        24.0,
+        3091.39
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "f67d4131-b650-522a-aa03-4a7aaf127984",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -649.7,
+        24.0,
+        3108.39
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "f8ea2fa0-bc88-5ae9-ba14-36891e7ab34e",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -483.05,
+        24.0,
+        3102.63
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.7,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900149,
+        "plan_digest": "b5a096034804984c",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "1c1643ae-0782-54b4-8868-2c184e2b8816",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1706.77,
+        24.0,
+        3249.47
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.4,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900150,
+        "plan_digest": "d5f590436998273d",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "83dd92cc-9bcb-5d1e-9f06-859e33439e6b",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1692.77,
+        24.0,
+        3260.47
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "873f5fe7-b614-5866-9ea5-79791f3aa71a",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -1697.77,
+        24.0,
+        3258.97
+      ],
+      "yaw_deg": 285.7,
+      "terrain_slope_deg": 0.4
+    },
+    {
+      "uuid": "2f3cff0b-09bc-5d6e-bb48-18aee24f5981",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1536.33,
+        24.0,
+        3239.33
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900151,
+        "plan_digest": "1b8bcde62b451ca7",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "8f8e57b6-2e7e-54f2-9f85-79bb1fc0d777",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1520.33,
+        24.0,
+        3243.33
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "48a28d40-86a4-54c0-aba2-2499aa94d2f7",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1369.51,
+        24.0,
+        3235.25
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900152,
+        "plan_digest": "e9abac06aa130857",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "e451a6c2-a843-5109-917b-17f556a142fc",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1355.51,
+        24.0,
+        3246.25
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "4de33fb6-8b6a-522c-8b3f-fdc186af64d9",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1187.65,
+        24.0,
+        3238.52
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900153,
+        "plan_digest": "24fdef813f2deacc",
+        "room_count": 2,
+        "room_ids": [
+          "civic_atrium_hall",
+          "mezzanine_gallery"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "81da585e-3869-5f0e-a906-f24ebee23688",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1199.65,
+        24.0,
+        3252.52
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "d7d13b57-1a6c-583e-918e-4a8783a7c02c",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1019.17,
+        24.0,
+        3244.74
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900154,
+        "plan_digest": "0c9feacae6c463a0",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "9a7dac42-d693-5f5e-b8a8-b42390bb380c",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1005.17,
+        24.0,
+        3255.74
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6490e8f8-b63d-5a15-9900-a739cc8b0d8e",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1008.17,
+        24.0,
+        3231.74
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "b97f7bce-0b2f-5d1e-a978-fe1329f9d946",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1003.17,
+        24.0,
+        3248.74
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6822a61c-5844-5808-8421-0bd168d36d41",
+      "category": "characters",
+      "asset_id": "char_shopkeeper_barista",
+      "glb_path": "assets/char/char_shopkeeper_barista.glb",
+      "world_pos_m": [
+        -1010.17,
+        24.0,
+        3254.24
+      ],
+      "yaw_deg": 171.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "03d99f9f-3bcb-5cff-8339-57e5dec8a148",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -831.34,
+        24.0,
+        3241.66
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "historic_downtown",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900155,
+        "plan_digest": "8e88aac0121af0ae",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "95e10ca2-fa45-5468-b719-e9405224a626",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -660.14,
+        24.0,
+        3236.03
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "026376ac-cd2d-51c7-8321-c76a58b0348b",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -646.14,
+        24.0,
+        3247.03
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "4575b359-1835-5436-a61d-90f85f2b2a14",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -489.07,
+        24.0,
+        3245.74
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.6,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "bcf343a6-cc8a-5215-8162-403f7d799f07",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -473.07,
+        24.0,
+        3249.74
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.7
+    },
+    {
+      "uuid": "1ab007d7-16b1-59e0-b166-f20eec00e694",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1706.5,
+        24.0,
+        3383.9
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.8,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "e4761f7f-3c29-5391-81e6-6c23cb4d8ff1",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1692.5,
+        24.0,
+        3394.9
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.8
+    },
+    {
+      "uuid": "fe8a55d4-81fc-5b69-9882-5f6f1ec2e654",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1718.5,
+        24.0,
+        3397.9
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.8
+    },
+    {
+      "uuid": "4d6eda6a-fe97-513c-9773-c223b16528d5",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -1697.5,
+        24.0,
+        3393.4
+      ],
+      "yaw_deg": 160.3,
+      "terrain_slope_deg": 0.8
+    },
+    {
+      "uuid": "02a90428-2e8c-5813-8e6b-3309618f2839",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1529.68,
+        24.0,
+        3386.16
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.8,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "9ca8e60b-8cd7-5c49-a19d-1a962cd069c5",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1355.98,
+        24.0,
+        3386.91
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.7,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "8725cea0-4a59-5cb2-b4c7-e9b30299c69d",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1341.98,
+        24.0,
+        3397.91
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.7
+    },
+    {
+      "uuid": "9aa8acba-f5c4-5ec8-b3d7-fafc51d9e6cd",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1344.98,
+        24.0,
+        3373.91
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.7
+    },
+    {
+      "uuid": "1f8d07a8-0a50-5815-95b1-1a157e92afc9",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1339.98,
+        24.0,
+        3390.91
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.7
+    },
+    {
+      "uuid": "d30915f5-8d33-5f09-ae42-5453783e2287",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1182.75,
+        24.0,
+        3379.32
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "c1cdb0dd-dca4-5bc5-8223-db955d2198ea",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1009.85,
+        24.0,
+        3383.43
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "35713cd2-47a2-5f40-87f8-706fdc3086e1",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -995.85,
+        24.0,
+        3394.43
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "2148dd29-ffaf-5c7a-895e-c75ae8b9b408",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -1000.85,
+        24.0,
+        3392.93
+      ],
+      "yaw_deg": 346.3,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "f4d25bf7-bb31-5be1-85b5-e4193d041f79",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -839.05,
+        24.0,
+        3382.89
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "ce1de825-c419-5e7a-957a-9c2444ec786a",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -851.05,
+        24.0,
+        3396.89
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "79ce800c-8f84-58c0-9755-d6a86fed7e15",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -823.05,
+        24.0,
+        3386.89
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "d76d8a8b-fa27-5300-bccb-73218782b7c9",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -670.37,
+        24.0,
+        3380.42
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "01136ab7-77ed-5fc8-8f73-62ad3347278a",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -656.37,
+        24.0,
+        3391.42
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "6ea4e3c7-1f68-5663-87d4-7e70b81554dc",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -490.46,
+        24.0,
+        3379.48
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.7,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "355f67c7-9971-5b58-8757-58e6cc395e58",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1715.99,
+        24.0,
+        3526.54
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.1,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "26d790ff-566b-528f-b29e-8893171d50e2",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1701.99,
+        24.0,
+        3537.54
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.1
+    },
+    {
+      "uuid": "de8a9258-c76f-5f59-bb5d-9a7d481993cd",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1704.99,
+        24.0,
+        3513.54
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.1
+    },
+    {
+      "uuid": "ca3dcdda-a43f-5b90-bee8-b6a6b0d52c59",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1699.99,
+        24.0,
+        3530.54
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.1
+    },
+    {
+      "uuid": "b1a48a8e-146b-534c-899c-7742fa982951",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -1706.99,
+        24.0,
+        3536.04
+      ],
+      "yaw_deg": 163.1,
+      "terrain_slope_deg": 1.1
+    },
+    {
+      "uuid": "8d7f331b-760e-5d93-8008-7ed855f9d7aa",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1538.4,
+        24.0,
+        3536.48
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.3,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "484bb78a-27d7-5939-ab0d-5724748fa974",
+      "category": "buildings",
+      "asset_id": "bld_civic_municipal_hall",
+      "glb_path": "assets/bld/bld_civic_municipal_hall.glb",
+      "world_pos_m": [
+        -1363.87,
+        24.0,
+        3526.24
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 1.4,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "a638e311-5a5c-5fca-bdeb-a4c274f904b7",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1349.87,
+        24.0,
+        3537.24
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 1.5
+    },
+    {
+      "uuid": "86888c43-55f7-5bc5-8038-bea7eca12c8d",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1375.87,
+        24.0,
+        3540.24
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.4
+    },
+    {
+      "uuid": "6b3be004-6420-5a33-b096-b125ba44329c",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1184.97,
+        24.0,
+        3530.11
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.8,
+      "district_id": "historic_downtown",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "94ac2a07-6ec8-51f0-a618-5daa7b8c58fa",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1168.97,
+        24.0,
+        3534.11
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.8
+    },
+    {
+      "uuid": "bf274a8c-1a7f-5829-9504-ca74bd2c1061",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1920.47,
+        22.0,
+        2876.14
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 2.3,
+      "district_id": "municipal_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900173,
+        "plan_digest": "8733fba3b85c1a32",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "d63e0801-9763-5fc0-a0ac-e3af3eb49ef9",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1904.47,
+        22.0,
+        2880.14
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 1.2
+    },
+    {
+      "uuid": "9df92b10-82cd-5b9a-bd40-53f29bacba0d",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1918.57,
+        22.0,
+        3037.66
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.4,
+      "district_id": "municipal_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900177,
+        "plan_digest": "aa8299b5c2bf5f41",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "a6a529b5-4976-5656-8110-53fe5b9e8b6b",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1920.75,
+        22.0,
+        3203.23
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "municipal_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900181,
+        "plan_digest": "560ae4fbe4aec18a",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "01a4409b-1105-5a59-831f-9ca7a25ecb4b",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1925.21,
+        22.0,
+        3359.14
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "municipal_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900185,
+        "plan_digest": "3d0e705e48a053f0",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "aa317aa1-fecf-5946-a04a-33867c6be434",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1937.21,
+        22.0,
+        3373.14
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "f6313a9a-efb7-546b-913a-d3da9820626a",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1909.21,
+        22.0,
+        3363.14
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "fba73ad3-6639-5836-b95d-3ad9288ccb54",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -323.25,
+        20.0,
+        2868.73
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 2.3,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900188,
+        "plan_digest": "119fdf0712e292cd",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "fc217984-dab0-56df-8016-4218db27fd4f",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -309.25,
+        20.0,
+        2879.73
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 2.5
+    },
+    {
+      "uuid": "1a1a9e3b-fd7f-5c28-bc06-09f2c3524062",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -335.25,
+        20.0,
+        2882.73
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.3
+    },
+    {
+      "uuid": "73a7c1e6-52d3-5fa8-882c-57b99a53a239",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -312.25,
+        20.0,
+        2855.73
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 2.5
+    },
+    {
+      "uuid": "97f73d22-56e0-5b57-a720-79a38f6c4a32",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -307.25,
+        20.0,
+        2872.73
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 2.5
+    },
+    {
+      "uuid": "7738d644-8613-56a5-b398-072ad41bb6fc",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -314.25,
+        20.0,
+        2878.23
+      ],
+      "yaw_deg": 298.7,
+      "terrain_slope_deg": 2.5
+    },
+    {
+      "uuid": "cd991ecc-e353-5b45-b361-38324390abaf",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -155.34,
+        20.0,
+        2873.2
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 1.9,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900189,
+        "plan_digest": "5e2dcb20094c156b",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "9705f5d6-3483-524a-977e-f2236dcd22e2",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -316.62,
+        20.0,
+        2996.2
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.5,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900194,
+        "plan_digest": "88ea90f04ad93d54",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "01f231a6-704f-517b-b6c4-5c04e2406c99",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -302.62,
+        20.0,
+        3007.2
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.5
+    },
+    {
+      "uuid": "d22240f5-8789-56ab-bff9-37e65af2d374",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -305.62,
+        20.0,
+        2983.2
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.5
+    },
+    {
+      "uuid": "1e7690ca-ee1a-5dd7-9f47-089bb1d1c217",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -300.62,
+        20.0,
+        3000.2
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.5
+    },
+    {
+      "uuid": "265bc2fd-04f3-5bb6-9aa3-1aa401061571",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -154.26,
+        20.0,
+        2996.48
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900195,
+        "plan_digest": "53dc111918d96522",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "b5c72c51-d1aa-5643-8994-4833592b484d",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -313.4,
+        20.0,
+        3126.17
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900200,
+        "plan_digest": "6ea742083b74c0f9",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "12396e95-a2f0-5cfd-9517-50fc66f26442",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -299.4,
+        20.0,
+        3137.17
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "480cb644-b41f-50ed-8667-211287fa1290",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -302.4,
+        20.0,
+        3113.17
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "6b58bb54-fe59-54b1-b271-4dd4a95a2484",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -297.4,
+        20.0,
+        3130.17
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "b441abae-c74c-5fcf-b96d-bf65c3996ee4",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -304.4,
+        20.0,
+        3135.67
+      ],
+      "yaw_deg": 157.6,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "2d34cf24-bff3-5076-9c3b-6876bc79044d",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -142.85,
+        20.0,
+        3130.49
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900201,
+        "plan_digest": "e91cd9ab48249db3",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "bb38e423-b405-5fb3-9273-b91ea21570ee",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -309.62,
+        20.0,
+        3272.11
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900206,
+        "plan_digest": "293eb98cb47d5974",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "0a046569-595d-5020-9eb0-158bdc83d88c",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -295.62,
+        20.0,
+        3283.11
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "ddf655e2-be14-53f4-8074-b0fdfcfee086",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -298.62,
+        20.0,
+        3259.11
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "8a7560d1-61fd-5bc6-8eee-3f8a7840dc09",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -293.62,
+        20.0,
+        3276.11
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "24ebd8b2-d356-5200-aea7-c0594b4447a2",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -147.77,
+        20.0,
+        3273.88
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900207,
+        "plan_digest": "f2132b5ec0a69011",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "ffaba1b9-ecf6-5811-a6d8-40aaeacf00fd",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -2.18,
+        20.0,
+        3287.92
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "49619576-f291-5644-9332-2bc81ef723cd",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -321.28,
+        20.0,
+        3396.43
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.6,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900212,
+        "plan_digest": "1448dae4a12815cc",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "a19e15b7-1ee1-5411-a172-e4ad26d52134",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -307.28,
+        20.0,
+        3407.43
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "61a359e5-26e7-5c0c-be3a-b5df476ea870",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -310.28,
+        20.0,
+        3383.43
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "4c8a2531-7b1a-51a2-8baa-28843866d4ef",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -305.28,
+        20.0,
+        3400.43
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "5a8ded2b-3f47-5530-a445-e97c6533bfcd",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -312.28,
+        20.0,
+        3405.93
+      ],
+      "yaw_deg": 217.7,
+      "terrain_slope_deg": 0.2
+    },
+    {
+      "uuid": "8012b1c9-c4dd-5798-8e7a-8ec7ba66ddfb",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -148.62,
+        20.0,
+        3405.41
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "shopping_district",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900213,
+        "plan_digest": "76b864e48750a810",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "1e35589e-3bed-5906-959b-f6024ac14f91",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -160.62,
+        20.0,
+        3419.41
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "98951028-bf3e-545a-a1e7-42d6e47347d0",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -309.38,
+        20.0,
+        3538.77
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "shopping_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "c30d4891-3a66-5201-8b3f-1410e0383edd",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -295.38,
+        20.0,
+        3549.77
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "2b391127-c713-504a-a946-d6768a852d3d",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -321.38,
+        20.0,
+        3552.77
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "f4ac3f10-228c-515e-b8db-1479ef8c9822",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -298.38,
+        20.0,
+        3525.77
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "8ce99055-81de-5549-a055-e97b18cba6a4",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -293.38,
+        20.0,
+        3542.77
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "47e8abfe-39c2-533f-9cf6-ea2c12aa3752",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -148.7,
+        20.0,
+        3535.42
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "shopping_district",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "b7973931-72c2-59f2-876d-9fc7d29c521b",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1864.65,
+        34.0,
+        2079.01
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900354,
+        "plan_digest": "a96809bf8c366a43",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "4265f76d-3ded-57e2-b2b0-e10824a47633",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1850.65,
+        34.0,
+        2090.01
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "1ff17b55-01ec-5034-bc39-e2f1f269a3bc",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -1855.65,
+        34.0,
+        2088.51
+      ],
+      "yaw_deg": 144.2,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "742b149b-99b7-5703-82c9-3d8d7ab9f80e",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1725.7,
+        34.0,
+        2091.13
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900355,
+        "plan_digest": "9af9102f0915bb7b",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "0f1ea350-0838-54c3-91d0-14d33eabd060",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1709.7,
+        34.0,
+        2095.13
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "ec7bcece-b25f-57e7-8228-5b6a1e43dd1d",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1594.74,
+        34.0,
+        2081.94
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900356,
+        "plan_digest": "9832a32e63fec59e",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "48e54bcb-29be-5158-8eb0-1e666ebd80a4",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1580.74,
+        34.0,
+        2092.94
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "41eb2ee3-e4c5-5de9-8557-60b125405934",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1460.11,
+        34.0,
+        2090.34
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900357,
+        "plan_digest": "befb4a4d121617f1",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "ac428aa6-891b-5d8a-b25f-0216436198f4",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1472.11,
+        34.0,
+        2104.34
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e15d9fa3-3378-5414-80c3-33347824263d",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1341.05,
+        34.0,
+        2085.67
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900358,
+        "plan_digest": "8929bea9a39c1a70",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "05313862-1b2f-5608-a186-be6dbd50f18f",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1327.05,
+        34.0,
+        2096.67
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "43a20423-b880-5164-8f89-8c6d63031293",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1330.05,
+        34.0,
+        2072.67
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "a6647620-5a5c-5a10-a143-3b56f94977ef",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1325.05,
+        34.0,
+        2089.67
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "3ad2a7f2-3499-5b61-9ef0-c51ef36a8912",
+      "category": "characters",
+      "asset_id": "char_shopkeeper_barista",
+      "glb_path": "assets/char/char_shopkeeper_barista.glb",
+      "world_pos_m": [
+        -1332.05,
+        34.0,
+        2095.17
+      ],
+      "yaw_deg": 266.6,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "4049acd2-b923-5589-a160-81d53a30c8e1",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1195.2,
+        34.0,
+        2080.54
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900359,
+        "plan_digest": "9d2ff276a9ed2868",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "7cb6f4e2-4215-52bb-9523-bfb65294521a",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1073.9,
+        34.0,
+        2090.3
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900360,
+        "plan_digest": "ee6b6ec2903cb59d",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "59506bc1-fe87-58b1-b0cf-1903aeedaa5a",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1059.9,
+        34.0,
+        2101.3
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "b98be54c-3dc4-5324-96df-eb6aaa00f42a",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -931.99,
+        34.0,
+        2091.04
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900361,
+        "plan_digest": "22dd33658fc5ef98",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "cad19f7b-9e9b-5d22-9816-cda00f96d1cb",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -915.99,
+        34.0,
+        2095.04
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "da524281-7fa0-5ca4-91f7-9d9bfe74da5a",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -797.47,
+        34.0,
+        2086.55
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900362,
+        "plan_digest": "e07fbcd20d496555",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "511a0612-8ebd-5680-8c49-ab4e488aa248",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -783.47,
+        34.0,
+        2097.55
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "857f0dd4-4d39-55e6-acf9-2cec9033d5bf",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -809.47,
+        34.0,
+        2100.55
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e9a1a3a7-b7bb-5888-8e67-e08bfe740f94",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -788.47,
+        34.0,
+        2096.05
+      ],
+      "yaw_deg": 134.2,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e9da9535-e479-5238-b0b4-b970fa2137be",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -661.84,
+        34.0,
+        2091.17
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900363,
+        "plan_digest": "0e998585b3833690",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "b0f8a09e-52cb-5a0f-8598-fb813dd4616e",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -526.88,
+        34.0,
+        2089.11
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900364,
+        "plan_digest": "3178df89e2faf123",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "a98feabe-939a-52ea-93f8-0c4d02b2e4f9",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -512.88,
+        34.0,
+        2100.11
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "f852158f-daeb-5fec-a188-6f625db7be45",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -515.88,
+        34.0,
+        2076.11
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e4a2d54b-3102-5e58-91a5-b7f1f73d7c3e",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -510.88,
+        34.0,
+        2093.11
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "0285485f-c16e-5519-bcf2-c16d251e59ab",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -397.03,
+        34.0,
+        2083.97
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900365,
+        "plan_digest": "faf3d674c35511c9",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "fb52db14-3bbc-5b72-bf2f-1db2e6fd74b6",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -274.04,
+        34.0,
+        2092.46
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900366,
+        "plan_digest": "8111d592337bebf6",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "fa1f5765-7219-5bd7-ba23-3e5a8d78008e",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -260.04,
+        34.0,
+        2103.46
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "83837213-5e83-50a3-9cc0-feaf7fc06f98",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -265.04,
+        34.0,
+        2101.96
+      ],
+      "yaw_deg": 344.6,
+      "terrain_slope_deg": 0.3
+    },
+    {
+      "uuid": "7e43d160-a085-583f-8e25-dbfdf80da18b",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1993.84,
+        34.0,
+        2197.84
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900368,
+        "plan_digest": "640585e43224aac5",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "eafe6d8d-83c6-5c20-ab62-895ef0222940",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1979.84,
+        34.0,
+        2208.84
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "bc7107fd-f1ec-50de-afee-0a30e61bcdc7",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1864.7,
+        34.0,
+        2202.24
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900369,
+        "plan_digest": "083b6196f39da92c",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "1080de4a-66b5-5e43-8026-bb20c544392d",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1732.62,
+        34.0,
+        2204.22
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900370,
+        "plan_digest": "626c75bf0dc1f487",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "eaa6f543-38f3-5ca8-b58c-64995aa4db97",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1718.62,
+        34.0,
+        2215.22
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "4df1b0b5-5ef6-5f7b-9867-10655290f652",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1721.62,
+        34.0,
+        2191.22
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "875b3430-193d-5ba6-bf07-1f6f1875bf8d",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1716.62,
+        34.0,
+        2208.22
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "daa60423-cfb6-5722-abaa-bc37fef7676d",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -1723.62,
+        34.0,
+        2213.72
+      ],
+      "yaw_deg": 143.8,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "3ff68802-b0ea-5988-aae4-f34f0c8e783f",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1598.88,
+        34.0,
+        2193.05
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900371,
+        "plan_digest": "1a0434bea5221545",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "c7e2abe3-5dfc-5a0b-a8d9-73c02be6c545",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1471.13,
+        34.0,
+        2197.66
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900372,
+        "plan_digest": "1d3f3df809d68ac8",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "9ba8e5f8-1350-57e0-a6be-43d0252a3f20",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1457.13,
+        34.0,
+        2208.66
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "696088f1-e520-597b-aad7-94b12faa68af",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1483.13,
+        34.0,
+        2211.66
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "1406c8fc-feb4-5e6f-8fe6-0b0005d106d3",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1332.96,
+        34.0,
+        2195.25
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900373,
+        "plan_digest": "87effd34a120ec11",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "935872eb-5a6c-5130-a401-02e89122a432",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1316.96,
+        34.0,
+        2199.25
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "5233ff6c-c0f6-5c81-8124-70c1e0a10381",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1196.16,
+        34.0,
+        2199.45
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900374,
+        "plan_digest": "5383671c64baf406",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "52aa9d0f-45c6-5f1f-bd37-7c86fedccaba",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1182.16,
+        34.0,
+        2210.45
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "540be6b9-5e05-5b63-a2ea-d2b9dfa26bbf",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -1187.16,
+        34.0,
+        2208.95
+      ],
+      "yaw_deg": 208.5,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "30171b6b-9a3a-5661-a644-c28cc54b4ebc",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1064.19,
+        34.0,
+        2201.51
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900375,
+        "plan_digest": "9727e6f56fc82db2",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "2686bba3-0538-526f-bd78-0fc827c82a6f",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -927.2,
+        34.0,
+        2205.86
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900376,
+        "plan_digest": "c45acc250ac6ba9f",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "35096856-9384-512f-bc4a-25eaf4f0f081",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -913.2,
+        34.0,
+        2216.86
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "b7ba80ea-5e72-598d-8b7d-183df542bbc5",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -916.2,
+        34.0,
+        2192.86
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "fc430a5b-47c9-51d4-a392-246b1756bc92",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -911.2,
+        34.0,
+        2209.86
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "7001e43f-a1a2-58e3-b3cb-45eb2577cbbd",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -804.64,
+        34.0,
+        2207.46
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900377,
+        "plan_digest": "663f3a91295cf760",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "da55ad28-0ef3-554d-aa57-32660736a2fa",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -816.64,
+        34.0,
+        2221.46
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e6f36237-ffa1-54a6-9fcc-3cfd1040166c",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -673.36,
+        34.0,
+        2205.65
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900378,
+        "plan_digest": "9bdb0e3178a548b4",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "9d8c2f41-85e8-56e0-a2dc-95d462e0e015",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -659.36,
+        34.0,
+        2216.65
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e273dffe-252e-5d22-8cfe-c6e24f121a96",
+      "category": "characters",
+      "asset_id": "char_shopkeeper_barista",
+      "glb_path": "assets/char/char_shopkeeper_barista.glb",
+      "world_pos_m": [
+        -664.36,
+        34.0,
+        2215.15
+      ],
+      "yaw_deg": 7.6,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "78a28f43-93e5-5388-9b78-46f082547c45",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -537.92,
+        34.0,
+        2200.1
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900379,
+        "plan_digest": "3e6d04aa0e296d40",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "ea3f1b06-7749-5a6d-8cb7-f4b14bca0147",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -521.92,
+        34.0,
+        2204.1
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "d4cc9c4a-471f-5591-8a67-c8e331ed15ec",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -394.16,
+        34.0,
+        2204.51
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900380,
+        "plan_digest": "c8f15f5f2536fa83",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "e25fcd3a-0117-5f6f-8798-fc28604ac311",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -380.16,
+        34.0,
+        2215.51
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "b16d1082-5afe-54ad-bb01-b15d5010dd8f",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -260.98,
+        34.0,
+        2206.81
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.2,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900381,
+        "plan_digest": "d60e9964dfc20662",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "6250a149-51d5-5239-9c45-70b2d98c3eb6",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1997.12,
+        34.0,
+        2307.4
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900383,
+        "plan_digest": "d27c489b231d0fc4",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "06d4a4db-cb0d-5c8f-a813-4001d4c81456",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1865.49,
+        34.0,
+        2311.36
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900384,
+        "plan_digest": "c606a889e6e2f35b",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "1ba418d8-631f-5526-b72b-3fd89f07a0ff",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1851.49,
+        34.0,
+        2322.36
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "8f5c0f79-2cdc-58f9-ac40-264f83bde2ca",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1728.16,
+        34.0,
+        2312.17
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900385,
+        "plan_digest": "316f457885e15085",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "6cb4ac43-1c34-5bef-8765-e5ae603ef12d",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1712.16,
+        34.0,
+        2316.17
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "fd4b9298-5c8c-59f8-8dab-ed9a3d644d1e",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1602.0,
+        34.0,
+        2306.32
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900386,
+        "plan_digest": "4a80871098923eb4",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "2640daf7-e90e-5ded-bb17-ebe466cc8485",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1588.0,
+        34.0,
+        2317.32
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "76d682b2-b059-5b60-99a1-278e679fc4eb",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -1593.0,
+        34.0,
+        2315.82
+      ],
+      "yaw_deg": 154.6,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "76fe8bf3-8800-553c-b511-c4258a79b11f",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1460.85,
+        34.0,
+        2311.3
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900387,
+        "plan_digest": "908a8ac3ef4568e6",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "ffb18b7f-a0da-5c44-b2f1-303fb9d4b270",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1472.85,
+        34.0,
+        2325.3
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "a8fed0bc-72ad-5a37-9a9d-854428eb1ff6",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1326.65,
+        34.0,
+        2316.58
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900388,
+        "plan_digest": "e21fc6abf7096b07",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "80d3cb06-23d2-5b00-a5a7-27b1aef3c01d",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1312.65,
+        34.0,
+        2327.58
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "26abfcb4-0a80-5462-9897-13448d910b18",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1315.65,
+        34.0,
+        2303.58
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "2ca219b8-e1f2-54cc-9058-abf08bc4ae7e",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1310.65,
+        34.0,
+        2320.58
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "22281e34-7343-5ed7-98c9-a78f23571666",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1204.5,
+        34.0,
+        2306.88
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900389,
+        "plan_digest": "96fd7547c8790d96",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "ee5015e6-cf10-5cb7-98d2-ee8ffeb063a2",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1062.44,
+        34.0,
+        2316.56
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900390,
+        "plan_digest": "d3c5acee23b8da45",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "f2aa9345-9196-5102-a148-66b210621fe1",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1048.44,
+        34.0,
+        2327.56
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "06c85304-c553-57ea-a6be-9925ebd59e05",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -1053.44,
+        34.0,
+        2326.06
+      ],
+      "yaw_deg": 99.1,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "4803d8e2-a35c-5007-ab31-44f49c05bf6a",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -935.86,
+        34.0,
+        2320.26
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900391,
+        "plan_digest": "29a572941d35137a",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "fe612a63-1621-50db-a63b-555744e51457",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -919.86,
+        34.0,
+        2324.26
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "bc24e648-7632-5edb-931f-f752c2f975da",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -807.56,
+        34.0,
+        2321.83
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900392,
+        "plan_digest": "3bd13a559466fc4d",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "cc277efc-362d-50c9-aa8b-22633faf37bf",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -793.56,
+        34.0,
+        2332.83
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "2912cb06-5341-5447-8a42-9bd46b9dc3ab",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -819.56,
+        34.0,
+        2335.83
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e12f693d-78c7-5dfd-a0ea-8f12efa7c7f4",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -659.46,
+        34.0,
+        2312.99
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900393,
+        "plan_digest": "2a87832265370849",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "ef4f0971-786b-5e3a-830c-cbc627c36b3d",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -534.76,
+        34.0,
+        2312.02
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900394,
+        "plan_digest": "dd4b8416fa4b4b53",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "33453f93-c029-5eb3-930a-5bc4e6fc2342",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -520.76,
+        34.0,
+        2323.02
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "aee7fe9e-e8a9-5c0b-a044-f7b13d87dedf",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -523.76,
+        34.0,
+        2299.02
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "e4e00446-0eb6-5bed-bbbf-4057fe806bc0",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -518.76,
+        34.0,
+        2316.02
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "c390a27a-8938-5c97-a994-935088ca077c",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -525.76,
+        34.0,
+        2321.52
+      ],
+      "yaw_deg": 299.3,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "aadc6e38-5731-5580-83b8-4721038dfdc2",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -407.29,
+        34.0,
+        2311.9
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900395,
+        "plan_digest": "682508a15f9aef47",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "e4bf94a9-e1de-541d-8088-c4ee517f5a7d",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -274.47,
+        34.0,
+        2311.93
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900396,
+        "plan_digest": "513f3508ae936408",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "322b3697-0c54-509b-accb-49501baaa6df",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -260.47,
+        34.0,
+        2322.93
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.6
+    },
+    {
+      "uuid": "b2c5b63d-3e30-5469-a67b-6276599f29b7",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1987.42,
+        34.0,
+        2432.04
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "585fc20c-0ed0-5607-852d-fa7f6ffeb1a5",
+      "category": "characters",
+      "asset_id": "char_shopkeeper_barista",
+      "glb_path": "assets/char/char_shopkeeper_barista.glb",
+      "world_pos_m": [
+        -1992.42,
+        34.0,
+        2430.54
+      ],
+      "yaw_deg": 50.4,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "34de7d4b-23fa-5efd-8023-5ca1909f98b8",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1873.4,
+        34.0,
+        2426.85
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900399,
+        "plan_digest": "297c5d174333630c",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "a7f0c8a4-cdd3-5c6e-aad1-fe2e2640e691",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1726.22,
+        34.0,
+        2426.94
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900400,
+        "plan_digest": "149a525098fd78f1",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "04112d50-9b3a-566e-8878-5b7565422f1a",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1712.22,
+        34.0,
+        2437.94
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "be5add7f-d389-593c-bb64-3e180e94832f",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -1715.22,
+        34.0,
+        2413.94
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "97387578-6540-56f3-8c7b-6b8d4fe92ce8",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -1710.22,
+        34.0,
+        2430.94
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "66ca9e04-91ba-5c9d-a96c-3be8d1a182b4",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1596.55,
+        34.0,
+        2434.62
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900401,
+        "plan_digest": "a4e377fdfa85c909",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "16b2fbf2-0b33-5ede-93cf-9e8eade666fc",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1474.52,
+        34.0,
+        2433.72
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900402,
+        "plan_digest": "81b184e15649fdb5",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "933934f0-2bae-5ce5-ae45-62c17d13a391",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1460.52,
+        34.0,
+        2444.72
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "ba0d62d1-4cc1-5b89-bc08-56c721656aa8",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1486.52,
+        34.0,
+        2447.72
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6333541a-d505-5c74-befd-26b52587e4d2",
+      "category": "characters",
+      "asset_id": "char_modern_pedestrian_b",
+      "glb_path": "assets/char/char_modern_pedestrian.glb",
+      "world_pos_m": [
+        -1465.52,
+        34.0,
+        2443.22
+      ],
+      "yaw_deg": 182.5,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "0ad22e95-01be-585f-bf9a-30a6f51bc9b7",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1326.62,
+        34.0,
+        2422.0
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900403,
+        "plan_digest": "8a077fa399a78660",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "1500ff5d-6cc9-5a06-9e2d-748a909d04be",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1310.62,
+        34.0,
+        2426.0
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "2b944d3f-5dba-5b77-9418-3fa888bc83f1",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1195.34,
+        34.0,
+        2424.81
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900404,
+        "plan_digest": "54446bd81803ce09",
+        "room_count": 5,
+        "room_ids": [
+          "living_dining_hall",
+          "kitchen_alcove",
+          "ground_bath_closet",
+          "upper_bedroom_wing",
+          "attached_garage"
+        ],
+        "realized_glb_path": "interiors/interior_01_detached_residence_furnished.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "7627becd-aeba-5be1-81fb-cd2d75898e10",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1181.34,
+        34.0,
+        2435.81
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6d74aad8-c7cc-5290-a6de-bba26b870c42",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1063.72,
+        34.0,
+        2420.98
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900405,
+        "plan_digest": "e412489660a9a993",
+        "room_count": 4,
+        "room_ids": [
+          "bookshop_cafe_hall",
+          "back_storeroom_stair",
+          "upper_apartments_f2",
+          "upper_apartments_f3"
+        ],
+        "realized_glb_path": "interiors/interior_02_historic_bookshop_cafe_apt.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "78f3d5f0-f847-58bb-b90f-d37fcf67de19",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -936.05,
+        34.0,
+        2425.51
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "4e06b681-d341-50a2-9bdc-5df7eb598093",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -922.05,
+        34.0,
+        2436.51
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "426d0249-08e0-514b-89a8-27a4ce738a1c",
+      "category": "props",
+      "asset_id": "prop_bus_shelter_bench",
+      "glb_path": "assets/prop/prop_bus_shelter_bench.glb",
+      "world_pos_m": [
+        -925.05,
+        34.0,
+        2412.51
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "7cefdfdd-39c7-5a7b-8153-2dbb83c4aec5",
+      "category": "vehicles",
+      "asset_id": "veh_sedan_b",
+      "glb_path": "assets/veh/veh_sedan.glb",
+      "world_pos_m": [
+        -920.05,
+        34.0,
+        2429.51
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "ecfc6009-4732-5e0a-adff-92ef943a08a4",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -927.05,
+        34.0,
+        2435.01
+      ],
+      "yaw_deg": 203.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "82efe0bd-c3df-5650-bd97-67abad8ef851",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -793.6,
+        34.0,
+        2434.84
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "312e107f-c8c5-5291-9895-04c24db22c1f",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -805.6,
+        34.0,
+        2448.84
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "f55e0ba4-54af-5913-8e35-f87051003655",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -664.12,
+        34.0,
+        2432.85
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "15a8d6da-9254-5807-8827-a0b65fc4add6",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -650.12,
+        34.0,
+        2443.85
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "356c6c1d-22a7-5cdf-93b7-15af4d4aa40c",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -525.82,
+        34.0,
+        2422.31
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "312f216e-03f2-5821-ad21-784b68a3cf81",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -509.82,
+        34.0,
+        2426.31
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "a83bd720-40d8-57fb-a67e-4e317ee0af79",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -407.4,
+        34.0,
+        2425.64
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "f6e2ec4d-9aa2-55f5-ade7-b914099a9a74",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -393.4,
+        34.0,
+        2436.64
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "c1307c1f-2201-5cde-bf92-0ab3f9fca849",
+      "category": "characters",
+      "asset_id": "char_medical_doctor",
+      "glb_path": "assets/char/char_medical_doctor.glb",
+      "world_pos_m": [
+        -398.4,
+        34.0,
+        2435.14
+      ],
+      "yaw_deg": 145.9,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "076650e4-de2c-5e0b-bf4c-b8c4863f0e82",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -260.99,
+        34.0,
+        2423.74
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.5,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "186c6883-60f3-5d4c-b630-3d9575685e38",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1862.33,
+        34.0,
+        2537.04
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "c5003b48-4a15-57fb-9b57-8812c7967ddc",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1848.33,
+        34.0,
+        2548.04
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "dc909082-6970-5ac4-b5c0-f834d11cf7be",
+      "category": "characters",
+      "asset_id": "char_harbor_worker",
+      "glb_path": "assets/char/char_harbor_worker.glb",
+      "world_pos_m": [
+        -1853.33,
+        34.0,
+        2546.54
+      ],
+      "yaw_deg": 224.4,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "0a897361-6ca4-516f-b0ec-9cde82122ae3",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1735.22,
+        34.0,
+        2545.31
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "6e2ba950-a72d-5d82-ba4e-40fe70a73819",
+      "category": "vehicles",
+      "asset_id": "veh_motorcycle",
+      "glb_path": "assets/veh/veh_motorcycle.glb",
+      "world_pos_m": [
+        -1719.22,
+        34.0,
+        2549.31
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "1190bbf6-1442-59a9-b823-4ec5b6a7b8d7",
+      "category": "buildings",
+      "asset_id": "bld_detached_residence_b",
+      "glb_path": "assets/bld/bld_detached_residence.glb",
+      "world_pos_m": [
+        -1597.89,
+        34.0,
+        2545.43
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "bb225c3e-43b9-5df5-b797-7fbe1c077bd9",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1583.89,
+        34.0,
+        2556.43
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "ccd340c9-5f0c-508e-b33d-1651b6e3fee6",
+      "category": "buildings",
+      "asset_id": "bld_historic_mixed_use_b",
+      "glb_path": "assets/bld/bld_historic_mixed_use.glb",
+      "world_pos_m": [
+        -1469.39,
+        34.0,
+        2536.25
+      ],
+      "yaw_deg": 270.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "residential_neighborhoods",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "2c5bd61b-9e78-55c6-9c72-98a8fe439171",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1481.39,
+        34.0,
+        2550.25
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "6235693a-3e99-581f-8fc8-88973c67a7ad",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1901.76,
+        17.0,
+        3709.05
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "public_parks",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900459,
+        "plan_digest": "e8d93406b371c43c",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "c838f36b-be38-5313-a6d8-a38201b50c4c",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1570.68,
+        17.0,
+        3709.75
+      ],
+      "yaw_deg": 180.0,
+      "terrain_slope_deg": 0.1,
+      "district_id": "public_parks",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900460,
+        "plan_digest": "77302bb830700e14",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "c9ed6c89-3c4f-521f-941c-e426d4cd4d56",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1556.68,
+        17.0,
+        3720.75
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.1
+    },
+    {
+      "uuid": "2a7593bb-c25a-55ae-8583-005bb90c5cc3",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1896.07,
+        17.0,
+        3954.27
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "public_parks",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900462,
+        "plan_digest": "6c46bfee4aaba0dc",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "8619b5ee-6568-5a81-9dd8-e222dc2faeeb",
+      "category": "props",
+      "asset_id": "prop_streetlight",
+      "glb_path": "assets/prop/prop_streetlight.glb",
+      "world_pos_m": [
+        -1882.07,
+        17.0,
+        3965.27
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "7be96946-9b1f-57df-a155-855f53c2c851",
+      "category": "characters",
+      "asset_id": "char_railway_conductor",
+      "glb_path": "assets/char/char_railway_conductor.glb",
+      "world_pos_m": [
+        -1887.07,
+        17.0,
+        3963.77
+      ],
+      "yaw_deg": 60.4,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "98435920-42dc-538a-8958-0ea5a31ae8f0",
+      "category": "buildings",
+      "asset_id": "bld_shopping_galleria",
+      "glb_path": "assets/bld/bld_shopping_galleria.glb",
+      "world_pos_m": [
+        -1565.25,
+        17.0,
+        3957.17
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0,
+      "district_id": "public_parks",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 900463,
+        "plan_digest": "1fd02f9c6bd7db4b",
+        "room_count": 2,
+        "room_ids": [
+          "galleria_central_atrium",
+          "outdoor_cafe_terrace"
+        ],
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "7b99ab73-9250-5be1-b69f-d2a9dd9af301",
+      "category": "props",
+      "asset_id": "prop_traffic_signal_gantry",
+      "glb_path": "assets/prop/prop_traffic_signal_gantry.glb",
+      "world_pos_m": [
+        -1577.25,
+        17.0,
+        3971.17
+      ],
+      "yaw_deg": 90.0,
+      "terrain_slope_deg": 0.0
+    }
+  ],
+  "transport_nodes": [
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -510.0,
+        3968.3
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -530.0,
+        3805.0
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -550.0,
+        3641.7
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -570.0,
+        3478.3
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -590.0,
+        3315.0
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -610.0,
+        3151.7
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -630.0,
+        2988.3
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -650.0,
+        2825.0
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -670.0,
+        2661.7
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -690.0,
+        2498.3
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -710.0,
+        2335.0
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -730.0,
+        2171.7
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -750.0,
+        2008.3
+      ],
+      "yaw_deg": -173.0
+    },
+    {
+      "kind": "underground_metro",
+      "route": "port_meridian_metro_u1",
+      "pos_xz": [
+        -445.5,
+        3988.6
+      ],
+      "yaw_deg": 138.4
+    },
+    {
+      "kind": "underground_metro",
+      "route": "port_meridian_metro_u1",
+      "pos_xz": [
+        -336.4,
+        3865.9
+      ],
+      "yaw_deg": 138.4
+    },
+    {
+      "kind": "underground_metro",
+      "route": "port_meridian_metro_u1",
+      "pos_xz": [
+        -227.3,
+        3743.2
+      ],
+      "yaw_deg": 138.4
+    },
+    {
+      "kind": "underground_metro",
+      "route": "port_meridian_metro_u1",
+      "pos_xz": [
+        -118.2,
+        3620.5
+      ],
+      "yaw_deg": 138.4
+    },
+    {
+      "kind": "underground_metro",
+      "route": "port_meridian_metro_u1",
+      "pos_xz": [
+        -9.1,
+        3497.7
+      ],
+      "yaw_deg": 138.4
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -163.8,
+        29.39,
+        2653.2
+      ],
+      "yaw_deg": 207.9,
+      "scale": 0.88
+    }
+  ],
+  "population_and_wildlife": [],
+  "world_version": "1.0"
+}

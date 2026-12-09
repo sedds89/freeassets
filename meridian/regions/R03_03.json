@@ -1,0 +1,1352 @@
+{
+  "region_id": "R03_03",
+  "row": 3,
+  "col": 3,
+  "bounds_xz_m": [
+    -4000.0,
+    -4000.0,
+    -2000.0,
+    -2000.0
+  ],
+  "center_xz_m": [
+    -3000.0,
+    -3000.0
+  ],
+  "area_km2": 4.0,
+  "terrain_lod1_glb": "R03_03_lod1.glb",
+  "terrain_lod0_glb": null,
+  "elevation_and_biome": {
+    "min_y_m": 8.04,
+    "max_y_m": 163.27,
+    "mean_y_m": 59.87,
+    "mean_moisture": 0.329,
+    "urban_fraction": 0.199,
+    "water_fraction": 0.0,
+    "triangles": 4092,
+    "glb_bytes": 172616
+  },
+  "districts": [],
+  "settlements": [
+    "alderbrook"
+  ],
+  "underground_portals": [],
+  "chunks": [
+    {
+      "chunk_id": "R03_03_C0_0",
+      "bounds_xz": [
+        -4000.0,
+        -4000.0,
+        -3500.0,
+        -3500.0
+      ],
+      "seed": 103300
+    },
+    {
+      "chunk_id": "R03_03_C0_1",
+      "bounds_xz": [
+        -3500.0,
+        -4000.0,
+        -3000.0,
+        -3500.0
+      ],
+      "seed": 103301
+    },
+    {
+      "chunk_id": "R03_03_C0_2",
+      "bounds_xz": [
+        -3000.0,
+        -4000.0,
+        -2500.0,
+        -3500.0
+      ],
+      "seed": 103302
+    },
+    {
+      "chunk_id": "R03_03_C0_3",
+      "bounds_xz": [
+        -2500.0,
+        -4000.0,
+        -2000.0,
+        -3500.0
+      ],
+      "seed": 103303
+    },
+    {
+      "chunk_id": "R03_03_C1_0",
+      "bounds_xz": [
+        -4000.0,
+        -3500.0,
+        -3500.0,
+        -3000.0
+      ],
+      "seed": 103310
+    },
+    {
+      "chunk_id": "R03_03_C1_1",
+      "bounds_xz": [
+        -3500.0,
+        -3500.0,
+        -3000.0,
+        -3000.0
+      ],
+      "seed": 103311
+    },
+    {
+      "chunk_id": "R03_03_C1_2",
+      "bounds_xz": [
+        -3000.0,
+        -3500.0,
+        -2500.0,
+        -3000.0
+      ],
+      "seed": 103312
+    },
+    {
+      "chunk_id": "R03_03_C1_3",
+      "bounds_xz": [
+        -2500.0,
+        -3500.0,
+        -2000.0,
+        -3000.0
+      ],
+      "seed": 103313
+    },
+    {
+      "chunk_id": "R03_03_C2_0",
+      "bounds_xz": [
+        -4000.0,
+        -3000.0,
+        -3500.0,
+        -2500.0
+      ],
+      "seed": 103320
+    },
+    {
+      "chunk_id": "R03_03_C2_1",
+      "bounds_xz": [
+        -3500.0,
+        -3000.0,
+        -3000.0,
+        -2500.0
+      ],
+      "seed": 103321
+    },
+    {
+      "chunk_id": "R03_03_C2_2",
+      "bounds_xz": [
+        -3000.0,
+        -3000.0,
+        -2500.0,
+        -2500.0
+      ],
+      "seed": 103322
+    },
+    {
+      "chunk_id": "R03_03_C2_3",
+      "bounds_xz": [
+        -2500.0,
+        -3000.0,
+        -2000.0,
+        -2500.0
+      ],
+      "seed": 103323
+    },
+    {
+      "chunk_id": "R03_03_C3_0",
+      "bounds_xz": [
+        -4000.0,
+        -2500.0,
+        -3500.0,
+        -2000.0
+      ],
+      "seed": 103330
+    },
+    {
+      "chunk_id": "R03_03_C3_1",
+      "bounds_xz": [
+        -3500.0,
+        -2500.0,
+        -3000.0,
+        -2000.0
+      ],
+      "seed": 103331
+    },
+    {
+      "chunk_id": "R03_03_C3_2",
+      "bounds_xz": [
+        -3000.0,
+        -2500.0,
+        -2500.0,
+        -2000.0
+      ],
+      "seed": 103332
+    },
+    {
+      "chunk_id": "R03_03_C3_3",
+      "bounds_xz": [
+        -2500.0,
+        -2500.0,
+        -2000.0,
+        -2000.0
+      ],
+      "seed": 103333
+    }
+  ],
+  "populated_objects": [
+    {
+      "uuid": "96db948b-23af-5cc2-930a-e9bdbbf76293",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3535.1,
+        117.92,
+        -3600.0
+      ],
+      "yaw_deg": 41.0,
+      "terrain_slope_deg": 0.0,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950702,
+        "plan_digest": "3844b9b3748623e5",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "443fd541-a630-5476-ae34-00a7ff5a8434",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -3682.89,
+        117.62,
+        -3524.07
+      ],
+      "yaw_deg": 184.6,
+      "terrain_slope_deg": 2.3,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950703,
+        "plan_digest": "a106800d44c90ae3",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "a8524645-f007-547c-87be-85c32c28f7e0",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -3587.31,
+        116.47,
+        -3744.57
+      ],
+      "yaw_deg": 25.5,
+      "terrain_slope_deg": 1.9,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950704,
+        "plan_digest": "06dd9144cfbb355c",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "eb2871e0-ff81-5f5f-a415-a92c3ab3c480",
+      "category": "rural",
+      "asset_id": "rur_tractor_and_market",
+      "glb_path": "assets/rur/rur_tractor_and_market.glb",
+      "world_pos_m": [
+        -3495.52,
+        115.89,
+        -3463.73
+      ],
+      "yaw_deg": 13.9,
+      "terrain_slope_deg": 0.8,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950705,
+        "plan_digest": "036857ca7c524542",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "07d57784-0654-56fb-9cc9-1840dd099be8",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3791.72,
+        114.09,
+        -3633.91
+      ],
+      "yaw_deg": 324.9,
+      "terrain_slope_deg": 3.4,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950706,
+        "plan_digest": "187e375f08bf9882",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "6383467d-7081-57c1-b6ba-61478f472b01",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -3418.38,
+        113.43,
+        -3715.53
+      ],
+      "yaw_deg": 243.2,
+      "terrain_slope_deg": 3.4,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950707,
+        "plan_digest": "d20f68a1b40bc7fa",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "be95c885-36dc-52d6-bd7d-df79408b9eec",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -3660.74,
+        109.74,
+        -3374.02
+      ],
+      "yaw_deg": 81.2,
+      "terrain_slope_deg": 3.8,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950708,
+        "plan_digest": "83a9b710f4fe42bb",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "8578b59f-d2d9-549d-94ae-0663173b066f",
+      "category": "rural",
+      "asset_id": "rur_tractor_and_market",
+      "glb_path": "assets/rur/rur_tractor_and_market.glb",
+      "world_pos_m": [
+        -3715.86,
+        112.67,
+        -3823.06
+      ],
+      "yaw_deg": 220.5,
+      "terrain_slope_deg": 2.0,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950709,
+        "plan_digest": "0bbed560dfce9607",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "1209b74b-6ece-5109-bbd7-1a64284b5b2c",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3348.65,
+        109.91,
+        -3508.21
+      ],
+      "yaw_deg": 239.4,
+      "terrain_slope_deg": 5.5,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950710,
+        "plan_digest": "6a1482da1b91da6c",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "e6a80e35-0af4-5266-88fb-d11a122a0602",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -3861.49,
+        105.65,
+        -3492.05
+      ],
+      "yaw_deg": 62.4,
+      "terrain_slope_deg": 8.2,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950711,
+        "plan_digest": "d63dc3a8b5e8128d",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "f552f3b5-0589-535e-a78f-febc278a5672",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -3473.95,
+        108.72,
+        -3869.38
+      ],
+      "yaw_deg": 203.2,
+      "terrain_slope_deg": 4.2,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950712,
+        "plan_digest": "88585740ae3c1a9a",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "e142adc2-f8ec-5d92-88e0-3fe4bcbbe6da",
+      "category": "rural",
+      "asset_id": "rur_tractor_and_market",
+      "glb_path": "assets/rur/rur_tractor_and_market.glb",
+      "world_pos_m": [
+        -3506.84,
+        99.5,
+        -3303.02
+      ],
+      "yaw_deg": 100.2,
+      "terrain_slope_deg": 6.9,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950713,
+        "plan_digest": "a1af71338c35aea7",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "ae873247-856b-59ad-8f25-bf2331a41fd4",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3880.77,
+        110.3,
+        -3762.7
+      ],
+      "yaw_deg": 355.5,
+      "terrain_slope_deg": 6.0,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950714,
+        "plan_digest": "44e6cbe3325f1356",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "e305b6f5-0479-5e63-99c6-9b9daa15f821",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -3270.64,
+        101.0,
+        -3672.42
+      ],
+      "yaw_deg": 248.8,
+      "terrain_slope_deg": 7.3,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950715,
+        "plan_digest": "941a00fc85f3e6fd",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "93925b69-49a6-5b8f-a687-22d557420e11",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -3800.99,
+        94.66,
+        -3314.08
+      ],
+      "yaw_deg": 91.3,
+      "terrain_slope_deg": 8.3,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950716,
+        "plan_digest": "aa85684e1725237b",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "026066f3-6f35-57ca-9343-f357ca35b510",
+      "category": "rural",
+      "asset_id": "rur_tractor_and_market",
+      "glb_path": "assets/rur/rur_tractor_and_market.glb",
+      "world_pos_m": [
+        -3646.45,
+        106.08,
+        -3958.35
+      ],
+      "yaw_deg": 162.0,
+      "terrain_slope_deg": 5.7,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950717,
+        "plan_digest": "75acd022305d431a",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "222f634d-d819-56a5-b7bc-3da1fba12773",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3314.91,
+        94.57,
+        -3359.75
+      ],
+      "yaw_deg": 26.0,
+      "terrain_slope_deg": 9.2,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950718,
+        "plan_digest": "1fa0476a1d6c680e",
+        "room_count": 3,
+        "realized_glb_path": "interiors/interior_06_farmhouse_and_ancient_temple.glb",
+        "realization_mode": "realized_glb"
+      }
+    },
+    {
+      "uuid": "ae38c813-2dc7-5164-94f9-fa16369601f9",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -3983.62,
+        96.45,
+        -3584.11
+      ],
+      "yaw_deg": 297.6,
+      "terrain_slope_deg": 5.9,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950719,
+        "plan_digest": "84206036c294d333",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "b0a81739-fed9-5356-9492-5b8d2065bc90",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -3320.19,
+        97.85,
+        -3878.48
+      ],
+      "yaw_deg": 155.1,
+      "terrain_slope_deg": 7.6,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950720,
+        "plan_digest": "33fe59f596b972ff",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "b6c1bf38-7a60-5c42-9b39-558101a2050a",
+      "category": "rural",
+      "asset_id": "rur_tractor_and_market",
+      "glb_path": "assets/rur/rur_tractor_and_market.glb",
+      "world_pos_m": [
+        -3618.7,
+        81.92,
+        -3195.13
+      ],
+      "yaw_deg": 295.7,
+      "terrain_slope_deg": 10.7,
+      "settlement_id": "alderbrook",
+      "enterable": true,
+      "interior_plan": {
+        "deterministic_seed": 950721,
+        "plan_digest": "4ca2c1a82cfe2836",
+        "room_count": 3,
+        "realized_glb_path": null,
+        "realization_mode": "deterministic_on_demand"
+      }
+    },
+    {
+      "uuid": "a52d33f5-c999-5139-ab12-1a66607227c9",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3866.28,
+        119.74,
+        -3919.04
+      ],
+      "yaw_deg": 324.4,
+      "terrain_slope_deg": 3.4,
+      "settlement_id": "alderbrook",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "79112766-e4b7-5fd1-bc6d-e4e9bf43ca3d",
+      "category": "rural",
+      "asset_id": "rur_timber_barn",
+      "glb_path": "assets/rur/rur_timber_barn.glb",
+      "world_pos_m": [
+        -3178.22,
+        91.42,
+        -3543.28
+      ],
+      "yaw_deg": 306.1,
+      "terrain_slope_deg": 5.6,
+      "settlement_id": "alderbrook",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "7ef0b8bb-e0f2-5622-9fb2-333bfc8ddc40",
+      "category": "rural",
+      "asset_id": "rur_glass_greenhouse",
+      "glb_path": "assets/rur/rur_glass_greenhouse.glb",
+      "world_pos_m": [
+        -3957.35,
+        81.02,
+        -3351.33
+      ],
+      "yaw_deg": 310.0,
+      "terrain_slope_deg": 10.9,
+      "settlement_id": "alderbrook",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "9c88e9e6-94ec-5c4e-aee8-d52bca0ff15d",
+      "category": "rural",
+      "asset_id": "rur_farmhouse_enterable",
+      "glb_path": "assets/rur/rur_farmhouse_enterable.glb",
+      "world_pos_m": [
+        -3374.1,
+        77.37,
+        -3205.85
+      ],
+      "yaw_deg": 74.0,
+      "terrain_slope_deg": 10.8,
+      "settlement_id": "alderbrook",
+      "enterable": false,
+      "interior_plan": null
+    },
+    {
+      "uuid": "251408e7-4719-5281-b623-fe4ade2a98cd",
+      "category": "rural",
+      "asset_id": "rur_tractor_and_market",
+      "glb_path": "assets/rur/rur_tractor_and_market.glb",
+      "world_pos_m": [
+        -3578.0,
+        117.95,
+        -3586.0
+      ],
+      "yaw_deg": 45.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "fe50d868-e3f8-5e2b-ba4d-748b4a8024f4",
+      "category": "characters",
+      "asset_id": "char_rural_farmer",
+      "glb_path": "assets/char/char_rural_farmer.glb",
+      "world_pos_m": [
+        -3582.0,
+        117.96,
+        -3590.0
+      ],
+      "yaw_deg": 120.0,
+      "terrain_slope_deg": 0.0
+    },
+    {
+      "uuid": "92fc44ff-c739-5ee7-b331-3107b56f31dd",
+      "category": "infrastructure",
+      "asset_id": "inf_highway_interchange_roundabout",
+      "glb_path": "assets/inf/inf_highway_interchange_roundabout.glb",
+      "world_pos_m": [
+        -2200,
+        31.14,
+        -3200
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 4.7
+    },
+    {
+      "uuid": "333ce8f5-70ff-53e4-96b2-9e35ad8f5fe8",
+      "category": "infrastructure",
+      "asset_id": "inf_highway_interchange_roundabout",
+      "glb_path": "assets/inf/inf_highway_interchange_roundabout.glb",
+      "world_pos_m": [
+        -2200,
+        31.14,
+        -3200
+      ],
+      "yaw_deg": 0.0,
+      "terrain_slope_deg": 4.7
+    }
+  ],
+  "transport_nodes": [
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -2111.8,
+        -3223.5
+      ],
+      "yaw_deg": -75.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -2268.2,
+        -3140.9
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -2404.5,
+        -3022.7
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -2540.9,
+        -2904.5
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -2677.3,
+        -2786.4
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -2813.6,
+        -2668.2
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -2950.0,
+        -2550.0
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -3086.4,
+        -2431.8
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -3222.7,
+        -2313.6
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -3359.1,
+        -2195.5
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "highway_4lane",
+      "route": "meridian_coastal_ring",
+      "pos_xz": [
+        -3495.5,
+        -2077.3
+      ],
+      "yaw_deg": -49.1
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        -2221.4,
+        -3292.9
+      ],
+      "yaw_deg": -167.0
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        -2264.3,
+        -3478.6
+      ],
+      "yaw_deg": -167.0
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        -2307.1,
+        -3664.3
+      ],
+      "yaw_deg": -167.0
+    },
+    {
+      "kind": "mountain_road",
+      "route": "highspire_mountain_pass",
+      "pos_xz": [
+        -2350.0,
+        -3850.0
+      ],
+      "yaw_deg": -167.0
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3975.9,
+        -2408.6
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3900.0,
+        -2550.0
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3824.1,
+        -2691.4
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3748.3,
+        -2832.8
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3672.4,
+        -2974.1
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3596.6,
+        -3115.5
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3520.7,
+        -3256.9
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3444.8,
+        -3398.3
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3369.0,
+        -3539.7
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3293.1,
+        -3681.0
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3217.2,
+        -3822.4
+      ],
+      "yaw_deg": 151.8
+    },
+    {
+      "kind": "mainline_rail",
+      "route": "meridian_mainline_rail",
+      "pos_xz": [
+        -3141.4,
+        -3963.8
+      ],
+      "yaw_deg": 151.8
+    }
+  ],
+  "vegetation_instances": [
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -3425.6,
+        74.59,
+        -3189.5
+      ],
+      "yaw_deg": 303.6,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -3506.4,
+        28.21,
+        -2615.0
+      ],
+      "yaw_deg": 350.0,
+      "scale": 0.94
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -3263.8,
+        87.48,
+        -3342.5
+      ],
+      "yaw_deg": 79.3,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -3593.7,
+        59.15,
+        -2982.6
+      ],
+      "yaw_deg": 124.0,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -3923.7,
+        49.13,
+        -3099.7
+      ],
+      "yaw_deg": 94.2,
+      "scale": 1.17
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -2108.4,
+        39.58,
+        -2640.4
+      ],
+      "yaw_deg": 245.9,
+      "scale": 0.98
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -2824.8,
+        40.46,
+        -2397.4
+      ],
+      "yaw_deg": 323.6,
+      "scale": 0.87
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -3715.1,
+        54.31,
+        -2537.3
+      ],
+      "yaw_deg": 313.2,
+      "scale": 0.85
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -2208.8,
+        45.56,
+        -2411.4
+      ],
+      "yaw_deg": 285.3,
+      "scale": 1.02
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -2352.7,
+        83.79,
+        -3526.3
+      ],
+      "yaw_deg": 124.4,
+      "scale": 0.88
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -3606.1,
+        63.01,
+        -3088.4
+      ],
+      "yaw_deg": 173.1,
+      "scale": 0.88
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -2603.3,
+        33.58,
+        -2838.0
+      ],
+      "yaw_deg": 286.7,
+      "scale": 1.04
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -3246.0,
+        34.46,
+        -2742.8
+      ],
+      "yaw_deg": 235.4,
+      "scale": 1.0
+    },
+    {
+      "asset_id": "veg_shrub_wildflower_patch",
+      "pos_m": [
+        -2147.4,
+        45.13,
+        -2563.1
+      ],
+      "yaw_deg": 357.9,
+      "scale": 0.96
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -3922.9,
+        54.96,
+        -2525.4
+      ],
+      "yaw_deg": 28.6,
+      "scale": 1.12
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -2496.8,
+        64.61,
+        -2795.4
+      ],
+      "yaw_deg": 4.6,
+      "scale": 1.01
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -2531.0,
+        64.03,
+        -3497.5
+      ],
+      "yaw_deg": 236.7,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -3661.5,
+        33.93,
+        -2704.7
+      ],
+      "yaw_deg": 324.5,
+      "scale": 1.02
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -3428.4,
+        76.96,
+        -3201.1
+      ],
+      "yaw_deg": 219.1,
+      "scale": 1.12
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -2230.9,
+        55.9,
+        -2975.9
+      ],
+      "yaw_deg": 348.9,
+      "scale": 0.94
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -2084.2,
+        93.18,
+        -3786.9
+      ],
+      "yaw_deg": 352.4,
+      "scale": 1.12
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -3403.3,
+        61.14,
+        -2966.6
+      ],
+      "yaw_deg": 127.0,
+      "scale": 0.87
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -2942.5,
+        65.62,
+        -3087.2
+      ],
+      "yaw_deg": 184.0,
+      "scale": 1.1
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -2733.4,
+        60.15,
+        -2483.2
+      ],
+      "yaw_deg": 19.6,
+      "scale": 0.93
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -2707.3,
+        128.11,
+        -3544.0
+      ],
+      "yaw_deg": 65.5,
+      "scale": 1.04
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -3225.0,
+        29.16,
+        -2638.6
+      ],
+      "yaw_deg": 158.7,
+      "scale": 1.14
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -2359.9,
+        32.98,
+        -2088.8
+      ],
+      "yaw_deg": 53.1,
+      "scale": 0.92
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -3882.5,
+        39.59,
+        -2232.5
+      ],
+      "yaw_deg": 127.0,
+      "scale": 0.91
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -2908.0,
+        67.82,
+        -3129.0
+      ],
+      "yaw_deg": 265.4,
+      "scale": 0.9
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -2491.5,
+        31.24,
+        -3006.1
+      ],
+      "yaw_deg": 310.2,
+      "scale": 0.94
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -3383.7,
+        31.34,
+        -2773.6
+      ],
+      "yaw_deg": 89.0,
+      "scale": 1.12
+    },
+    {
+      "asset_id": "veg_crop_wheat_and_vineyard",
+      "pos_m": [
+        -2555.5,
+        83.6,
+        -3622.8
+      ],
+      "yaw_deg": 17.6,
+      "scale": 1.0
+    },
+    {
+      "asset_id": "veg_orchard_apple_olive",
+      "pos_m": [
+        -2945.3,
+        27.44,
+        -2477.0
+      ],
+      "yaw_deg": 286.1,
+      "scale": 1.13
+    },
+    {
+      "asset_id": "veg_oak_broad_a",
+      "pos_m": [
+        -2344.6,
+        49.78,
+        -3810.6
+      ],
+      "yaw_deg": 51.1,
+      "scale": 0.93
+    }
+  ],
+  "population_and_wildlife": [
+    {
+      "asset_id": "anim_red_stag",
+      "pos_m": [
+        -3420.6,
+        74.59,
+        -3184.5
+      ],
+      "yaw_deg": 276.6
+    }
+  ],
+  "world_version": "1.0"
+}
