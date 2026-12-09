@@ -23,3 +23,6 @@ DOWNLOADABLE GLB COLLECTIONS (GitHub Release meridian-v1)
 6. Meridian-World-Environments-Harbor-and-Valleys.zip (3 regional world GLBs + previews)
 7. Meridian-World-Environments-Preserve-Coast-and-Towns.zip (4 regional world GLBs + previews)
 8. Meridian-Fracture-and-Acoustics.zip (14 fracture & baseline GLBs + 14 WAVs + previews)
+
+FREE USE
+Original assets are free for personal and commercial use, modification and redistribution, with no royalties or required attribution. Full terms: https://github.com/sedds89/freeassets/blob/main/LICENSE.md. Third-party content and software retain their own licenses. No generation-tool license is required to use the assets.

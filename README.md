@@ -1,17 +1,31 @@
-# Hartwell Exchange
+# FreeAssets
 
-A free, furnished six-story office building at 18 Foundry Square. Download the complete building or take individual assets into your own 3D tools and projects. The GLBs use metres and include their materials and textures.
+Free 3D models, environments, characters, materials, animations and interactive scenes. Download what you need and use it in your own projects.
 
-![Hartwell Exchange and its six furnished floors](hartwell-exchange/preview.jpg)
+**All original assets are completely free for personal and commercial use.** You can edit, share, redistribute and incorporate them into games, films, simulations, education, or other projects. No payment, royalties, attribution, or tool license is required. See the [asset license](LICENSE.md) for full terms.
 
-**[Download the collection](https://github.com/sedds89/freeassets/archive/refs/heads/main.zip)** · [Complete building GLB](hartwell-exchange/Hartwell-Exchange.glb)
+## Collections
 
-| Collection | Contents |
+[![Meridian Open World](meridian/preview.jpg)](meridian)
+
+| Collection | What's included |
 | --- | --- |
-| [Six floors](hartwell-exchange/floors) | Civic Hall, The Dispatch, Sample House, The Survey, Signal Rooms and Assembly House |
-| [52 workstations](hartwell-exchange/workstations) | Individual furnished desks with seating, equipment and desktop objects |
-| [42 props](hartwell-exchange/props) | Broadcast console, drafting board, shelving, furniture, sanitary fixtures, lights, exit doors and exterior stair, among others |
-| [Site modules](hartwell-exchange/site) | Foundry Square and the roof with its mechanical plant |
-| [Posted maps](hartwell-exchange/maps) | Six floor-specific exit plans as PNGs |
+| **[Meridian Open World](meridian)** | 195 GLBs, a 400 km² world layout, 100 region manifests, 536 enterable building layouts, furnished interiors, regional environments, characters, vehicles, wildlife, fracture samples and impact audio. [Download collections](https://github.com/sedds89/freeassets/releases/tag/meridian-v1). |
+| **[Wildwood & Foundry](wildwood-and-foundry)** | 450 editable assets and material studies across trees, flowers, textures, ornaments, chests, tools, decorative armory, clothing and fixtures. [Download collections](https://github.com/sedds89/freeassets/releases/tag/wildwood-and-foundry-v1). |
+| **[Chibi 4MY Character](chibi-4my-character)** | A rigged stylized character with a 38-joint skeleton, prop sockets and four animation clips. |
+| **[Aldermere County Infirmary](aldermere-infirmary)** | A forest-reclaimed two-story hospital, 26 reusable assets and an offline interactive walkthrough. |
+| **[Opal Tide Resorts](opal-tide-resorts)** | Two furnished island resorts, 21 reusable objects and an offline interactive viewer with rides, fishing and boating. |
+| **[Tidemark Pirate Fleet](tidemark-fleet)** | Three furnished sailing ships, eight animation clips per ship and an offline interactive anchorage. |
+| **[Hartwell Exchange](hartwell-exchange)** | A furnished six-story office building, 52 workstations, 42 props, site modules, floor maps and an offline interactive walkthrough. |
 
-To explore the interactive world, extract the collection and open **[Walkthrough.html](hartwell-exchange/Walkthrough.html)** in a desktop browser with WebGL 2. It runs offline. Select a floor to see a cutaway, inspect the plumbing or walk through the rooms. Use **Locate** and **Operate** for light switches, faucets, valves, doors, lifts and breakable panes. The GLBs open as editable static assets in other tools.
+## Using the assets
+
+Most models are self-contained glTF 2.0 binary (.glb) files with embedded materials and textures, ready to import into compatible 3D editors and game engines. Collection documentation explains units, orientation, animation, material conventions and any viewer-specific behavior.
+
+For larger collections, use the individual ZIP files on the [Releases page](https://github.com/sedds89/freeassets/releases) rather than downloading the entire repository. Some repository files use Git LFS. Where provided, asset indexes, verification records and SHA-256 checksums help you inspect and verify downloads.
+
+Interactive HTML viewers can run offline in a compatible desktop browser. Runtime-specific physics and interaction behavior may require integration when importing GLBs into another engine.
+
+## About the generation tool
+
+These collections were generated using a locally developed tool, StitchPro. The assets are free independently of the tool. For licensing inquiries about the tool itself, contact [Sedds89@gmail.com](mailto:Sedds89@gmail.com).

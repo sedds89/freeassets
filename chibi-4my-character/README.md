@@ -49,3 +49,7 @@ Fully rigged 3D chibi toddler character authored from scratch with the **StitchP
   - `hold_tool_idle` (`2.0 s`)
   - `idle_breathe` (`2.4 s`)
 - **Verification**: `bad_weight_sums: 0` across all verified mesh nodes and `asset_evaluate_animation_v1` `ok: true` for all `4` clips.
+
+## Free use
+
+The original assets are free for personal and commercial use, modification and redistribution. No royalties or attribution are required. See the [asset license](../LICENSE.md) for full terms and third-party notices. No generation-tool license is needed to use these assets.

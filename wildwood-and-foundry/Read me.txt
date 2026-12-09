@@ -9,3 +9,6 @@ Chest lids and selected drawers have inspection animations. Faucets, door levers
 Each texture folder contains a 1024 x 1024 sRGB BaseColor map, a tangent-space Normal-OpenGL map, an ORM map (red occlusion, green roughness, blue metallic), a 16-bit normalized Height map and a material file with the authored repeat scale in metres. Treat normal, height and ORM as linear data. Embedded maps on models are optimized 512-pixel versions. The actual preview images render the corresponding geometry and maps.
 
 The material sets combine original periodic surface patterns with selected CC0 Poly Haven microsurface data from oak_wood_planks, wood_floor_deck, palm_bark, old_sandstone_02, dark_rock, rough_linen, brown_leather, brick_wall_001 and coast_sand_01. The Material.json beside each set identifies the source where used.
+
+FREE USE
+Original assets are free for personal and commercial use, modification and redistribution, with no royalties or required attribution. Full terms: https://github.com/sedds89/freeassets/blob/main/LICENSE.md. Third-party content and software retain their own licenses. No generation-tool license is required to use the assets.

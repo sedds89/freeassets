@@ -14,3 +14,6 @@ The offline walkthrough runs rigid-body simulation with gravity, architectural, 
 The views directory contains camera renders of this scene. The floor cutaways use camera clipping to expose the interior. Verification.json records interchange and walkthrough checks.
 
 StitchPro 6.0 botanical tools supplied the oak, beech and willow bases. The scene also uses local Poly Haven brick_wall_001, old_sandstone_02 and oak_wood_planks materials. The Blender gallery uses Poly Haven's Kloofendal sky for lighting. Three.js and cannon-es licenses are included in Runtime licenses.txt.
+
+FREE USE
+Original assets are free for personal and commercial use, modification and redistribution, with no royalties or required attribution. Full terms: https://github.com/sedds89/freeassets/blob/main/LICENSE.md. Third-party content and software retain their own licenses. No generation-tool license is required to use the assets.

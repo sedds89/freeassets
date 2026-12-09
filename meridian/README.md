@@ -32,3 +32,7 @@ A 20 km × 20 km (400 km²) open-world 3D environment and modular asset collecti
 ![Twelve furnished building interiors](views/interiors-overview.jpg)
 
 [Map & technical notes](Read%20me.txt) · [License](LICENSE.md) · [Download checksums](https://github.com/sedds89/freeassets/releases/download/meridian-v1/SHA256SUMS.txt)
+
+## Free use
+
+The original assets are free for personal and commercial use, modification and redistribution. No royalties or attribution are required. See the [asset license](../LICENSE.md) for full terms and third-party notices. No generation-tool license is needed to use these assets.

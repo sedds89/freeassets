@@ -21,3 +21,7 @@ The full scene and 26 standalone GLBs use metres and include their surface mater
 - [County ambulance](assets/Grounds/County%20ambulance.glb).
 
 The [scene notes](Read%20me.txt) include material credits. The [verification record](Verification.json) includes file hashes and walkthrough checks.
+
+## Free use
+
+The original assets are free for personal and commercial use, modification and redistribution. No royalties or attribution are required. See the [asset license](../LICENSE.md) for full terms and third-party notices. No generation-tool license is needed to use these assets.

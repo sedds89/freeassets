@@ -26,3 +26,7 @@ Both islands have a jungle-backed beach, timber piers, a mineral pool with water
 The [objects folder](objects) contains 21 separately importable GLBs, including the [wheel](objects/observation-wheel.glb), [glass pier head](objects/glass-pier-head.glb), [reef gallery](objects/reef-gallery.glb), guest suites, shops, a palm, canopy and understory plants, three fish species, the fishing station and a skiff. The wheel includes an animation with counter-rotating gondolas.
 
 The GLBs carry the geometry and portable animation clips. Walking, fishing, buoyancy, damped ride motion and the interactive controls run in the offline viewer. [Browse the rendered views](views).
+
+## Free use
+
+The original assets are free for personal and commercial use, modification and redistribution. No royalties or attribution are required. See the [asset license](../LICENSE.md) for full terms and third-party notices. No generation-tool license is needed to use these assets.
