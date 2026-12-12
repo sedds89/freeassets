@@ -12,6 +12,7 @@ Free 3D models, environments, characters, materials, animations and interactive 
 | --- | --- |
 | **[Meridian Open World](meridian)** | 195 GLBs, a 400 km² world layout, 100 region manifests, 536 enterable building layouts, furnished interiors, regional environments, characters, vehicles, wildlife, fracture samples and impact audio. [Download collections](https://github.com/sedds89/freeassets/releases/tag/meridian-v1). |
 | **[Wildwood & Foundry](wildwood-and-foundry)** | 450 editable assets and material studies across trees, flowers, textures, ornaments, chests, tools, decorative armory, clothing and fixtures. [Download collections](https://github.com/sedds89/freeassets/releases/tag/wildwood-and-foundry-v1). |
+| **[Lanterns & Tides](lanterns-and-tides)** | 16 models including two animated moth wardens, rain collectors, salt harvesters, wildlife, bellows organs and tidal observatories. |
 | **[Chibi 4MY Character](chibi-4my-character)** | A rigged stylized character with a 38-joint skeleton, prop sockets and four animation clips. |
 | **[Aldermere County Infirmary](aldermere-infirmary)** | A forest-reclaimed two-story hospital, 26 reusable assets and an offline interactive walkthrough. |
 | **[Opal Tide Resorts](opal-tide-resorts)** | Two furnished island resorts, 21 reusable objects and an offline interactive viewer with rides, fishing and boating. |
