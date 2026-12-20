@@ -10,6 +10,7 @@ Free 3D models, environments, characters, materials, animations and interactive 
 
 | Collection | What's included |
 | --- | --- |
+| **[Living Planet Fantasy Worlds & Characters](living-planet)** | 428 self-contained GLBs across 5 fantasy civilizations: rigged heroes (with combat clips & mobile LODs), NPCs, wildlife, enemies & bosses, weapons & armor, 32 landmark buildings, 12 adaptive homes, 24 furnished interiors, 5 dungeons, 111 props, 8 full world regions, 204 studio renders and 19 WAV audio clips. [Download collections](https://github.com/sedds89/freeassets/releases/tag/living-planet-v1). |
 | **[Meridian Open World](meridian)** | 195 GLBs, a 400 km² world layout, 100 region manifests, 536 enterable building layouts, furnished interiors, regional environments, characters, vehicles, wildlife, fracture samples and impact audio. [Download collections](https://github.com/sedds89/freeassets/releases/tag/meridian-v1). |
 | **[Wildwood & Foundry](wildwood-and-foundry)** | 450 editable assets and material studies across trees, flowers, textures, ornaments, chests, tools, decorative armory, clothing and fixtures. [Download collections](https://github.com/sedds89/freeassets/releases/tag/wildwood-and-foundry-v1). |
 | **[Raven-Perch Citadel](raven-perch-citadel)** | Built with macOS local SDK test run: 4 rigged flight-capable crow warrior classes with wing animations, a classic archer variant, a standalone furnished multi-tier treehouse city, and a populated living city scene. |
